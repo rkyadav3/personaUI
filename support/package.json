@@ -1,0 +1,23 @@
+{
+  "name": "persona-project-support",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node tools/run-tests.mjs",
+    "test:coverage": "node tools/run-tests.mjs --coverage",
+    "dev:fixtures": "node tools/serve-fixtures.mjs",
+    "db:bundle": "node tools/generate-supabase-install.mjs",
+    "db:bundle:check": "node tools/generate-supabase-install.mjs --check",
+    "test:database": "node --test tests/supabase-install.test.js",
+    "check:structure": "node tools/check-structure.mjs",
+    "docs:folders": "node tools/update-guides.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.16",
+    "@electric-sql/pglite-pgvector": "0.0.17"
+  }
+}

@@ -1,0 +1,17 @@
+✔ job input rejects invalid enums, short descriptions, dates and unsafe résumé links (1.7548ms)
+✔ scoped platform permissions never promote someone to full Superadmin (1.2473ms)
+✔ creator creation hashes passwords, binds actor and cannot grant requested ownership (226.82ms)
+✔ creator listing is limited to the actor’s own created profiles (0.3152ms)
+✔ contributors cannot read profile settings, team details, private sources or delete records (0.8509ms)
+✔ private or closed jobs cannot accept applications or issue résumé uploads (0.4531ms)
+✔ résumé submissions verify actual uploaded size and MIME before the atomic inbox write (1.2281ms)
+✔ résumé download never signs another profile’s file (0.1914ms)
+✔ SQL creates pending profiles and applies approval and atomic job closure checks (1271.764ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2175.7177

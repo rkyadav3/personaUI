@@ -1,0 +1,92 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Ravi" [ref=e6] [cursor=pointer]:
+        - /url: /p/preview
+      - navigation "Pages" [ref=e7]:
+        - link "Home" [ref=e8] [cursor=pointer]:
+          - /url: /p/preview/home
+        - link "Activity" [ref=e9] [cursor=pointer]:
+          - /url: /p/preview/activity
+        - link "Store" [ref=e10] [cursor=pointer]:
+          - /url: /p/preview/store
+        - link "Chat" [ref=e11] [cursor=pointer]:
+          - /url: /p/preview
+        - link "Contact" [ref=e12] [cursor=pointer]:
+          - /url: /p/preview/contact
+      - generic "Checking account" [ref=e14] [cursor=pointer]
+  - main [ref=e19]:
+    - generic [ref=e20]:
+      - generic [ref=e21]: Get in touch
+      - heading "Contact Ravi" [level=1] [ref=e22]
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - group "About you" [ref=e25]:
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - generic [ref=e29]: Full name *
+              - textbox "Full name" [ref=e30]
+            - generic [ref=e31]:
+              - generic [ref=e32]: Email *
+              - textbox "Email" [ref=e33]
+            - generic [ref=e34]:
+              - generic [ref=e35]: Phone or WhatsApp
+              - textbox "Phone or WhatsApp" [ref=e36]
+              - generic [ref=e37]: Optional, with country code
+            - generic [ref=e38]:
+              - generic [ref=e39]: Organisation or company
+              - textbox "Organisation or company" [ref=e40]
+            - generic [ref=e41]:
+              - generic [ref=e42]: City and country
+              - textbox "City and country" [ref=e43]
+        - group "Your enquiry" [ref=e44]:
+          - generic [ref=e47]:
+            - generic [ref=e48]: What is this about? *
+            - combobox "What is this about?" [ref=e49]:
+              - option "Choose one…" [selected]
+              - option "General question"
+              - option "About a book, course or offering"
+              - option "Book a session or consultation"
+              - option "Meet in person or join a group discussion"
+              - option "Invite to speak or join a talk show"
+              - option "Collaboration or partnership"
+              - option "Feedback or testimonial"
+              - option "Something else"
+          - generic [ref=e50]:
+            - generic [ref=e51]: Subject *
+            - textbox "Subject" [ref=e52]
+          - generic [ref=e53]:
+            - generic [ref=e54]: Your message *
+            - textbox "Your message" [ref=e55]
+            - generic [ref=e56]: 0/2000
+        - group "How should we reply?" [ref=e57]:
+          - generic [ref=e59]:
+            - generic [ref=e60]: Preferred way to reach you
+            - combobox "Preferred way to reach you" [ref=e61]:
+              - option "Email is fine" [selected]
+              - option "Email"
+              - option "Phone call"
+              - option "WhatsApp"
+              - option "Any"
+          - generic [ref=e63]:
+            - text: Leave this empty
+            - textbox [ref=e64]
+          - generic [ref=e65] [cursor=pointer]:
+            - checkbox "I agree that Ravi may contact me using the details above about this enquiry." [ref=e66]
+            - generic [ref=e67]: I agree that Ravi may contact me using the details above about this enquiry.
+        - button "Send enquiry" [ref=e68] [cursor=pointer]
+      - complementary [ref=e71]:
+        - heading "Prefer to reach out directly?" [level=3] [ref=e72]
+        - list [ref=e73]:
+          - listitem [ref=e74]:
+            - link "owner@example.test" [ref=e78] [cursor=pointer]:
+              - /url: mailto:owner@example.test
+          - listitem [ref=e79]: Bengaluru
+        - link "Email" [ref=e84] [cursor=pointer]:
+          - /url: mailto:owner@example.test
+  - contentinfo [ref=e88]:
+    - generic [ref=e89]:
+      - generic [ref=e90]: Ravi
+      - link "Email" [ref=e93] [cursor=pointer]:
+        - /url: mailto:owner@example.test
+      - generic [ref=e97]: © 2026 Ravi

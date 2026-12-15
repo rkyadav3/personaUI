@@ -1,0 +1,7 @@
+# This application folder can also be used as a standalone client repository.
+**/node_modules/
+**/dist/
+**/.vercel/
+**/.env
+**/.env.*
+!**/.env.example

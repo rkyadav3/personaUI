@@ -1,0 +1,91 @@
+- generic [ref=e3]:
+  - link "Skip to profiles" [ref=e4] [cursor=pointer]:
+    - /url: "#directory-content"
+  - banner [ref=e5]:
+    - link "Persona home" [ref=e6] [cursor=pointer]:
+      - /url: /
+      - text: Persona
+    - navigation "Account" [ref=e8]:
+      - link "Login" [ref=e9] [cursor=pointer]:
+        - /url: /admin
+  - region "Explore profiles" [ref=e15]:
+    - paragraph [ref=e16]:
+      - generic [aria-hidden] [ref=e17]: ❧
+      - generic [aria-hidden] [ref=e18]: ❧
+    - heading [level=1] [ref=e19]:
+      - text: Explore
+      - emphasis [ref=e20]: profiles
+    - paragraph [ref=e21]: Browse profiles and discover what they offer.
+    - search [ref=e22]:
+      - searchbox "Search profiles, expertise, or industries" [ref=e26]
+      - button "Search directory" [ref=e27] [cursor=pointer]
+  - main [ref=e30]:
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - article "Featured professional" [ref=e33]:
+          - generic [ref=e35]: DK
+          - generic [ref=e36]:
+            - generic [ref=e37]: Featured Creator
+            - heading "Dev Kumar" [level=2] [ref=e40]
+            - generic "Profile tags" [ref=e41]: Hero
+            - paragraph [ref=e43]: Building useful tools and sharing what I learn.
+            - list "Expertise" [ref=e44]:
+              - listitem [ref=e45]: Design
+              - listitem [ref=e46]: Research
+          - generic [ref=e47]:
+            - generic [ref=e51]:
+              - strong [ref=e52]: New
+              - generic [ref=e53]: 0 offering reviews
+            - generic [ref=e58]:
+              - strong [ref=e59]: "20"
+              - generic [ref=e60]: profile views
+            - generic [ref=e64]:
+              - strong [ref=e65]: "0"
+              - generic [ref=e66]: offering interactions
+            - link "View Profile" [ref=e67] [cursor=pointer]:
+              - /url: /p/dev
+        - region "Featured Profiles" [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - heading "Featured Profiles" [level=2] [ref=e74]
+              - paragraph [ref=e75]: Explore published profiles and discover what they offer.
+            - generic [ref=e76]:
+              - button "Previous profiles" [ref=e77] [cursor=pointer]
+              - button "Next profiles" [ref=e80] [cursor=pointer]
+          - generic [ref=e83]:
+            - link "View Dev Kumar’s profile" [ref=e84] [cursor=pointer]:
+              - /url: /p/dev
+              - generic [ref=e86]: DK
+              - heading "Dev Kumar" [level=3] [ref=e87]
+              - generic "Profile tags" [ref=e88]: Hero
+              - paragraph [ref=e90]: Design · Research
+              - generic [ref=e91]:
+                - generic "0 offering reviews" [ref=e92]: New
+                - generic "Profile views" [ref=e95]: "20"
+                - generic "Offering interactions" [ref=e99]: "0"
+            - link "View Maya Patel’s profile" [ref=e102] [cursor=pointer]:
+              - /url: /p/maya
+              - generic [ref=e104]: MP
+              - heading "Maya Patel" [level=3] [ref=e105]
+              - generic "Profile tags" [ref=e106]: Special
+              - paragraph [ref=e108]: Design · Research
+              - generic [ref=e109]:
+                - generic "0 offering reviews" [ref=e110]: New
+                - generic "Profile views" [ref=e113]: "20"
+                - generic "Offering interactions" [ref=e117]: "0"
+          - generic [ref=e120]:
+            - text: Sort profiles
+            - combobox "Sort profiles" [ref=e121]:
+              - option "Top rated" [selected]
+              - option "Most viewed"
+              - option "Newest"
+              - option "Name A–Z"
+      - complementary "Store items" [ref=e122]:
+        - generic [ref=e123]:
+          - heading "Store items" [level=2] [ref=e124]
+          - button "Browse products" [ref=e125] [cursor=pointer]: View All
+        - paragraph [ref=e128]: Published products and offerings will appear here.
+  - contentinfo [ref=e129]:
+    - generic [ref=e130]: Persona ·
+    - link "Join with an invitation" [ref=e131] [cursor=pointer]:
+      - /url: /invite

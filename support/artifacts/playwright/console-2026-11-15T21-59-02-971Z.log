@@ -1,0 +1,178 @@
+[     708ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5181/tests/browser/organization.fixture.jsx:1
+[     821ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5181/favicon.ico:1
+[   34611ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[   34668ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[   34668ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[   58178ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[   58191ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[   58191ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[  141245ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[  141259ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[  141259ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[  142280ms] TypeError: (topics || []).map is not a function
+    at ListView (http://127.0.0.1:5181/src/pages/Writing.jsx:168:55)
+    at renderWithHooks (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:11548:26)
+    at updateFunctionComponent (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:14582:28)
+    at beginWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:15924:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3674:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3699:24)
+    at invokeGuardedCallback (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3733:39)
+    at beginWork$1 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19765:15)
+    at performUnitOfWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19198:20)
+    at workLoopSync (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19137:13)
+[  142285ms] TypeError: (topics || []).map is not a function
+    at ListView (http://127.0.0.1:5181/src/pages/Writing.jsx:168:55)
+    at renderWithHooks (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:11548:26)
+    at updateFunctionComponent (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:14582:28)
+    at beginWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:15924:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3674:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3699:24)
+    at invokeGuardedCallback (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3733:39)
+    at beginWork$1 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19765:15)
+    at performUnitOfWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19198:20)
+    at workLoopSync (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19137:13)
+[  142287ms] [ERROR] The above error occurred in the <ListView> component:
+
+    at ListView (http://127.0.0.1:5181/src/pages/Writing.jsx:146:21)
+    at Writing (http://127.0.0.1:5181/src/pages/Writing.jsx:871:35)
+    at RenderedRoute (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4112:5)
+    at Outlet (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4518:26)
+    at main
+    at div
+    at div
+    at Inner (http://127.0.0.1:5181/src/components/Layout.jsx:275:18)
+    at ToastProvider (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:2302:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:1397:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:3709:37)
+    at GlassProvider (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:976:3)
+    at GlassSystemProvider (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:3715:3)
+    at GlassShell (http://127.0.0.1:5181/src/components/GlassShell.jsx:20:38)
+    at Layout (http://127.0.0.1:5181/src/components/Layout.jsx:263:34)
+    at RenderedRoute (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4112:5)
+    at Routes (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4582:5)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5181/src/lib/auth.jsx:26:32)
+    at App
+    at Router (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4525:15)
+    at BrowserRouter (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:5263:5)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:14032
+[  142288ms] TypeError: (topics || []).map is not a function
+    at ListView (http://127.0.0.1:5181/src/pages/Writing.jsx:168:55)
+    at renderWithHooks (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:11548:26)
+    at updateFunctionComponent (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:14582:28)
+    at beginWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:15924:22)
+    at beginWork$1 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19753:22)
+    at performUnitOfWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19198:20)
+    at workLoopSync (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19137:13)
+    at renderRootSync (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19116:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:18736:28)
+    at performConcurrentWorkOnRoot (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:18684:30)
+[  221940ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[  221956ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[  221956ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[  222015ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5181/api/admin:1
+[  222208ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[  222220ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[  222220ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[  454196ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "username"): (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:5181/admin/settings?tab=account:1
+[  454197ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:5181/admin/settings?tab=account:1
+[  462179ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at PurchaseList (http://127.0.0.1:5181/src/pages/Purchases.jsx:307:18)
+    at renderWithHooks (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:11548:26)
+    at updateFunctionComponent (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:14582:28)
+    at beginWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:15924:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3674:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3699:24)
+    at invokeGuardedCallback (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3733:39)
+    at beginWork$1 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19765:15)
+    at performUnitOfWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19198:20)
+    at workLoopSync (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19137:13)
+[  462184ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at PurchaseList (http://127.0.0.1:5181/src/pages/Purchases.jsx:307:18)
+    at renderWithHooks (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:11548:26)
+    at updateFunctionComponent (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:14582:28)
+    at beginWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:15924:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3674:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3699:24)
+    at invokeGuardedCallback (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:3733:39)
+    at beginWork$1 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19765:15)
+    at performUnitOfWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19198:20)
+    at workLoopSync (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19137:13)
+[  462184ms] [ERROR] The above error occurred in the <PurchaseList> component:
+
+    at PurchaseList (http://127.0.0.1:5181/src/pages/Purchases.jsx:223:31)
+    at Purchases (http://127.0.0.1:5181/src/pages/Purchases.jsx:427:17)
+    at RenderedRoute (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4112:5)
+    at Outlet (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4518:26)
+    at main
+    at div
+    at div
+    at Inner (http://127.0.0.1:5181/src/components/Layout.jsx:275:18)
+    at ToastProvider (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:2302:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:1397:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:3709:37)
+    at GlassProvider (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:976:3)
+    at GlassSystemProvider (http://127.0.0.1:5181/node_modules/.vite/deps/open-glass-ui.js?v=24c78518:3715:3)
+    at GlassShell (http://127.0.0.1:5181/src/components/GlassShell.jsx:20:38)
+    at Layout (http://127.0.0.1:5181/src/components/Layout.jsx:263:34)
+    at RenderedRoute (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4112:5)
+    at Routes (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4582:5)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5181/src/lib/auth.jsx:26:32)
+    at App
+    at Router (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4525:15)
+    at BrowserRouter (http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:5263:5)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:14032
+[  462185ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at PurchaseList (http://127.0.0.1:5181/src/pages/Purchases.jsx:307:18)
+    at renderWithHooks (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:11548:26)
+    at updateFunctionComponent (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:14582:28)
+    at beginWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:15924:22)
+    at beginWork$1 (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19753:22)
+    at performUnitOfWork (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19198:20)
+    at workLoopSync (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19137:13)
+    at renderRootSync (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:19116:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:18736:28)
+    at performConcurrentWorkOnRoot (http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:18684:30)
+[  479151ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[  479174ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[  479174ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 1191876ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[ 1191900ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 1191900ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 1409257ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://127.0.0.1:5181/api/persona-proxy:1
+[ 1897904ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[ 1897956ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 1897956ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 2406211ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5182/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=ab3b5d87:21609
+[ 2406340ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5182/favicon.ico:1
+[ 2418901ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5182/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=ab3b5d87:21609
+[ 3347761ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "username"): (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:5182/tests/browser/admin-workflow.html?route=/admin/writing:1
+[ 3347762ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:5182/tests/browser/admin-workflow.html?route=/admin/writing:1
+[ 3392664ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "username"): (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:5182/tests/browser/admin-workflow.html?route=/admin/writing:1
+[ 3392665ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:5182/tests/browser/admin-workflow.html?route=/admin/writing:1
+[ 3902622ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5182/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=ab3b5d87:21609
+[ 3977073ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[ 3977121ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 3977121ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4335788ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[ 4335811ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4335811ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4389646ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[ 4389663ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4389663ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4390837ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[ 4390852ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4390852ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4391472ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[ 4391486ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4391486ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4541054ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5181/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=6ae0fa72:21551
+[ 4541102ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417
+[ 4541103ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5181/node_modules/.vite/deps/react-router-dom.js?v=843b7768:4417

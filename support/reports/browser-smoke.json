@@ -1,0 +1,72 @@
+[
+  {
+    "fixture": "governance",
+    "title": "Platform governance test",
+    "renderedChildren": 1,
+    "headings": [
+      "SuperAdmin dashboard"
+    ],
+    "errors": []
+  },
+  {
+    "fixture": "admin-workflow",
+    "title": "Admin workflow regression fixture",
+    "renderedChildren": 1,
+    "headings": [
+      "Files & notes"
+    ],
+    "errors": []
+  },
+  {
+    "fixture": "chat",
+    "title": "Chat regression fixture",
+    "renderedChildren": 1,
+    "headings": [
+      "Chat with Ravi"
+    ],
+    "errors": []
+  },
+  {
+    "fixture": "navigation",
+    "title": "Public navigation preview",
+    "renderedChildren": 1,
+    "headings": [
+      "Activity"
+    ],
+    "errors": []
+  },
+  {
+    "fixture": "purchase-recovery",
+    "title": "Purchase recovery regression fixture",
+    "renderedChildren": 1,
+    "headings": [],
+    "errors": []
+  },
+  {
+    "fixture": "settings",
+    "title": "Public page settings fixture",
+    "renderedChildren": 1,
+    "headings": [
+      "Public page editor"
+    ],
+    "errors": []
+  },
+  {
+    "fixture": "direct-editing",
+    "title": "Same UI — direct editing demo",
+    "renderedChildren": 1,
+    "headings": [
+      "Public page editor"
+    ],
+    "errors": []
+  },
+  {
+    "fixture": "settings-refinement",
+    "title": "Settings — readability preview",
+    "renderedChildren": 2,
+    "headings": [
+      "Public page editor"
+    ],
+    "errors": []
+  }
+]

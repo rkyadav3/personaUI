@@ -1,0 +1,224 @@
+[     986ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[    1100ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[    1100ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[    1135ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5175/favicon.ico:1
+[   97057ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "username"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:5175/prototype.html#/public/register:1
+[  190765ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://goo.gl/9p2vKq) %o @ http://localhost:5175/prototype.html#/admin/settings:1
+[  206244ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  206282ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  206282ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  206366ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://goo.gl/9p2vKq) %o @ http://localhost:5175/prototype.html#/admin/settings:1
+[  358454ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  358498ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  358499ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  607490ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  607550ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  607550ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  660803ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  660825ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  660826ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  661713ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  661722ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  661722ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  661931ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  661949ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  661950ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  662133ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  662147ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  662147ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  662310ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  662327ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  662327ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  686942ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794687879363:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3699:24)
+    at invokeGuardedCallback (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3733:39)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19765:15)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+[  686945ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794687879363:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3699:24)
+    at invokeGuardedCallback (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3733:39)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19765:15)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+[  686947ms] [ERROR] The above error occurred in the <AdminScreens> component:
+
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794687879363:40:26)
+    at main
+    at div
+    at div
+    at Demo (http://localhost:5175/src/prototype/Demo.jsx?t=1794687879364:69:20)
+    at Router (http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4525:15)
+    at HashRouter (http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:5299:5)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14032
+[  686949ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794687879363:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19753:22)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+    at renderRootSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19116:15)
+    at recoverFromConcurrentError (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:18736:28)
+    at performSyncWorkOnRoot (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:18879:28)
+[  687171ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  687190ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  687190ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  690082ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794687882482:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3699:24)
+    at invokeGuardedCallback (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3733:39)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19765:15)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+[  690085ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794687882482:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3699:24)
+    at invokeGuardedCallback (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3733:39)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19765:15)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+[  690086ms] [ERROR] The above error occurred in the <AdminScreens> component:
+
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794687882482:40:26)
+    at main
+    at div
+    at div
+    at Demo (http://localhost:5175/src/prototype/Demo.jsx?t=1794687882596:112:20)
+    at Router (http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4525:15)
+    at HashRouter (http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:5299:5)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14032
+[  690087ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794687882482:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19753:22)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+    at renderRootSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19116:15)
+    at recoverFromConcurrentError (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:18736:28)
+    at performSyncWorkOnRoot (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:18879:28)
+[  690286ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  690304ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  690304ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  742349ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://goo.gl/9p2vKq) %o @ http://localhost:5175/prototype.html#/admin/settings:1
+[  816745ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794688008882:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3699:24)
+    at invokeGuardedCallback (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3733:39)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19765:15)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+[  816747ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794688008882:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3699:24)
+    at invokeGuardedCallback (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3733:39)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19765:15)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+[  816748ms] [ERROR] The above error occurred in the <AdminScreens> component:
+
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794688008882:40:26)
+    at main
+    at div
+    at div
+    at Demo (http://localhost:5175/src/prototype/Demo.jsx?t=1794688008872:112:20)
+    at Router (http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4525:15)
+    at HashRouter (http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:5299:5)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14032
+[  816750ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794688008882:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19753:22)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+    at renderRootSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19116:15)
+    at recoverFromConcurrentError (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:18736:28)
+    at performSyncWorkOnRoot (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:18879:28)
+[  817003ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  817029ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  817030ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  821295ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794688013836:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3699:24)
+    at invokeGuardedCallback (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3733:39)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19765:15)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+[  821298ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794688013836:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3699:24)
+    at invokeGuardedCallback (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:3733:39)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19765:15)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+[  821298ms] [ERROR] The above error occurred in the <AdminScreens> component:
+
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794688013836:40:26)
+    at main
+    at div
+    at div
+    at Demo (http://localhost:5175/src/prototype/Demo.jsx?t=1794688013790:112:20)
+    at Router (http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4525:15)
+    at HashRouter (http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:5299:5)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14032
+[  821301ms] TypeError: Cannot destructure property 'page' of 'useDemo(...)' as it is null.
+    at AdminScreens (http://localhost:5175/src/prototype/AdminScreens.jsx?t=1794688013836:40:11)
+    at renderWithHooks (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:11548:26)
+    at mountIndeterminateComponent (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:14926:21)
+    at beginWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:15914:22)
+    at beginWork$1 (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19753:22)
+    at performUnitOfWork (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19198:20)
+    at workLoopSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19137:13)
+    at renderRootSync (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:19116:15)
+    at recoverFromConcurrentError (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:18736:28)
+    at performSyncWorkOnRoot (http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:18879:28)
+[  821563ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5175/node_modules/.vite/deps/chunk-5LUJUZZY.js?v=608860c2:21551
+[  821586ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417
+[  821586ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://localhost:5175/node_modules/.vite/deps/react-router-dom.js?v=608860c2:4417

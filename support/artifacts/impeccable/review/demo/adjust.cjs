@@ -1,0 +1,13 @@
+const fs = require('node:fs');
+const source = 'src/prototype/AdminScreens.jsx';
+let text = fs.readFileSync(source, 'utf8');
+text = text.replace('const { open, notify } = useDemo();', 'const { open, notify, enquiries } = useDemo();');
+text = text.replace("[['Workshop for our design team', 'Rhea Das', 'Could you run a workshop for our team next month?'], ['A possible collaboration', 'Dev Malik', 'I would like to discuss a research collaboration.']]", 'enquiries.map(e => [e.name, e.sender, e.body])');
+text = text.replace("item: { name, sender, body, date: 'Today', status: 'Open', id: name }", "item: enquiries.find(e => e.name === name) || { name, sender, body, date: 'Today', status: 'Open', id: name }");
+text = text.replace('<Field label="Form heading" defaultValue="Let’s start a conversation." />', '<Field label="Form heading" value={state.contactHeading || "Let’s start a conversation."} onChange={event => update("contactHeading", event.target.value)} />');
+text = text.replace('<Field label="Submit button text" defaultValue="Send enquiry" />', '<Field label="Submit button text" value={state.contactButton || "Send enquiry"} onChange={event => update("contactButton", event.target.value)} />');
+text = text.replace('<TextArea label="Footer text" placeholder="Add a short footer message" />', '<TextArea label="Footer text" value={state.footer || "Independent work. Meaningful conversations."} onChange={event => update("footer", event.target.value)} />');
+fs.writeFileSync(source, text);
+const publicSource = 'src/prototype/PublicScreens.jsx';
+text = fs.readFileSync(publicSource, 'utf8').replace('profile, signedIn, setSignedIn }', 'profile, signedIn, setSignedIn, editor }').replace('<span>Independent work. Meaningful conversations.</span>', '<span>{editor.footer || "Independent work. Meaningful conversations."}</span>');
+fs.writeFileSync(publicSource, text);

@@ -1,0 +1,17 @@
+// Public, read-only: GET /api/home returns the member cards and every public offering for the home page.
+import { createTagService } from '../server/tags.js';
+import { homeFeed } from '../server/home.js';
+import { createPlatformService } from '../server/platform.js';
+
+export default async function handler(req, res) {
+  res.setHeader('Cache-Control', 'no-store');
+  if (req.method !== 'GET') return res.status(405).json({ error: 'GET only' });
+  try {
+    const [feed, settings, tagDefinitions] = await Promise.all([homeFeed(), createPlatformService().home(), createTagService().list()]);
+    // The feed is the same for every visitor, so let Vercel's CDN serve it for 30s and refresh it in the background
+    // afterwards. Most home page visits then skip the database entirely. Browsers still revalidate every time.
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=30, stale-while-revalidate=300');
+    return res.status(200).json({ ...feed, name: settings.siteName || feed.name, settings, tagDefinitions });
+  }
+  catch (e) { console.error(e); res.setHeader('Cache-Control', 'no-store'); return res.status(500).json({ error: 'Could not load the members right now.' }); }
+}

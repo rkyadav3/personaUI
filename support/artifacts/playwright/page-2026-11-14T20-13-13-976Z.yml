@@ -1,0 +1,138 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - strong [ref=e5]: Persona UI demo
+      - generic [ref=e6]: Sample data · changes stay in this tab
+    - generic [ref=e7]:
+      - combobox "Preview account" [ref=e8] [cursor=pointer]:
+        - option "Admin" [selected]
+        - option "SuperAdmin"
+        - option "Visitor"
+      - button "All screens" [ref=e9] [cursor=pointer]
+  - generic [ref=e13]:
+    - complementary [ref=e14]:
+      - link "p persona ." [ref=e15] [cursor=pointer]:
+        - /url: "#/admin/overview"
+        - generic [ref=e16]: p
+        - text: persona
+        - generic [ref=e17]: .
+      - generic [ref=e22]:
+        - text: Ananya’s studio
+        - generic [ref=e23]: Admin account
+      - navigation "Admin navigation" [ref=e24]:
+        - button "Overview" [ref=e25] [cursor=pointer]
+        - button "Store" [ref=e30] [cursor=pointer]
+        - button "Activity" [ref=e35] [cursor=pointer]
+        - button "Content & knowledge" [ref=e40] [cursor=pointer]
+        - button "Inbox 3" [ref=e45] [cursor=pointer]:
+          - generic [ref=e49]: Inbox
+          - generic [ref=e50]: "3"
+        - button "Invite" [ref=e51] [cursor=pointer]
+        - button "Settings" [ref=e57] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "View public page" [ref=e62] [cursor=pointer]
+        - generic [ref=e66]:
+          - generic [ref=e67]: AR
+          - generic [ref=e68]:
+            - text: Ananya Rao
+            - generic [ref=e69]: Personal workspace
+        - button "Log out" [ref=e70] [cursor=pointer]
+    - generic [ref=e73]:
+      - banner [ref=e74]:
+        - generic [ref=e76]:
+          - text: Studio
+          - generic [ref=e77]: /
+          - strong [ref=e78]: Overview
+        - generic [ref=e79]:
+          - button "Assistant" [ref=e80] [cursor=pointer]
+          - button "View notifications" [ref=e83] [cursor=pointer]
+      - main [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - heading "Good morning, Ananya." [level=1] [ref=e90]
+              - paragraph [ref=e91]: A clear view of your work, your readers, and what comes next.
+            - button "Add new product" [ref=e93] [cursor=pointer]
+          - status [ref=e96]:
+            - generic [ref=e99]:
+              - text: "While you were away: 3 sales, 12 conversations, and 2 enquiries."
+              - strong [ref=e100]: Your full activity stays available below.
+            - button "Dismiss activity highlight" [ref=e101] [cursor=pointer]
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - generic [ref=e106]:
+                - generic [ref=e110]:
+                  - heading "Your studio assistant" [level=2] [ref=e111]
+                  - paragraph [ref=e112]: Working with Ananya Rao’s workspace.
+                - generic [ref=e113]: UI simulation
+              - generic [ref=e115]:
+                - heading "What would you like to work on?" [level=3] [ref=e116]
+                - paragraph [ref=e117]: Understand your activity, organise your work, or preview a page change.
+                - generic [ref=e118]:
+                  - button "Explain my sales" [ref=e119] [cursor=pointer]
+                  - button "Make the text larger" [ref=e122] [cursor=pointer]
+                  - button "Center my contact form" [ref=e125] [cursor=pointer]
+                  - button "Create a product" [ref=e128] [cursor=pointer]
+              - generic [ref=e131]:
+                - textbox "Ask the assistant" [ref=e132]:
+                  - /placeholder: Ask or describe a change…
+                - button "Send to assistant" [disabled] [ref=e133]
+              - paragraph [ref=e136]: Scripted demo replies · no AI connection
+            - generic [ref=e137]:
+              - generic [ref=e138]:
+                - heading "Since your last visit" [level=2] [ref=e139]
+                - generic [ref=e140]: Today
+              - button "2 new enquiries Workshop and collaboration requests" [ref=e141] [cursor=pointer]:
+                - generic [ref=e146]:
+                  - strong [ref=e147]: 2 new enquiries
+                  - generic [ref=e148]: Workshop and collaboration requests
+              - button "3 new book orders ₹2,397 · deliveries completed" [ref=e151] [cursor=pointer]:
+                - generic [ref=e156]:
+                  - strong [ref=e157]: 3 new book orders
+                  - generic [ref=e158]: ₹2,397 · deliveries completed
+              - button "12 visitor conversations Design, research, and your new guide" [ref=e161] [cursor=pointer]:
+                - generic [ref=e165]:
+                  - strong [ref=e166]: 12 visitor conversations
+                  - generic [ref=e167]: Design, research, and your new guide
+              - button "View full activity" [ref=e170] [cursor=pointer]
+          - generic [ref=e173]:
+            - generic [ref=e174]:
+              - generic [ref=e175]: Your revenue
+              - strong [ref=e176]: ₹18,400
+              - generic [ref=e177]: +18%
+            - generic [ref=e180]:
+              - generic [ref=e181]: Profile views
+              - strong [ref=e182]: 1,248
+              - generic [ref=e183]: +24%
+            - generic [ref=e186]:
+              - generic [ref=e187]: Conversations
+              - strong [ref=e188]: "86"
+              - generic [ref=e189]: "+12"
+          - figure "Sales over the last 7 days" [ref=e192]:
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - generic [ref=e196]: "900"
+                - generic [ref=e198]: Mon
+              - generic [ref=e199]:
+                - generic [ref=e200]: 1,600
+                - generic [ref=e202]: Tue
+              - generic [ref=e203]:
+                - generic [ref=e204]: 1,100
+                - generic [ref=e206]: Wed
+              - generic [ref=e207]:
+                - generic [ref=e208]: 2,400
+                - generic [ref=e210]: Thu
+              - generic [ref=e211]:
+                - generic [ref=e212]: 1,750
+                - generic [ref=e214]: Fri
+              - generic [ref=e215]:
+                - generic [ref=e216]: 2,800
+                - generic [ref=e218]: Sat
+              - generic [ref=e219]:
+                - generic [ref=e220]: 3,200
+                - generic [ref=e222]: Sun
+            - paragraph [ref=e223]: INR · sample data
+          - generic [ref=e224]:
+            - button "Previous overview layout" [ref=e225] [cursor=pointer]
+            - generic [ref=e228]: Overview A · Assistant first
+            - button "Next overview layout" [ref=e229] [cursor=pointer]
