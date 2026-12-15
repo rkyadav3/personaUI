@@ -1,0 +1,128 @@
+/* Resume-style templates for the Jobs Profile Home page (ResumeTemplate.jsx). */
+.resume{--resume-ink:#17251c;--resume-muted:#56665b;--resume-line:#d9e4dc;--resume-paper:#fff;--resume-tint:color-mix(in srgb,var(--resume-accent) 8%,#fff);position:relative;max-width:900px;margin-inline:auto;background:var(--resume-paper);color:var(--resume-ink);font-family:'Figtree',system-ui,sans-serif;font-size:.97rem;line-height:1.6;border-radius:18px;box-shadow:0 1px 2px #0b2a170d,0 18px 50px #0b2a1714;overflow:hidden;overflow-wrap:anywhere;text-align:left}
+.resume.is-dark{--resume-ink:#e9f2ec;--resume-muted:#a9bcaf;--resume-line:#34473b;--resume-paper:#16221b;--resume-tint:color-mix(in srgb,var(--resume-accent) 18%,#16221b)}
+.resume h1,.resume h2,.resume h3{color:inherit;margin:0;letter-spacing:-.01em}
+.resume a{color:var(--resume-accent);text-decoration:underline;text-underline-offset:2px}
+.resume.is-dark a{color:color-mix(in srgb,var(--resume-accent) 45%,#fff)}
+.resume-header{display:flex;gap:24px;align-items:center;flex-wrap:wrap;padding:40px 44px 28px}
+.resume-photo{width:104px;height:104px;flex:none;object-fit:cover;border-radius:50%}
+.resume-heading{flex:1 1 320px;min-width:0}
+.resume-header h1{font-family:'Newsreader',Georgia,serif;font-size:clamp(2rem,4.4vw,2.9rem);line-height:1.1;text-wrap:balance}
+.resume-headline{margin:8px 0 0;font-size:1.12rem;font-weight:600;color:var(--resume-accent)}
+.resume.is-dark .resume-headline{color:color-mix(in srgb,var(--resume-accent) 45%,#fff)}
+.resume-intro{margin:12px 0 0;color:var(--resume-muted);white-space:pre-wrap;max-width:68ch}
+.resume-contact{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.92rem}
+.resume-contact li{display:flex;flex-direction:column;min-width:0}
+.resume-contact-label{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--resume-muted)}
+.resume-main,.resume-side{padding:0 44px 40px;min-width:0}
+.resume-block{padding-top:22px}
+.resume-block h2{font-family:'Figtree',system-ui,sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--resume-accent);margin-bottom:10px}
+.resume.is-dark .resume-block h2{color:color-mix(in srgb,var(--resume-accent) 45%,#fff)}
+.resume-entry+.resume-entry{margin-top:16px}
+.resume-entry-head{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+.resume-entry h3{font-size:1.02rem;font-weight:700;font-family:'Figtree',system-ui,sans-serif}
+.resume-entry-date{flex:none;font-size:.86rem;color:var(--resume-muted);font-variant-numeric:tabular-nums}
+.resume-entry-meta{margin:2px 0 0;color:var(--resume-muted);font-size:.93rem}
+.resume-prose{margin:6px 0 0;white-space:pre-wrap;max-width:70ch}
+.resume-block-about .resume-prose,.resume-block-knowledge .resume-prose{margin-top:0}
+.resume-skills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.resume-skills li{display:inline-flex;align-items:baseline;gap:6px;padding:5px 12px;border-radius:999px;background:var(--resume-tint);border:1px solid color-mix(in srgb,var(--resume-accent) 22%,transparent);font-size:.9rem;font-weight:600}
+.resume-skills small{font-weight:500;color:var(--resume-muted);font-size:.78rem;white-space:nowrap}
+.resume-list{margin:0;padding-left:18px}.resume-list li+li{margin-top:4px}
+.resume-answers{margin:0}.resume-answers>div+div{margin-top:14px}.resume-answers dt{font-weight:700}.resume-answers dd{margin:2px 0 0}
+.resume-empty{padding:0 44px 40px;color:var(--resume-muted)}
+.resume-columns{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr)}
+
+/* Classic: centred heading, ruled sections, serif titles. */
+.resume-classic .resume-header{flex-direction:column;text-align:center;border-bottom:3px double var(--resume-line);margin:0 44px;padding-inline:0}
+.resume-classic .resume-heading{flex-basis:auto}.resume-classic .resume-intro{margin-inline:auto}
+.resume-classic .resume-contact{justify-content:center}
+.resume-classic .resume-main{padding-top:6px}
+.resume-classic .resume-block h2{font-family:'Newsreader',Georgia,serif;font-size:1.25rem;letter-spacing:0;text-transform:none;color:inherit;border-bottom:1px solid var(--resume-line);padding-bottom:6px}
+
+/* Modern: accent rule and tinted sidebar. */
+.resume-modern{border-top:8px solid var(--resume-accent)}
+.resume-modern .resume-header{border-bottom:1px solid var(--resume-line)}
+.resume-modern .resume-side{background:var(--resume-tint);padding:26px 26px 40px}
+.resume-modern .resume-side .resume-contact{flex-direction:column;gap:12px}
+.resume-modern .resume-main{padding:4px 40px 40px}
+.resume-modern .resume-main .resume-entry{padding-left:16px;border-left:2px solid var(--resume-line)}
+
+/* Minimal: section names in a left margin. */
+.resume-minimal{box-shadow:none;border:1px solid var(--resume-line)}
+.resume-minimal .resume-header h1{font-family:'Figtree',system-ui,sans-serif;font-weight:300;letter-spacing:-.03em}
+.resume-minimal .resume-headline{color:var(--resume-muted);font-weight:500}
+.resume-minimal .resume-block{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding-top:26px;margin-top:4px;border-top:1px solid var(--resume-line)}
+.resume-minimal .resume-block h2{color:var(--resume-muted);font-weight:700;margin:2px 0 0}
+.resume-minimal .resume-skills li{background:none;border-color:var(--resume-line)}
+
+/* Creative: accent header band and card sections. */
+.resume-creative{background:color-mix(in srgb,var(--resume-accent) 5%,var(--resume-paper))}
+.resume-creative .resume-header{background:linear-gradient(135deg,var(--resume-accent),color-mix(in srgb,var(--resume-accent) 55%,#0b1f14));color:#fff;padding-bottom:40px}
+.resume-creative .resume-header .resume-headline{color:#fff;opacity:.92}.resume-creative .resume-intro{color:#ffffffd9}
+.resume-creative .resume-photo{border:4px solid #ffffffcc;width:120px;height:120px}
+.resume-creative .resume-columns{margin-top:-18px}
+.resume-creative .resume-side,.resume-creative .resume-main{padding:0 22px 32px}
+.resume-creative .resume-side{padding-left:32px}.resume-creative .resume-main{padding-right:32px}
+.resume-creative .resume-block{background:var(--resume-paper);border:1px solid var(--resume-line);border-radius:16px;padding:18px 20px;margin-top:14px;box-shadow:0 8px 24px #0b2a170f}
+.resume-creative .resume-side .resume-contact{flex-direction:column;gap:12px;background:var(--resume-paper);border:1px solid var(--resume-line);border-radius:16px;padding:18px 20px;margin-top:14px}
+
+@media(max-width:720px){
+  .resume-header{padding:28px 22px 20px}.resume-classic .resume-header{margin:0 22px}
+  .resume-main,.resume-side,.resume-empty{padding:0 22px 28px}
+  .resume-columns{grid-template-columns:minmax(0,1fr)}
+  .resume-modern .resume-side{padding:20px 22px 24px}.resume-modern .resume-main{padding:4px 22px 28px}
+  .resume-creative .resume-side,.resume-creative .resume-main{padding:0 16px 20px}
+  .resume-minimal .resume-block{grid-template-columns:minmax(0,1fr);gap:8px}
+  .resume-entry-head{flex-direction:column;gap:0}
+}
+@media print{
+  .resume{box-shadow:none;border-radius:0;max-width:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .resume-block,.resume-entry{break-inside:avoid}
+}
+
+/* Template picker and arranger in the HOME dashboard (ResumeDesigner.jsx). */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.resume-designer{display:grid;gap:30px}
+.resume-designer h3{font-family:'Figtree',system-ui,sans-serif;font-size:1.05rem;margin:0 0 12px}
+.resume-template-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.resume-template-card{display:flex;flex-direction:column;gap:6px;padding:10px 10px 14px;border:1px solid #dce8e0;border-radius:16px;background:#ffffffb8;color:#18251e;font:inherit;text-align:left;cursor:pointer;backdrop-filter:blur(10px);transition:border-color .15s,box-shadow .15s,transform .15s}
+.resume-template-card:hover:not(:disabled){border-color:#9fcdb1;transform:translateY(-1px)}
+.resume-template-card.active{border-color:#128044;box-shadow:0 0 0 3px #12804426}
+.resume-template-card:focus-visible{outline:2px solid #128044;outline-offset:2px}
+.resume-template-card strong{display:flex;align-items:center;gap:6px;font-size:.95rem;padding:0 4px}
+.resume-template-card strong svg{color:#128044}
+.resume-template-card>span:last-child{font-size:.82rem;line-height:1.45;color:#5c6c61;padding:0 4px}
+.resume-style-row{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}.resume-style-row .f{min-width:150px;margin:0}
+.resume-style-row input[type=color]{min-height:42px;padding:4px;width:100%}
+/* Schematic thumbnails */
+.resume-thumb{display:flex;flex-direction:column;gap:6px;height:118px;padding:10px;border-radius:10px;background:#fff;border:1px solid #e6eee9;overflow:hidden}
+.resume-thumb i,.resume-thumb b,.resume-thumb em{display:block;border-radius:3px;background:#dfe7e2}
+.t-head{display:flex;gap:6px;align-items:center}.t-head>span{flex:1;display:grid;gap:4px}
+.t-head b{height:8px;width:70%;background:#2b3a31}.t-head em{height:5px;width:45%;background:var(--resume-accent)}
+.t-photo{width:18px;height:18px;border-radius:50%!important;flex:none;display:none!important}
+.t-body{flex:1;display:flex;gap:6px}.t-side,.t-main{display:flex;flex-direction:column;gap:5px}.t-main{flex:1}.t-side{display:none}
+.t-body i{height:5px}.t-main i:nth-child(odd){width:40%;background:var(--resume-accent);opacity:.7}
+.resume-thumb-standard .t-head b{width:55%}.resume-thumb-standard .t-main i:nth-child(odd){background:#b8c6bd}
+.resume-thumb-classic .t-head{text-align:center}.resume-thumb-classic .t-head>span{justify-items:center;border-bottom:2px double #dfe7e2;padding-bottom:5px}
+.resume-thumb-modern{border-top:4px solid var(--resume-accent)}.resume-thumb-modern .t-side{display:flex;width:32%;padding:4px;border-radius:5px;background:color-mix(in srgb,var(--resume-accent) 12%,#fff)}
+.resume-thumb-minimal .t-head b{background:#7b8a80;height:6px}.resume-thumb-minimal .t-main i:nth-child(odd){background:#c5d0c9;opacity:1;width:25%}
+.resume-thumb-creative .t-head{margin:-10px -10px 0;padding:10px;background:var(--resume-accent)}.resume-thumb-creative .t-head b{background:#fff}.resume-thumb-creative .t-head em{background:#ffffffaa}.resume-thumb-creative .t-photo{display:block!important;background:#ffffffcc}
+.resume-thumb-creative .t-side{display:flex;width:32%}.resume-thumb-creative .t-side i,.resume-thumb-creative .t-main i{height:9px;border:1px solid #e6eee9;background:#fff}
+/* Arranger */
+.resume-arrange-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.resume-arrange-head h3{margin:0}
+.resume-arrange-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.resume-arrange-list li{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 12px;border:1px solid #dce8e0;border-radius:14px;background:#ffffffc7;backdrop-filter:blur(8px);cursor:grab}
+.resume-arrange-list li.is-dragging{opacity:.5;border-style:dashed}
+.resume-arrange-list li.is-hidden .resume-arrange-name strong{color:#8a988f;text-decoration:line-through}
+.resume-drag{color:#9aaba0;letter-spacing:-2px;font-weight:700;user-select:none}
+.resume-arrange-name{flex:1 1 220px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.resume-status{font-size:.75rem;font-weight:600;padding:2px 9px;border-radius:999px;background:#eef2ef;color:#4b5b51}
+.resume-status.is-live{background:#e3f5ea;color:#0f6b37}.resume-status.is-private{background:#fff4dc;color:#8a5a00}.resume-status.is-off{background:#f1f1f1;color:#777}
+.resume-arrange-name .btn.link{font-size:.85rem;padding:0}
+.resume-place select{padding:6px 8px;border-radius:10px;font-size:.88rem}
+.resume-show{display:flex;align-items:center;gap:6px;font-size:.9rem}
+.resume-move{display:flex;gap:4px}
+.resume-move button{width:32px;height:32px;border-radius:10px;border:1px solid #dce8e0;background:#fff;color:#2f6b47;font-size:1rem;cursor:pointer}
+.resume-move button:hover:not(:disabled){background:#eef7f1}.resume-move button:disabled{opacity:.4;cursor:default}
+@media(prefers-reduced-motion:reduce){.resume-template-card{transition:none}.resume-template-card:hover:not(:disabled){transform:none}}

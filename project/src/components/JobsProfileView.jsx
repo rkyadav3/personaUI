@@ -1,12 +1,20 @@
-import { JOBS_PROFILE_SECTIONS } from '../../shared/jobsProfile.js';
+import { JOBS_PROFILE_SECTIONS, resumeLayout } from '../../shared/jobsProfile.js';
+import ResumeTemplate, { ANSWER_LABELS } from './resume/ResumeTemplate.jsx';
 import '../styles/jobsProfile.css';
-const LABELS = { natural: 'Being natural', positive: 'Staying positive', mindset: 'Mindset', focus: 'Primary direction', development: 'Development', thoughts: 'Business thoughts', industry: 'Industry', domain: 'Domain', scope: 'Scope', idea: 'Idea', resources: 'Resources needed', viability: 'Viability', story: 'Story', notes: 'Notes', inspiring: 'Who or what inspires me', lessons: 'Lessons learned', not_inspiring: 'What does not inspire me' };
+const LABELS = { ...ANSWER_LABELS, story: 'Story' };
 function Entries({ items, titleKey, subtitleKeys }) {
   return items?.length ? <div className="jobs-profile-entries">{items.map((item, index) => <article key={index}><h3>{item[titleKey]}</h3><p>{subtitleKeys.map(key => item[key]).filter(Boolean).join(' · ')}</p>{item.description && <p className="jobs-profile-prose">{item.description}</p>}</article>)}</div> : null;
 }
 export default function JobsProfileView({ data, preview = false, embedded = false }) {
   const home = data.home || {}, basics = data.sections?.basics?.value;
   const Container = embedded ? 'div' : 'main';
+  if (resumeLayout(home).template !== 'standard') return <div className={`jobs-profile-view is-resume${home.theme === 'dark' ? ' is-dark' : ''}${embedded ? ' is-embedded' : ''}`}>
+    <Container className="jobs-resume-page">
+      {preview && <p role="status" className="jobs-resume-status">Home page preview — only Public sections appear here.</p>}
+      {!embedded && <div className="jobs-resume-toolbar"><button type="button" className="jobs-resume-print" onClick={() => window.print()}>Download as PDF</button></div>}
+      <ResumeTemplate data={data} />
+    </Container>
+  </div>;
   return <div className={`jobs-profile-view${home.theme === 'dark' ? ' is-dark' : ''}${embedded ? ' is-embedded' : ''}`} style={{ '--jobs-accent': home.accent || '#166534' }}>
     <Container className="jobs-profile-document">
       {preview && <p role="status">Home page preview — only Public sections appear here.</p>}
@@ -19,6 +27,8 @@ export default function JobsProfileView({ data, preview = false, embedded = fals
           {value.name && <p><strong>{value.name}</strong></p>}{value.summary && <p className="jobs-profile-prose">{value.summary}</p>}
           <dl className="jobs-profile-facts">{['email', 'phone', 'location'].filter(field => value[field]).map(field => <div key={field}><dt>{field === 'email' ? 'Email' : field === 'phone' ? 'Phone' : 'Location'}</dt><dd>{value[field]}</dd></div>)}</dl>
           {!!value.education?.length && <><h3>Education & Academics</h3><Entries items={value.education} titleKey="qualification" subtitleKeys={['institution', 'year']} /></>}
+          {!!value.skills?.length && <><h3>Skills</h3><p>{value.skills.map(skill => [skill.name, skill.level].filter(Boolean).join(' — ')).join(', ')}</p></>}
+          {!!value.projects?.length && <><h3>Projects</h3><Entries items={value.projects} titleKey="title" subtitleKeys={['role', 'year', 'link']} /></>}
           {!!value.certificates?.length && <><h3>Certificates</h3><Entries items={value.certificates} titleKey="title" subtitleKeys={['issuer', 'year']} /></>}
           {!!value.languages?.length && <><h3>Languages Known</h3><p>{value.languages.map(language => [language.name, language.proficiency].filter(Boolean).join(' — ')).join(', ')}</p></>}
         </> : key === 'knowledgebase' ? <>{value.knowledge && <p className="jobs-profile-prose">{value.knowledge}</p>}{value.apply_wishlist === true && <p>Apply for the wishlist: selected</p>}</> : key === 'experience' ? <>

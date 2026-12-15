@@ -55,3 +55,31 @@
   .jobs-profile-identity { flex-direction: column; gap: 18px; }
   .jobs-profile-tabs button { padding: 9px 10px; text-align: left; }
 }
+.jobs-profile-view.is-resume { background: radial-gradient(circle at 15% 0%, #e4f3e9 0, transparent 45%), #f3f7f4; }
+.jobs-profile-view.is-resume.is-dark { background: #0f1913; }
+.jobs-profile-view.is-resume.is-embedded { padding: 24px; }
+.jobs-resume-page { max-width: 900px; margin-inline: auto; }
+.jobs-resume-status { margin: 0 0 14px; color: var(--glass-text-muted, #4b5563); }
+.jobs-profile-view.is-dark .jobs-resume-status { color: #a9bcaf; }
+.jobs-resume-toolbar { display: flex; justify-content: flex-end; margin-bottom: 14px; }
+.jobs-resume-print { padding: 9px 16px; border-radius: 999px; border: 1px solid #c9ddd0; background: #ffffffcc; color: #14532d; font: 600 .92rem 'Figtree', system-ui, sans-serif; cursor: pointer; backdrop-filter: blur(8px); }
+.jobs-resume-print:hover { background: #fff; border-color: #86b89a; }
+.jobs-resume-print:focus-visible { outline: 2px solid #166534; outline-offset: 3px; }
+@media print {
+  .jobs-profile-view.is-resume { background: #fff; padding: 0; min-height: 0; }
+  .jobs-resume-toolbar, .jobs-resume-status { display: none; }
+}
+.jobs-home-actions { flex: none; align-items: center; gap: 10px; }
+.jobs-home-editor .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.jobs-progress { display: flex; gap: 22px; align-items: center; margin-top: 18px; background: linear-gradient(135deg, #ffffffe6, #f1f9f4d9); border: 1px solid #dce8e0; backdrop-filter: blur(12px); }
+.jobs-progress-meter { --p: 0; flex: none; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(#128044 calc(var(--p) * 1%), #e3ece6 0); }
+.jobs-progress-meter span { display: grid; place-items: center; width: 66px; height: 66px; border-radius: 50%; background: #fff; font: 700 1.05rem 'Figtree', system-ui, sans-serif; color: #0f5f33; }
+.jobs-progress-body { min-width: 0; flex: 1; }
+.jobs-progress-body h2 { font-size: 1.25rem; margin: 0 0 2px; }
+.jobs-progress-body > p { margin: 0 0 10px; }
+.jobs-progress-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.jobs-progress-steps button { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; border: 1px solid #dce8e0; background: #fff; color: #3b4c41; font: 500 .86rem 'Figtree', system-ui, sans-serif; cursor: pointer; }
+.jobs-progress-steps button:hover:not(:disabled) { border-color: #9fcdb1; background: #f4faf6; }
+.jobs-progress-steps button.is-done { background: #e3f5ea; border-color: #bfe3cc; color: #0f6b37; }
+.jobs-progress-steps .dot { width: 8px; height: 8px; border-radius: 50%; border: 2px solid #b5c4ba; }
+@media (max-width: 640px) { .jobs-progress { flex-direction: column; align-items: flex-start; } }
