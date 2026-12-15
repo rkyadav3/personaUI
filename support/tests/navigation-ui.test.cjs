@@ -80,7 +80,7 @@ test('contributors can land after switching but only see content tools and their
   assert.equal(canOpenAdminPage(user,'/admin'),true);
   assert.equal(canOpenAdminPage(user,'/admin/settings','?tab=account'),false);
   assert.equal(canOpenAdminPage(user,'/admin/files'),true);
-  assert.match(html,/Content &amp; knowledge/);assert.match(html,/Current profile/);
+  assert.match(html,/Content &amp; knowledge/);assert.match(html,/Switch profile/);assert.match(html,/aria-current="true"[^>]*>[\s\S]*?Shared profile/);
   assert.doesNotMatch(html,/Edit portfolio|<span>Settings<\/span>|Team access/);
 });
 
@@ -140,4 +140,19 @@ test('saving the page persists new Activity records in the existing owner settin
   assert.equal(patch.portfolio.recognition[0].title, 'Recognition');
   assert.equal(patch.portfolio.certificates[0].title, 'Certificate');
   assert.equal(patch.portfolio.testimonials[0].quote, 'Helpful work');
+});
+
+test('Overview is always the first Studio tab and Jobs sits below Inbox', () => {
+  const { ADMIN_SECTIONS } = require('../../project/src/lib/adminNavigation.js');
+  const ids = ADMIN_SECTIONS.map(section => section.id);
+  assert.equal(ids[0], 'overview');
+  assert.ok(ids.indexOf('jobs') > ids.indexOf('inbox'));
+});
+
+test('small Store settings open as dropdowns instead of full-width panels', () => {
+  const Store = require('../../project/src/components/commerce/StoreCurrencySettings.jsx').default;
+  const html = render(Store, { data: { currency: 'INR', items: [], version: 1 }, onSaved() {} });
+  assert.match(html, /class="ui-popover[^"]*store-currency-settings"/);
+  assert.match(html, /aria-expanded="false"/);
+  assert.doesNotMatch(html, /<select/);
 });

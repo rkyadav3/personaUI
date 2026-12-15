@@ -7,6 +7,7 @@ import Contributions from '../components/profile/Contributions.jsx';
 import ItemForm from '../components/commerce/ItemForm.jsx';
 import FormDialog from '../components/FormDialog.jsx';
 import StoreCurrencySettings from '../components/commerce/StoreCurrencySettings.jsx';
+import StoreCheckoutMenu from '../components/commerce/StoreCheckoutMenu.jsx';
 import '../styles/portfolioEditor.css';
 
 export default function Store() {
@@ -18,9 +19,8 @@ export default function Store() {
   if (!data) return <Loading label="Loading Store…" error={error} />;
   const items = data.items.filter(item => `${item.title} ${item.categoryName}`.toLowerCase().includes(query.toLowerCase()));
   return <div className="portfolio-editor store-manager">
-    <div className="head"><div><h1>Store</h1><p className="muted">Items are what you share or sell. Categories help visitors find them.</p></div><div className="row"><button type="button" className="btn primary" disabled={!!form} onClick={() => { navigate('items'); setForm('new'); }}>Add item</button><button type="button" className="btn" disabled={uploading} onClick={() => { const search = new URLSearchParams(params); search.set('tab', 'categories'); search.set('action', 'add'); setParams(search); setForm(null); }}>Add category</button><Link className="btn" aria-disabled={uploading || undefined} onClick={event => { if (uploading) event.preventDefault(); }} to="/admin/settings?tab=store">Customize page</Link></div></div>
+    <div className="head"><div><h1>Store</h1><p className="muted">Items are what you share or sell. Categories help visitors find them.</p></div><div className="row"><button type="button" className="btn primary" disabled={!!form} onClick={() => { navigate('items'); setForm('new'); }}>Add item</button><button type="button" className="btn" disabled={uploading} onClick={() => { const search = new URLSearchParams(params); search.set('tab', 'categories'); search.set('action', 'add'); setParams(search); setForm(null); }}>Add category</button><Link className="btn" aria-disabled={uploading || undefined} onClick={event => { if (uploading) event.preventDefault(); }} to="/admin/settings?tab=store">Customize page</Link><StoreCurrencySettings data={data} onSaved={reload} disabled={!!form || uploading} /><StoreCheckoutMenu /></div></div>
     <Notice kind="error">{message}</Notice>
-    <StoreCurrencySettings data={data} onSaved={reload} disabled={!!form || uploading} />
     <nav className="pp-tabs" aria-label="Store areas">{['items', 'categories'].map(value => <button type="button" key={value} disabled={uploading} className={tab === value ? 'on' : ''} aria-current={tab === value ? 'page' : undefined} onClick={() => navigate(value)}>{value === 'items' ? 'Items' : 'Categories'}</button>)}</nav>
     {tab === 'categories' ? <Contributions categoriesOnly items={data.categories} reload={reload} /> : <>
       {form && <FormDialog title={form === 'new' ? 'Add item' : 'Edit item'} busy={dialogBusy} onClose={() => setForm(null)}><ItemForm dialog key={form === 'new' ? 'new' : `${form.kind}:${form.id}`} item={form === 'new' ? null : form} defaultCurrency={data.currency} categories={data.categories} version={data.version} onUploadingChange={setUploading} onBusyChange={setDialogBusy} onDone={changed => { setDialogBusy(false); setForm(null); if (changed) reload(); }} /></FormDialog>}

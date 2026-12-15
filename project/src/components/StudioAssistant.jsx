@@ -3,13 +3,15 @@ import { Link } from 'react-router-dom';
 import { api } from '../lib/api.js';
 import { STUDIO_SHORTCUTS } from '../../shared/studio.js';
 import { studioCatalog } from '../../shared/studioAssistant.js';
-import { expandStudioCommand, matchStudioCommands, studioCommands, studioGuide, studioInputTip, studioTips, unfilledPlaceholder } from '../../shared/studioGuide.js';
-import { createStudioSession, initialStudioState, studioMessageGroups } from '../lib/studioSession.js';
+import { expandStudioCommand, matchStudioCommands, studioCommands, studioInputTip, unfilledPlaceholder } from '../../shared/studioGuide.js';
+import { studioMessageGroups } from '../lib/studioSession.js';
+import { useStudioSession } from '../lib/studioStore.js';
+import { fmtSize } from '../lib/format.js';
 import Icon from './portfolio/Icon.jsx';
 import AdminDialog from './AdminDialog.jsx';
-import { Loading } from './Ui.jsx';
 import '../styles/studioAssistant.css';
 import { AnalyticsPanels } from './AdminActivity.jsx';
+import StudioHelp from './StudioHelp.jsx';
 
 function Value({ value }) {
   const text = value === null || value === undefined ? '—' : typeof value === 'object' ? JSON.stringify(value, null, 2) : String(value);
@@ -87,7 +89,7 @@ function focusPlaceholder(input, text) {
   });
 }
 
-export function StudioTour({ onDismiss, onShowGuide }) {
+export function StudioTour({ onDismiss }) {
   return <section className="studio-tour" aria-labelledby="studio-tour-heading">
     <header><span className="studio-assistant-kicker">Quick start</span><h2 id="studio-tour-heading">Manage your site by asking</h2></header>
     <ol>
@@ -96,44 +98,80 @@ export function StudioTour({ onDismiss, onShowGuide }) {
       <li><strong>Review, then approve</strong><span>You see every change before and after. Nothing is saved until you choose Approve and apply.</span></li>
       <li><strong>Ask how or what</strong><span>Questions like <q>How do I add an event?</q> or <q>Which posts are drafts?</q> only read your data. Type <code>/how</code> for step-by-step help.</span></li>
     </ol>
-    <footer><button type="button" className="btn small" onClick={onShowGuide}>Show commands and tips</button><button type="button" className="btn small primary" onClick={onDismiss}>Got it</button></footer>
+    <footer><span className="studio-tour-help">Tap the help button by the message box any time for commands, examples and tips.</span><button type="button" className="btn small primary" onClick={onDismiss}>Got it</button></footer>
   </section>;
 }
 
-export function StudioGuide({ user, open, onToggle, onUse, disabled }) {
-  const groups = studioGuide(user), [tab, setTab] = useState(groups[0]?.id);
-  const group = groups.find(item => item.id === tab) || groups[0];
-  return <details className="studio-guide" open={open} onToggle={event => onToggle(event.currentTarget.open)}>
-    <summary><Icon n="book" size={17} />Commands, examples and tips</summary>
-    <div className="studio-guide-body">
-      <section aria-label="Slash commands"><h3>Slash commands</h3><p className="studio-guide-note">Type <kbd>/</kbd> in the box above, or choose one here.</p>
-        <div className="studio-guide-commands">{studioCommands(user).filter(item => item.template).map(item => <button type="button" key={item.command} disabled={disabled} onClick={() => onUse(item.template)}><code>{item.command}</code><span>{item.label}</span></button>)}</div>
-      </section>
-      {group && <section aria-label="Example requests"><h3>Example requests</h3>
-        <div className="studio-guide-tabs" role="tablist" aria-label="Example areas">{groups.map(item => <button type="button" role="tab" key={item.id} aria-selected={item.id === group.id} className={item.id === group.id ? 'active' : ''} onClick={() => setTab(item.id)}>{item.label}</button>)}</div>
-        <ul className="studio-guide-examples" role="tabpanel">{group.examples.map(example => <li key={example}><button type="button" disabled={disabled} onClick={() => onUse(example)}>{example}</button></li>)}</ul>
-      </section>}
-      <section aria-label="Tips for precise results"><h3>Tips for precise results</h3>
-        <ul className="studio-guide-tips">{studioTips(user).map(tip => <li key={tip.title}><strong>{tip.title}</strong><span>{tip.text}</span></li>)}</ul>
-      </section>
-    </div>
-  </details>;
+const THINKING_STEPS = {
+  planning: ['Reading your message', 'Choosing the right admin areas', 'Reading the relevant records', 'Drafting the answer', 'Checking everything before you review'],
+  files: ['Reading your attached files', 'Finding the parts that answer you', 'Writing the answer'],
+  applying: ['Applying the approved changes', 'Saving each change', 'Confirming the results'],
+  checking: ['Loading your recent chats', 'Checking the latest review'],
+  discarding: ['Discarding the draft'],
+};
+
+/** Animated status so a long request never looks frozen: dots, a changing step and the seconds waited. */
+export function StudioThinking({ busy, since, withFiles }) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => { const timer = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(timer); }, []);
+  const steps = THINKING_STEPS[busy === 'planning' && withFiles ? 'files' : busy] || THINKING_STEPS.planning;
+  const seconds = since ? Math.max(0, Math.floor((now - since) / 1000)) : 0;
+  const step = steps[Math.min(steps.length - 1, Math.floor(seconds / 4))];
+  return <div className="studio-thinking" role="status" aria-live="polite">
+    <span className="studio-thinking-orb" aria-hidden="true"><Icon n="spark" size={15} /></span>
+    <div><strong>{step}<span className="studio-thinking-dots" aria-hidden="true"><i /><i /><i /></span></strong>
+      <small>{seconds >= 3 ? `${seconds}s · ` : ''}{seconds >= 20 ? 'Still working. Larger requests and files take a little longer.' : 'You can open other pages. This keeps running.'}</small></div>
+    <span className="studio-thinking-bar" aria-hidden="true" />
+  </div>;
 }
 
-export function StudioConversation({ messages, historyBefore, historyBusy, historyError, busy, onLoadOlder }) {
+function FileChips({ files, onRemove }) {
+  if (!files?.length) return null;
+  return <ul className="studio-file-chips" aria-label="Attached files">{files.map(file => <li key={file.id} className={file.status} title={file.note || file.name}>
+    <span className="studio-file-icon" aria-hidden="true">{file.status === 'reading' ? <span className="studio-spinner" /> : <Icon n="file" size={15} />}</span>
+    <span className="studio-file-name">{file.name}<small>{file.status === 'reading' ? 'Reading…' : file.status === 'unreadable' ? 'Save only' : `${fmtSize(file.size)}${file.truncated ? ' · first part read' : ''}`}</small></span>
+    {onRemove && <button type="button" aria-label={`Remove ${file.name}`} onClick={() => onRemove(file.id)}><Icon n="x" size={13} /></button>}
+  </li>)}</ul>;
+}
+
+export function StudioSaveOffer({ offer, saving, onSave, onDismiss }) {
+  if (!offer && !saving) return null;
+  if (!offer) return <p className={`studio-save-status ${saving.status}`} role={saving.status === 'error' ? 'alert' : 'status'}>{saving.status === 'saving' && <span className="studio-spinner" aria-hidden="true" />}{saving.message}{saving.status === 'done' && <Link to={saving.href || '/admin/files'}>Open Files</Link>}{saving.status !== 'saving' && <button type="button" className="btn small" onClick={onDismiss}>Close</button>}</p>;
+  const busy = saving?.status === 'saving', knowledge = offer.target === 'knowledge';
+  return <section className="studio-save-offer" aria-label="Save attached files">
+    <div><strong>{knowledge ? 'Add to your AI knowledge?' : 'Save to Files?'}</strong><p>{knowledge ? 'The files are uploaded to Files, published and indexed so your persona can answer from them.' : 'The files are uploaded to Files as private drafts. Your persona does not use them until you publish them.'}</p><FileChips files={offer.files} /></div>
+    {saving?.status === 'error' && <p className="studio-assistant-error" role="alert">{saving.message}</p>}
+    <footer>{busy ? <span className="studio-save-progress"><span className="studio-spinner" aria-hidden="true" />{saving.message}</span> : <>
+      <button type="button" className="btn small" onClick={onDismiss}>Not now</button>
+      <button type="button" className={`btn small${knowledge ? '' : ' primary'}`} onClick={() => onSave('storage')}>Save to Files only</button>
+      <button type="button" className={`btn small${knowledge ? ' primary' : ''}`} onClick={() => onSave('knowledge')}>Save to AI knowledge</button>
+    </>}</footer>
+  </section>;
+}
+
+export function StudioConversation({ messages, historyBefore, historyBusy, historyError, busy, busySince, onLoadOlder }) {
   const box = useRef(null);
-  const latestId = messages.at(-1)?.id;
-  useEffect(() => { if (box.current) box.current.scrollTop = 0; }, [latestId]);
+  const latestId = messages.at(-1)?.id, groups = studioMessageGroups(messages);
+  const thinking = busy === 'planning', pendingFiles = thinking && !!messages.at(-1)?.files?.length;
+  // Newest exchange is first: keep the list scrolled to the top and bring it into view when a new one starts.
+  useEffect(() => {
+    const element = box.current;
+    if (!element) return;
+    element.scrollTop = 0;
+    const top = element.getBoundingClientRect().top;
+    if (latestId && (top < 0 || top > window.innerHeight - 120)) element.closest('.studio-chat-history')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, [latestId]);
   return <section className="studio-chat-history" aria-label="Admin chat history">
     <header><h2>Chat history</h2><span>Newest first</span></header>
     {historyError && <div className="studio-assistant-error" role="alert"><p>{historyError}</p><button type="button" className="btn" onClick={onLoadOlder} disabled={historyBusy}>Retry loading history</button></div>}
-    <div ref={box} className="studio-admin-conversation" role="log" aria-label="Admin assistant conversation" aria-live="polite" aria-relevant="additions" aria-busy={historyBusy || busy === 'planning'} tabIndex={0}>
-      {busy === 'planning' && <p className="studio-assistant-wait" role="status">Reading the relevant admin records and preparing your review…</p>}
-      {studioMessageGroups(messages).map((group, index) => <div className="studio-chat-exchange" key={group[0].id || index}>
-        {group.map((message, number) => <article className={message.role} key={message.id || number}><span>{message.role === 'user' ? 'You' : 'Studio assistant'}{message.createdAt && <time dateTime={message.createdAt}>{new Date(message.createdAt).toLocaleString()}</time>}</span><AssistantText text={message.text} /><AnalyticsPanels data={message.insights} />{message.unsaved && <small className="studio-chat-unsaved">This exchange was not saved to history.</small>}</article>)}
+    <div ref={box} className="studio-admin-conversation" role="log" aria-label="Admin assistant conversation" aria-live="polite" aria-relevant="additions" aria-busy={historyBusy || thinking} tabIndex={0}>
+      {thinking && !groups.length && <StudioThinking busy={busy} since={busySince} withFiles={pendingFiles} />}
+      {groups.map((group, index) => <div className={`studio-chat-exchange${index === 0 ? ' latest' : ''}`} key={group[0].id || index}>
+        {group.map((message, number) => <article className={message.role} key={message.id || number}><span>{message.role === 'user' ? 'You' : 'Studio assistant'}{message.createdAt && <time dateTime={message.createdAt}>{new Date(message.createdAt).toLocaleString()}</time>}</span><AssistantText text={message.text} /><FileChips files={message.files} /><AnalyticsPanels data={message.insights} />{message.unsaved && <small className="studio-chat-unsaved">This exchange was not saved to history.</small>}</article>)}
+        {index === 0 && thinking && group.at(-1)?.role === 'user' && <StudioThinking busy={busy} since={busySince} withFiles={pendingFiles} />}
       </div>)}
-      {historyBusy && <Loading compact label="Loading chat history…" />}
-      {!messages.length && !historyBusy && !historyError && busy !== 'planning' && <p className="studio-chat-empty">Your conversations will appear here. Send a message to get started.</p>}
+      {historyBusy && <div className="studio-chat-skeleton" role="status" aria-label="Loading chat history"><i /><i /><i /></div>}
+      {!messages.length && !historyBusy && !historyError && !thinking && <p className="studio-chat-empty">Your conversations will appear here. Send a message to get started.</p>}
       {historyBefore && <button type="button" className="btn studio-history-more" onClick={onLoadOlder} disabled={historyBusy}>Load older messages</button>}
     </div>
   </section>;
@@ -141,18 +179,22 @@ export function StudioConversation({ messages, historyBefore, historyBusy, histo
 
 export default function StudioAssistant({ user, focusCommand, onApplied, call = api }) {
   const workspaceId = user?.workspaceEnabled ? user.activeWorkspaceId : undefined;
-  const [state, setState] = useState(() => initialStudioState(user?.id, workspaceId));
-  const inputRef = useRef(null), session = useRef(null), applied = useRef(onApplied);
-  applied.current = onApplied;
-  const { input, messages, review, result, error, busy, historyBefore, historyBusy, historyError } = state.userId === user?.id && state.workspaceId === workspaceId ? state : initialStudioState(user?.id, workspaceId);
+  // The session is shared and outlives this page, so a request keeps running when the user opens another page.
+  const [state, current] = useStudioSession({ userId: user?.id, workspaceId, call, onApplied });
+  const session = useRef(current);
+  session.current = current;
+  const inputRef = useRef(null), fileRef = useRef(null), [dragging, setDragging] = useState(false);
+  const { input, messages, review, result, error, busy, busySince, historyBefore, historyBusy, historyError, attachments, saveOffer, saving } = state;
   const setInput = value => session.current?.setInput(value);
-  const [hint, setHint] = useState(''), [active, setActive] = useState(0), [guideOpen, setGuideOpen] = useState(false), [tour, setTour] = useState(() => !tourDone());
+  const addFiles = list => { if (list?.length) session.current?.addFiles(list); };
+  const reading = attachments.some(item => item.status === 'reading');
+  const [hint, setHint] = useState(''), [active, setActive] = useState(0), [tour, setTour] = useState(() => !tourDone());
   const matches = busy ? [] : matchStudioCommands(input, user);
   const coach = busy ? '' : studioInputTip(input, user);
   const canAskKnowledge = studioCommands(user).some(item => item.command === '/ai');
   const menuOpen = matches.length > 0;
   const useText = text => { setInput(text); setHint(''); focusPlaceholder(inputRef.current, text); };
-  const choose = item => { if (!item.template) { setInput(''); setGuideOpen(true); setHint(''); return; } useText(item.template); };
+  const choose = item => { if (!item.template) { setInput(''); setHint('Open the help button next to the message box to see every command, example and tip.'); return; } useText(item.template); };
   const dismissTour = () => { setTour(false); try { globalThis.localStorage?.setItem(TOUR_KEY, '1'); } catch { /* The tour can show again. */ } };
   const onKeyDown = event => {
     if (!menuOpen) return;
@@ -161,11 +203,6 @@ export default function StudioAssistant({ user, focusCommand, onApplied, call = 
     else if (event.key === 'Escape') { event.preventDefault(); setInput(''); }
   };
   useEffect(() => { if (focusCommand) inputRef.current?.focus(); }, [focusCommand]);
-  useEffect(() => {
-    const current = createStudioSession({ userId: user?.id, workspaceId, call, publish: setState, onApplied: () => applied.current?.() });
-    session.current = current; setState(current.snapshot()); current.recover();
-    return () => { current.dispose(); if (session.current === current) session.current = null; };
-  }, [user?.id, workspaceId, call]);
   const submit = event => {
     event.preventDefault();
     const command = expandStudioCommand(input, user);
@@ -173,26 +210,34 @@ export default function StudioAssistant({ user, focusCommand, onApplied, call = 
     if (input.trim().startsWith('/') && !/\s/.test(input.trim())) { setHint(`“${input.trim()}” is not a command. Type / to see the list, or describe what you want in your own words.`); return; }
     const missing = unfilledPlaceholder(input);
     if (missing) { setHint(`Replace ${missing} with your details before sending.`); focusPlaceholder(inputRef.current, input); return; }
+    if (reading) { setHint('Wait a moment while the attached files are read.'); return; }
     setHint(''); session.current?.submit();
   };
+  const conversation = <div className="studio-assistant-output">
+    <StudioConversation messages={messages} historyBefore={historyBefore} historyBusy={historyBusy} historyError={historyError} busy={busy} busySince={busySince} onLoadOlder={() => session.current?.loadOlder()} />
+    <StudioSaveOffer offer={saveOffer} saving={saving} onSave={target => session.current?.saveAttachments(target)} onDismiss={() => session.current?.dismissSave()} />
+    {error && <p className="studio-assistant-error" role="alert">{error}</p>}
+    {['applying', 'discarding'].includes(busy) && <StudioThinking busy={busy} since={busySince} />}
+    <StudioApproval key={`${user?.id}-${review?.id}`} review={review} busy={busy} error={error} onApprove={() => session.current?.approve()} onDiscard={() => session.current?.discard()} />
+    <StudioResult result={result} busy={busy} onCheck={() => session.current?.checkStatus()} />
+  </div>;
   return <>
-    <form className="studio-command" onSubmit={submit} aria-busy={busy === 'planning'}>
+    <form className={`studio-command${dragging ? ' dragging' : ''}${busy === 'planning' ? ' thinking' : ''}`} onSubmit={submit} aria-busy={busy === 'planning'} onDragOver={event => { if ([...(event.dataTransfer?.types || [])].includes('Files')) { event.preventDefault(); setDragging(true); } }} onDragLeave={() => setDragging(false)} onDrop={event => { if (!event.dataTransfer?.files?.length) return; event.preventDefault(); setDragging(false); addFiles(event.dataTransfer.files); }}>
       <Icon n="spark" size={24} /><label className="studio-sr-only" htmlFor="studio-command-input">What would you like to do?</label>
-      <input id="studio-command-input" ref={inputRef} aria-label="What would you like to do?" value={input} onChange={event => { setInput(event.target.value); setActive(0); if (hint) setHint(''); }} onKeyDown={onKeyDown} maxLength={2000} placeholder="Ask in your words, or type / for commands" autoComplete="off" disabled={!!busy} role="combobox" aria-expanded={menuOpen} aria-controls="studio-command-menu" aria-autocomplete="list" aria-activedescendant={menuOpen ? `studio-command-${Math.min(active, matches.length - 1)}` : undefined} aria-describedby="studio-command-hint" />
-      <Link className="studio-attach" to="/admin/files?tab=upload" aria-label="Upload files" title="Upload files"><Icon n="attachment" size={21} /></Link>
-      <button type="submit" className="studio-command-send" disabled={!!busy || !input.trim()} aria-label="Plan changes"><Icon n="send" size={20} /></button>
+      <input id="studio-command-input" ref={inputRef} aria-label="What would you like to do?" value={input} onChange={event => { setInput(event.target.value); setActive(0); if (hint) setHint(''); }} onKeyDown={onKeyDown} maxLength={2000} onPaste={event => { if (event.clipboardData?.files?.length) { event.preventDefault(); addFiles(event.clipboardData.files); } }} placeholder={attachments.length ? 'Ask about the attached files, or ask me to save them' : 'Ask in your words, or type / for commands'} autoComplete="off" role="combobox" aria-expanded={menuOpen} aria-controls="studio-command-menu" aria-autocomplete="list" aria-activedescendant={menuOpen ? `studio-command-${Math.min(active, matches.length - 1)}` : undefined} aria-describedby="studio-command-hint" />
+      <StudioHelp user={user} onUse={useText} disabled={!!busy} />
+      <input ref={fileRef} type="file" multiple hidden accept=".pdf,.docx,.txt,.md,.markdown,.csv,.tsv,.json,.xml,.html,.htm,.tex,.js,.py,.r,.yaml,.yml,.log,.bib,image/*,.zip,.doc,.pptx,.xlsx" onChange={event => { addFiles(event.target.files); event.target.value = ''; }} />
+      <button type="button" className="studio-attach" onClick={() => fileRef.current?.click()} disabled={attachments.length >= 5} aria-label="Attach files to this message" title="Attach files: the assistant reads them and can save them to Files or AI knowledge"><Icon n="attachment" size={21} /></button>
+      <button type="submit" className={`studio-command-send${busy ? ' busy' : ''}`} disabled={!!busy || reading || !input.trim()} aria-label={busy ? 'Working' : 'Plan changes'} title="Send">{busy ? <span className="studio-spinner light" aria-hidden="true" /> : <Icon n="send" size={20} />}</button>
       {menuOpen && <ul id="studio-command-menu" className="studio-command-menu" role="listbox" aria-label="Commands">{matches.map((item, index) => <li key={item.command} id={`studio-command-${index}`} role="option" aria-selected={index === active} className={index === active ? 'active' : ''} onMouseDown={event => { event.preventDefault(); choose(item); }} onMouseEnter={() => setActive(index)}><Icon n={item.icon} size={16} /><code>{item.command}</code><span>{item.label}</span></li>)}</ul>}
     </form>
-    <p id="studio-command-hint" className={`studio-command-hint${hint ? ' warn' : ''}`} role={hint ? 'alert' : undefined}>{hint || coach || 'Tip: type / for commands. Use ↑ ↓ and Enter to pick one, then fill in the [brackets].'}</p>
-    {tour && <StudioTour onDismiss={dismissTour} onShowGuide={() => { dismissTour(); setGuideOpen(true); }} />}
+    {!!attachments.length && <FileChips files={attachments} onRemove={id => session.current?.removeAttachment(id)} />}
+    <p id="studio-command-hint" className={`studio-command-hint${hint ? ' warn' : ''}`} role={hint ? 'alert' : undefined}>{hint || coach || (attachments.length ? 'Ask a question about the files, or say “save these to my AI knowledge” or “keep these in my files”.' : 'Tip: type / for commands, or attach a file and ask about it.')}</p>
+    {conversation}
+    {tour && <StudioTour onDismiss={dismissTour} />}
     <div className="studio-suggestions"><p>Try something like:</p><div>{STUDIO_SHORTCUTS.map(item => { const command = expandStudioCommand(SHORTCUT_COMMANDS[item.label] || '', user); return command && <button type="button" key={item.label} className="studio-shortcut" disabled={!!busy} onClick={() => useText(command.template)}><Icon n={item.icon} size={18} /><span>{item.label}</span></button>; })}</div></div>
-    <div className="studio-insight-prompts"><button type="button" className="btn small" disabled={!!busy} onClick={() => useText('Explain my sales, earnings, views and persona conversations')}>Explain my activity</button><button type="button" className="btn small" disabled={!!busy} onClick={() => useText('Show my paid sales trend for the last 30 days and explain what it means')}>Show sales trend</button>{canAskKnowledge && <button type="button" className="btn small" disabled={!!busy} onClick={() => useText('How much of my AI knowledge is ready, and what should I publish or sync next?')}>Check my AI knowledge</button>}<button type="button" className="btn small" disabled={!!busy} onClick={() => setGuideOpen(true)}>All commands</button></div>
-    <StudioGuide user={user} open={guideOpen} onToggle={setGuideOpen} onUse={useText} disabled={!!busy} />
+    <div className="studio-insight-prompts"><button type="button" className="btn small" disabled={!!busy} onClick={() => useText('Explain my sales, earnings, views and persona conversations')}>Explain my activity</button><button type="button" className="btn small" disabled={!!busy} onClick={() => useText('Show my paid sales trend for the last 30 days and explain what it means')}>Show sales trend</button>{canAskKnowledge && <button type="button" className="btn small" disabled={!!busy} onClick={() => useText('How much of my AI knowledge is ready, and what should I publish or sync next?')}>Check my AI knowledge</button>}</div>
     <div className="studio-assistant-output">
-      <StudioConversation messages={messages} historyBefore={historyBefore} historyBusy={historyBusy} historyError={historyError} busy={busy} onLoadOlder={() => session.current?.loadOlder()} />
-      {error && <p className="studio-assistant-error" role="alert">{error}</p>}
-      <StudioApproval key={`${user?.id}-${review?.id}`} review={review} busy={busy} error={error} onApprove={() => session.current?.approve()} onDiscard={() => session.current?.discard()} />
-      <StudioResult result={result} busy={busy} onCheck={() => session.current?.checkStatus()} />
       <details className="studio-assistant-skills"><summary>What can I manage?</summary><div>{studioCatalog(user).map(item => <Link key={item.entity} to={item.href}><strong>{item.label}</strong><small>{item.modes.join(' · ')}</small></Link>)}</div></details>
     </div>
   </>;

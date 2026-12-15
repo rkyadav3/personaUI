@@ -10,3 +10,8 @@ export function fmtPrice(o, fallbackCur = 'INR') {
   return cur.length <= 2 ? `${cur}${n}` : `${cur} ${n}`.trim();
 }
 export const cartable = o => o.pricing === 'paid' && o.price != null;
+
+// The checkout ledger records amounts in minor currency units.
+export function saleMoney(amount, currency) {
+  return new Intl.NumberFormat('en-IN', { style: 'currency', currency }).format(Number(amount || 0) / 100);
+}
