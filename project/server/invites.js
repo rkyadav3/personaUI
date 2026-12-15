@@ -7,6 +7,9 @@ import { raw, run, paged } from './supabase.js';
 import { HttpError } from './http.js';
 import { createTagService } from './tags.js';
 import { normalizeTags } from '../shared/governance.js';
+import { normalizePlatformPermissions } from '../shared/rbac.js';
+import { requirePlatformPermission } from './rbac.js';
+import { isJobsProfileAccount } from '../shared/jobsProfile.js';
 
 const ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';   // no 0/O/1/I
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
@@ -88,18 +91,29 @@ export async function validateInvite(code) {
   };
 }
 
-export async function listUsersDetailed() {
-  const db = raw();
-  const [users, codes, profiles] = await Promise.all([
-    paged(db, 'users', 'id,email,name,slug,tags,profile_private,profile_type,created_at,invite_code_id,failed_attempts,locked_until', q => q.order('created_at', { ascending: false }).order('id', { ascending: false })),
+export async function listUsersDetailed(actor, database = raw, jobSeekers = false) {
+  const db = database();
+  if (actor && !actor.isSuperAdmin) {
+    requirePlatformPermission(actor, 'profiles.edit');
+    const [users, tags] = await Promise.all([
+      paged(db, 'users', 'id,name,email,slug,tags,profile_type,job_seeker,profile_private,platform_permissions,approval_status,created_at,locked_until', q => q.order('created_at', { ascending: false })),
+      run(db.from('profile_tags').select('key,permissions,platform_permissions')),
+    ]);
+    const protectedTags = new Set(tags.filter(tag => tag.platform_permissions?.length).map(tag => tag.key));
+    return users.filter(person => isJobsProfileAccount(person, tags) === jobSeekers && !isSuperAdminEmail(person.email) && !person.platform_permissions?.length && !person.tags?.some(tag => protectedTags.has(tag)))
+      .map(({ platform_permissions, ...person }) => ({ ...person, isAdmin: true, isSuperAdmin: false, isLocked: Boolean(person.locked_until && Date.parse(person.locked_until) > Date.now()) }));
+  }
+  const [users, codes, profiles, tags] = await Promise.all([
+    paged(db, 'users', 'id,email,name,slug,tags,profile_private,profile_type,job_seeker,platform_permissions,approval_status,profile_created_by,created_at,invite_code_id,failed_attempts,locked_until', q => q.order('created_at', { ascending: false }).order('id', { ascending: false })),
     run(db.from('invite_codes').select('id,code,label')),
     run(db.from('profiles').select('owner_id,status,name,designation')).catch(() => []),
+    run(db.from('profile_tags').select('key,permissions')),
   ]);
   const inviteMap = new Map((codes || []).map(c => [c.id, c]));
   const profileMap = new Map((profiles || []).map(p => [p.owner_id, p]));
   const now = new Date();
 
-  return (users || []).map(u => {
+  return (users || []).filter(person => isJobsProfileAccount(person, tags) === jobSeekers).map(u => {
     const inv = u.invite_code_id ? inviteMap.get(u.invite_code_id) : null;
     const p = profileMap.get(u.id);
     const lockedUntil = u.locked_until ? new Date(u.locked_until) : null;
@@ -119,18 +133,29 @@ export async function listUsersDetailed() {
       designation: p?.designation || null,
       isAdmin: !isSuperAdminEmail(u.email),
       isSuperAdmin: isSuperAdminEmail(u.email),
-      tags: u.tags || [], profile_private: u.profile_private, profileType: u.profile_type || null
+      tags: u.tags || [], profile_private: u.profile_private, profileType: u.profile_type || null, platformPermissions:u.platform_permissions || [], approval_status:u.approval_status, profile_created_by:u.profile_created_by
     };
   });
 }
 
-export async function updateUser(targetUserId, { name, email, slug, tags }) {
-  const db = raw();
+export async function updateUser(targetUserId, { name, email, slug, tags, platformPermissions }, actor, database = raw) {
+  const delegated = actor && !actor.isSuperAdmin;
+  if (actor) requirePlatformPermission(actor, 'profiles.edit');
+  if (delegated && platformPermissions !== undefined) throw new HttpError(403, 'Only Superadmin can change platform access.');
+  const db = database();
   const user = await customerAccount(db, targetUserId);
 
+  let delegatedTags;
+  if (delegated) {
+    delegatedTags = await run(db.from('profile_tags').select('key,label,visibility,platform_permissions'));
+    const protectedTags = new Set(delegatedTags.filter(tag => tag.platform_permissions?.length).map(tag => tag.key));
+    if (isSuperAdminEmail(user.email) || user.platform_permissions?.length || user.tags?.some(tag => protectedTags.has(tag)) || Array.isArray(tags) && tags.some(tag => protectedTags.has(tag))) throw new HttpError(403, 'Only Superadmin can edit platform staff or assign platform access tags.');
+  }
+
   const updates = {};
+  if (platformPermissions !== undefined) { try { updates.platform_permissions=normalizePlatformPermissions(platformPermissions); } catch(error) { throw new HttpError(400,error.message); } }
   if (tags !== undefined) {
-    const definitions = await createTagService(() => db).list();
+    const definitions = delegatedTags || await createTagService(() => db).list(true);
     try { updates.tags = normalizeTags(tags, definitions); } catch (error) { throw new HttpError(400, error.message); }
   }
   if (name !== undefined) updates.name = String(name || '').trim().slice(0, 120) || null;
@@ -147,16 +172,19 @@ export async function updateUser(targetUserId, { name, email, slug, tags }) {
   }
   if (slug !== undefined) {
     const cleanSlug = (slug || '').trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '');
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(cleanSlug) || cleanSlug.length < 3 || cleanSlug.length > 40) throw new HttpError(400, 'Use 3–40 lowercase letters, numbers or single hyphens for the profile slug.');
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(cleanSlug) || cleanSlug.length < 3 || cleanSlug.length > 40) throw new HttpError(400, 'Use 3–40 lowercase letters, numbers or single hyphens for the username.');
     if (cleanSlug !== user.slug) {
       const existing = await run(db.from('users').select('id').eq('slug', cleanSlug));
-      if (existing.length) throw new HttpError(409, 'A user with that slug already exists.');
+      if (existing.length) throw new HttpError(409, 'A user with that username already exists.');
       updates.slug = cleanSlug;
     }
   }
 
   if (Object.keys(updates).length > 0) {
-    await run(db.from('users').update(updates).eq('id', targetUserId));
+    if (delegated) {
+      const { error } = await db.rpc('update_staff_profile', { p_actor: actor.id, p_target: targetUserId, p_expected_email: user.email, p_updates: updates });
+      if (error) throw new HttpError(error.code === '23505' ? 409 : 403, error.code === '23505' ? 'This email or username is already in use.' : 'Profile editing access or the profile changed. Refresh and try again.');
+    } else await run(db.from('users').update(updates).eq('id', targetUserId));
   }
   return { ok: true };
 }

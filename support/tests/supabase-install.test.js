@@ -8,13 +8,17 @@ import { pgcrypto } from '@electric-sql/pglite/contrib/pgcrypto';
 const install = await readFile(new URL('../../project/supabase/install.sql', import.meta.url), 'utf8');
 const owner = '11111111-1111-4111-8111-111111111111';
 const expectedTables = [
-  'admin_presence', 'assets', 'chat_log', 'chunks', 'contributions', 'enquiries',
-  'event_responses', 'files', 'folders', 'invite_codes', 'invite_redemptions',
-  'offering_ratings', 'offerings', 'payment_accounts', 'platform_sales',
-  'platform_settings', 'platform_suggestions', 'posts', 'profile_submissions',
-  'profile_tags', 'profiles', 'public_actions', 'purchases', 'site_settings',
-  'studio_chat', 'studio_reviews', 'support_messages', 'support_tickets',
-  'templates', 'topics', 'updates', 'users',
+  'admin_presence', 'api_security_buckets', 'assets', 'chat_log', 'chunks', 'contributions',
+  'enquiries', 'event_responses', 'file_uploads', 'files', 'folders', 'invite_codes',
+  'invite_redemptions', 'job_resumes', 'jobs', 'jobs_profiles', 'offering_ratings', 'offerings',
+  'payment_accounts', 'persona_api_keys', 'persona_migrations', 'persona_requests',
+  'persona_sessions', 'platform_health_checks', 'platform_sales', 'platform_settings',
+  'platform_suggestions', 'posts', 'profile_submissions', 'profile_tags', 'profiles',
+  'public_actions', 'purchases', 'site_settings', 'studio_chat', 'studio_reviews',
+  'support_messages', 'support_tickets', 'templates', 'topics', 'updates', 'users',
+  'webhook_deliveries', 'webhook_events', 'website_integrations', 'workspace_api_settings',
+  'workspace_audit', 'workspace_invitations', 'workspace_members', 'workspace_webhooks',
+  'workspaces',
 ];
 
 async function freshSupabaseDatabase() {

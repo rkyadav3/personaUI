@@ -25,16 +25,45 @@ import { createTagService } from '../server/tags.js';
 import { createActivityService } from '../server/adminActivity.js';
 import { createPlatformService } from '../server/platform.js';
 import { createSupportService } from '../server/platformSupport.js';
-import { loadPermissions, requireOperationPermissions } from '../server/rbac.js';
+import { loadPermissions, requireOperationPermissions, requirePlatformPermission, authorizePlatformOperation } from '../server/rbac.js';
 import { chooseProfileType } from '../server/profileType.js';
+import { createWorkspaceService, scopedWorkspace } from '../server/workspaces.js';
+import { createKnowledgePolicyService, listKnowledgeSources } from '../server/knowledgePolicy.js';
+import { createIntegrationService } from '../server/integrations.js';
+import { createWorkspaceOperationsService } from '../server/workspaceOperations.js';
+import { authorizeWorkspaceOperation, contributorScope } from '../server/workspacePermissions.js';
+import { listJobs, saveJob, deleteJob, openResume } from '../server/jobs.js';
+import { createProfileCreationService } from '../server/profileCreation.js';
+import { createTeamService } from '../server/workspaceTeam.js';
+import { createWebhookService } from '../server/webhooks.js';
+import { exportWorkspacePage } from '../server/workspaceData.js';
+import { getJobsProfile, saveJobsProfile, reviewJobsProfile, applicationJobsProfile, listJobsProfileReviews } from '../server/jobsProfile.js';
 
-export function createPlatformOperations({ invitesService = invites, suggestionsService = createSuggestionService(), platformService = createPlatformService(), tagsService = createTagService(), supportService = createSupportService() } = {}) {
+const workspaces = createWorkspaceService();
+const knowledgePolicies = createKnowledgePolicyService();
+const integrations = createIntegrationService();
+const workspaceOperations = createWorkspaceOperationsService();
+const teamService = createTeamService();
+const webhooks = createWebhookService();
+export function createWorkspaceOperations(service = workspaces) {
+  const ready = user => { if (!user?.workspaceEnabled) throw new HttpError(503, 'Workspace setup is not enabled yet. Install the workspace migrations and enable WORKSPACES_ENABLED.'); };
+  return {
+    'workspace.current': async ({ user }) => { ready(user); return { ...(await service.current(user)), workspaces: await service.list(user) }; },
+    'workspace.setup': ({ user }, args) => { ready(user); return service.setup(user, args); },
+    'workspace.list': async ({ user }) => { ready(user); return { workspaces: await service.list(user) }; },
+  };
+}
+
+export function createPlatformOperations({ invitesService = invites, suggestionsService = createSuggestionService(), platformService = createPlatformService(), tagsService = createTagService(), supportService = createSupportService(), profileService = createProfileCreationService() } = {}) {
   return {
     'invites.list': ({ user }) => invitesService.listInviteHistory(user),
     'invites.create': async ({ user }, args) => ({ code: await invitesService.createInvite(user.id, args) }),
     'invites.revoke': async ({ user }, args) => { await invitesService.revokeInvite(args.id, user); return { ok: true }; },
-    'users.list': async ctx => { needSuperAdmin(ctx); return { users: (await invitesService.listUsersDetailed()).filter(user => !user.isSuperAdmin), tags: await tagsService.list() }; },
-    'users.update': (ctx, args) => { needSuperAdmin(ctx); return invitesService.updateUser(args.id, args); },
+    'users.list': async ({ user }) => { requirePlatformPermission(user, 'profiles.edit'); return { users: (await invitesService.listUsersDetailed(user)).filter(person => !person.isSuperAdmin), tags: user.isSuperAdmin ? await tagsService.list(true) : await tagsService.assignable(user) }; },
+    'platform.profiles.list': ({user})=>profileService.list(user),
+    'platform.profiles.create': ({user},args)=>profileService.create(user,args),
+    'platform.profiles.approve': ({user},args)=>profileService.approve(user,args),
+    'users.update': ({ user }, args) => { requirePlatformPermission(user, 'profiles.edit'); return invitesService.updateUser(args.id, args, user); },
     'users.setLock': (ctx, args) => { needSuperAdmin(ctx); if (typeof args.locked !== 'boolean') throw new HttpError(400, 'Choose lock or unlock.'); return invitesService.setUserLock(args.id, args.locked, ctx.user.id); },
     'users.resetPassword': (ctx, args) => { needSuperAdmin(ctx); return invitesService.resetUserPassword(args.id, args.password); },
     'users.delete': (ctx, args) => { needSuperAdmin(ctx); return invitesService.deleteUser(args.id, ctx.user.id); },
@@ -77,6 +106,15 @@ const PUBLIC = {
 // Signed-in ops. `db` is the tenant-scoped client; `s` is the store module bound to it.
 const activityService = createActivityService();
 const OPS = {
+  'jobsProfile.get': ctx => getJobsProfile(ctx),
+  'jobsProfile.save': (ctx, args) => saveJobsProfile(ctx, args),
+  'platform.jobsProfile.get': ({ user }, args) => reviewJobsProfile(user, args),
+  'platform.jobsProfile.list': ({ user }) => listJobsProfileReviews(user),
+  'enquiries.applicant': (ctx, args) => applicationJobsProfile(ctx, args),
+  'jobs.list': ({db})=>listJobs(db),
+  'jobs.save': ({db},args)=>saveJob(db,args),
+  'jobs.delete': ({db},args)=>deleteJob(db,args.id),
+  'jobs.resume': ({db},args)=>openResume(db,args.id),
   'account.change': ({ user }, args) => changeAccount(user, args),
   'account.profileType': ({ user }, args) => chooseProfileType(user, args),
   'items.list': ({ db }) => catalogue.listItems(db),
@@ -121,7 +159,7 @@ const OPS = {
   'page.save': ({ db, user }, a) => site.savePage(db, a, undefined, user),
   'content.get': ({ db }) => site.getContent(db),
   'content.save': ({ db }, a) => site.saveContent(db, a),
-  'page.preview': ({ db, user }) => profile.previewProfile(db, user.slug),
+  'page.preview': ({ db, user, workspace }) => profile.previewProfile(db, workspace?.workspace?.slug || user.slug),
 
   // updates & schedule (shown on the public profile)
   'updates.list': ({ db }) => engage.listUpdates(db),
@@ -191,9 +229,28 @@ const OPS = {
   'index.settings': async () => ({ model: await model(), minSimilarity: env('MIN_SIMILARITY', 0.6), minKeywordRank: env('MIN_KEYWORD_RANK', 0.2) }),
 
   ...createPlatformOperations(),
+  ...createWorkspaceOperations(),
+  'knowledge.sources': ({ db }) => listKnowledgeSources(db),
+  'knowledge.policy': ({ workspace }, args) => knowledgePolicies.save(workspace, args),
+  'integrations.list': ({ workspace }) => integrations.list(workspace),
+  'integrations.status': ({ workspace }, args) => integrations.status(workspace, args),
+  'integrations.change': ({ workspace }, args) => integrations.change(workspace, args),
+  'platform.workspaces.list': ({ user }, args) => workspaceOperations.list(user, args),
+  'platform.workspaces.change': ({ user }, args) => workspaceOperations.change(user, args),
+  'platform.workspaces.health': ({ user }) => workspaceOperations.health(user),
+  'platform.workspaces.check': ({ user }) => workspaceOperations.check(user),
+  'platform.workspaces.audit': ({ user }, args) => workspaceOperations.audit(user, args),
+  'workspace.switch': ({ user }, args) => teamService.switch(user, args),
+  'team.accept': ({ user }, args) => teamService.accept(user, args),
+  'team.list': ({ workspace }) => teamService.list(workspace),
+  'team.change': ({ workspace }, args) => teamService.change(workspace, args),
+  'webhooks.list': ({ workspace }) => webhooks.list(workspace),
+  'webhooks.change': ({ workspace }, args) => webhooks.change(workspace, args),
+  'webhooks.run': ({ workspace }) => { authorizeWorkspaceOperation(workspace?.role, 'webhooks.run'); return webhooks.drain(workspace.workspace.id); },
+  'data.export': ({ workspace }, args) => exportWorkspacePage(workspace, args),
 };
 
-export function createAdminHandler({ sessionUser = auth.sessionUser, scoped: tenantScope = scoped, operations = OPS } = {}) {
+export function createAdminHandler({ sessionUser = auth.sessionUser, scoped: tenantScope = scoped, operations = OPS, workspaceService = workspaces, workspaceScope = scopedWorkspace } = {}) {
   return async function handler(req, res) {
     res.setHeader('Cache-Control', 'no-store');
     if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
@@ -204,11 +261,25 @@ export function createAdminHandler({ sessionUser = auth.sessionUser, scoped: ten
       if (!fn) throw new HttpError(404, `Unknown operation: ${op}`);
       const user = await sessionUser(req);
       if (!user) throw new HttpError(401, 'Not signed in.');
-      const platformOp = /^(users\.|invites\.|suggestions\.|support\.|platform\.|account\.)/.test(op);
+      if (/^(platform\.|users\.)/.test(op)) authorizePlatformOperation(user, op);
+      const platformOp = op === 'team.accept' || /^(users\.|invites\.|suggestions\.|support\.|platform\.|account\.|workspace\.)/.test(op);
       if (user.isSuperAdmin && !platformOp) throw new HttpError(403, 'SuperAdmin accounts manage the platform and do not have a personal Studio.');
-      requireOperationPermissions(user, op);
-      const result = await fn({ db: platformOp ? null : tenantScope(user.id), user }, args);
+      requireOperationPermissions(user.workspaceEnabled && !platformOp ? { ...user, workspaceType: 'unselected' } : user, op);
+      const workspaceOp = /^(workspace\.|integrations\.|team\.|webhooks\.|platform\.workspaces\.)/.test(op) || ['data.export', 'knowledge.sources', 'knowledge.policy'].includes(op);
+      if (workspaceOp && !user.workspaceEnabled) throw new HttpError(503, 'These account tools are not enabled on this deployment yet.');
+      if (op.startsWith('webhooks.') && !user.webhooksEnabled) throw new HttpError(503, 'Webhooks are currently disabled.');
+      const access = !platformOp && user.workspaceEnabled ? await workspaceService.current(user) : null;
+      const effectiveUser = access ? { ...user, workspaceType: access.workspace.type } : user;
+      if (access) requireOperationPermissions(effectiveUser, op);
+      if (access && args.workspaceId && args.workspaceId !== access.workspace.id) throw new HttpError(409, 'Your selected workspace changed. Refresh this page before continuing.');
+      if (access) authorizeWorkspaceOperation(access.role, op);
+      const baseDb = platformOp ? null : access ? workspaceScope(access) : tenantScope(user.id);
+      const db = access?.role==='contributor' ? contributorScope(baseDb,user.id) : baseDb;
+      const operationArgs = access ? { ...args } : args;
+      if (access) delete operationArgs.workspaceId;
+      const result = await fn({ db, user: effectiveUser, workspace: access }, operationArgs);
       if (op === 'account.change' && result.user) result.user.permissions = user.permissions;
+      if (op === 'account.change' && result.user) result.user.platformPermissions = user.platformPermissions;
       if (op === 'account.change' && result.passwordChanged) auth.endSession(res);
       return res.status(200).json(result);
     } catch (e) {

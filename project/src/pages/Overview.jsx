@@ -41,13 +41,17 @@ export function OverviewContent({ user, data, error, hour = new Date().getHours(
 
 export default function Overview() {
   const { user } = useAuth();
+  const {workspace}=useOutletContext() || {};
+  if(workspace?.role==='contributor') return <section className="card"><h1>Add information</h1><p>You can add files and articles. Profile settings and private details are available to administrators.</p><div className="row"><Link className="btn" to="/admin/files">Files & notes</Link><Link className="btn" to="/admin/writing">Add articles</Link></div></section>;
   const fullAccess = ALL_PERMISSIONS.every(key => hasPermission(user, key));
-  return fullAccess ? <FullOverview /> : <><h1>Your workspace</h1><Notice kind="info">Your profile tags control which features you can use. Open an available feature from the navigation, or <Link to="/admin/support">contact platform support</Link> to request access. The Studio assistant and combined analytics require all six feature permissions.</Notice></>;
+  return fullAccess ? <FullOverview /> : <><h1>Your workspace</h1><Notice kind="info">Your profile tags control which features you can use. Open an available feature from the navigation, or <Link to="/admin/support">contact platform support</Link> to request access. The Studio assistant and combined analytics require all feature permissions.</Notice></>;
 }
 
 function FullOverview() {
   const { user } = useAuth(), { data, error, reload } = useOp('overview');
-  const { activity } = useOutletContext() || {};
+  const { activity, workspace } = useOutletContext() || {};
   useEffect(() => { document.title = 'Studio overview'; }, []);
-  return <OverviewContent activity={activity} user={user} data={data} error={error} onApplied={() => { reload(); window.dispatchEvent(new Event('studio-changed')); window.dispatchEvent(new Event('enquiries-changed')); }} />;
+  if (user?.workspaceEnabled && !workspace) return <Loading label="Opening workspace permissions…"/>;
+  if (workspace && !['owner','admin'].includes(workspace.role)) return <section className="card"><h1>{workspace.workspace.name}</h1><p>Your role is {workspace.role}. Browse workspace knowledge{workspace.role === 'contributor' ? ' and maintain files and articles' : ''}. The Admin Assistant is available to administrators.</p><div className="row"><Link className="btn" to="/admin/files">Files & notes</Link><Link className="btn" to="/admin/knowledge">AI knowledge</Link><Link className="btn" to="/admin/team">Team access</Link></div></section>;
+  return <OverviewContent activity={activity} user={workspace ? { ...user, activeWorkspaceId: workspace.workspace.id } : user} data={data} error={error} onApplied={() => { reload(); window.dispatchEvent(new Event('studio-changed')); window.dispatchEvent(new Event('enquiries-changed')); }} />;
 }

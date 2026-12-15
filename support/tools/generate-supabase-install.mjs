@@ -11,6 +11,9 @@ const migrations = [
   'knowledge-visibility.sql', 'security-hardening.sql', 'account-settings.sql',
   'hosted-assets.sql', 'tenant-boundaries.sql', 'tenant-trigger-repair.sql',
   'item-quantity.sql', 'store-currency.sql', 'master-rbac.sql',
+  'workspaces.sql', 'organization-profiles.sql', 'website-integrations.sql', 'workspace-operations.sql',
+  'collaboration-webhooks.sql', 'jobs-profiles.sql', 'staff-permissions.sql', 'tag-visibility.sql',
+  'jobs-profile-home.sql',
 ];
 const directory = path.join(projectRoot, 'supabase');
 const output = path.join(directory, 'install.sql');

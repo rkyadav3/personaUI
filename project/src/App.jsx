@@ -14,8 +14,16 @@ const Templates = lazy(() => import('./pages/Templates.jsx'));
 const KnowledgeIndex = lazy(() => import('./pages/KnowledgeIndex.jsx'));
 const Profile = lazy(() => import('./pages/Profile.jsx'));
 const Settings = lazy(() => import('./pages/Settings.jsx'));
+const Integrations = lazy(() => import('./pages/Integrations.jsx'));
+const WorkspaceOperations = lazy(() => import('./pages/WorkspaceOperations.jsx'));
+const Team = lazy(() => import('./pages/Team.jsx'));
+const Webhooks = lazy(() => import('./pages/Webhooks.jsx'));
+const WorkspaceExport = lazy(() => import('./pages/WorkspaceExport.jsx'));
 const PublicProfile = lazy(() => import('./pages/PublicProfile.jsx'));
 const SuperAdmin = lazy(() => import('./pages/SuperAdmin.jsx'));
+const Jobs = lazy(() => import('./pages/Jobs.jsx'));
+const JobsProfileHome = lazy(() => import('./pages/JobsProfileHome.jsx'));
+const JobsProfileReviews = lazy(() => import('./pages/JobsProfileReviews.jsx'));
 const Master = lazy(() => import('./pages/Master.jsx'));
 const Invites = lazy(() => import('./pages/Invites.jsx'));
 const Suggestions = lazy(() => import('./pages/Suggestions.jsx'));
@@ -50,9 +58,15 @@ export default function App() {
       <Route path="/p/:slug/purchases" element={<MyPurchases />} />
       <Route path="/p/:slug/:sub" element={<PublicProfile />} />
       <Route path="/admin" element={<Layout />}>
+        <Route path="home" element={<JobsProfileHome />} />
+        <Route path="jobs" element={<Jobs />} />
         <Route index element={<Overview />} />
         <Route path="profile" element={<Profile />} />
         <Route path="settings" element={<Settings />} />
+        <Route path="integrations" element={<Integrations />} />
+        <Route path="team" element={<Team />} />
+        <Route path="webhooks" element={<Webhooks />} />
+        <Route path="export" element={<WorkspaceExport />} />
         <Route path="files" element={<FileManager />} />
         <Route path="add" element={<AddFiles />} />
         <Route path="topics" element={<Topics />} />
@@ -79,7 +93,10 @@ export default function App() {
       <Route path="/superadmin" element={<Layout superadmin />}>
         <Route index element={<SuperAdmin />} />
         <Route path="customers" element={<SuperAdmin />} />
+        <Route path="profiles" element={<SuperAdmin />} />
         <Route path="master" element={<Master />} />
+        <Route path="job-profiles" element={<JobsProfileReviews />} />
+        <Route path="workspaces" element={<WorkspaceOperations />} />
         <Route path="invites" element={<Invites />} />
         <Route path="suggestions" element={<Suggestions />} />
         <Route path="support" element={<Support />} />

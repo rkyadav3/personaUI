@@ -26,12 +26,16 @@ The Streamlit admin and the static chat page are now one React app (Vite) with V
 - `/admin`: sign in / create account, then the admin pages. Invite links look like `/admin?invite=CODE`.
 - `/admin/purchases`: that owner's purchases, free claims, buyer details, fulfillment and shared payment settings.
 - `/admin/questions`: the owner's visitor questions, persona replies, sources and dates, with access to older pages of history.
+- `/admin/jobs`: create, publish and close job postings; applications arrive in Inbox → Enquiries.
+- `/p/:slug/jobs`: published job listings and applications with résumé uploads.
+- `/superadmin/profiles`: manage and create administrator profiles, including approval of Profile Creator submissions.
 - `/admin/portfolio`: the single Portfolio editor, with Portfolio content, Look & Store, and Persona settings. Old `/admin/page` and `/admin/settings` links redirect here.
 
 ## Setup
 
 Run application commands from the `project/` folder. Tests and folder guides live in `support/`; see the [repository guide](../README.md) and [deployment instructions](../DEPLOYMENT.md).
 For the current SuperAdmin dashboard and login server, follow [Platform dashboard setup](platform-governance.md). Apply `supabase/security-hardening.sql` after its prerequisites **before deploying**; sign-in fails closed without the new `finalize_login` function.
+For jobs, scoped staff access and contributor file isolation, apply `supabase/jobs-profiles.sql` and then `supabase/staff-permissions.sql` after their prerequisites as described in [Jobs and profile creation](jobs-profiles.md).
 
 1. **Supabase:** For a fresh project, run the complete [supabase/install.sql](../../project/supabase/install.sql) once in SQL Editor. It includes all 23 individual scripts in dependency order. Optionally fill the three owner fields privately in the editor to create the first platform owner in the same run. For an existing installation, compare its installed schema and apply only missing separate migrations.
 2. **Env vars:** copy `.env.example` to `.env.local` (local) or add them in Vercel. `SESSION_SECRET` is new: any long random string. See [Vercel and Razorpay environment setup](vercel-environment-setup.md) for the exact variable names, value sources and Admin payment settings.

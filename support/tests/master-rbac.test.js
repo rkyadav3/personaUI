@@ -72,6 +72,25 @@ test('direct feature APIs and the assistant reject disabled permissions before t
   }
 });
 
+test('workspace features enforce tag permissions before loading workspace access', async () => {
+  const restricted = { ...member, workspaceEnabled: true, webhooksEnabled: true, permissions: [] };
+  for (const op of ['workspace.setup', 'knowledge.sources', 'knowledge.policy', 'integrations.list', 'integrations.change', 'team.list', 'team.change', 'webhooks.list', 'webhooks.change', 'data.export']) {
+    const res = response();
+    await createAdminHandler({ sessionUser: async () => restricted, workspaceService: { current() { throw new Error('Must not load workspace access'); } }, operations: { [op]() { throw new Error('Must not execute'); } } })({ method: 'POST', body: { op } }, res);
+    assert.equal(res.code, 403, op);
+  }
+});
+
+test('workspace membership and tag grants must both allow a feature', async () => {
+  for (const [permissions, role, expected] of [[['content'], 'contributor', 200], [['content'], 'viewer', 403], [[], 'admin', 403]]) {
+    let calls = 0;
+    const res = response();
+    await createAdminHandler({ sessionUser: async () => ({ ...member, workspaceEnabled: true, permissions }), workspaceService: { current: async () => ({ role, workspace: { id: 'workspace-a' } }) }, workspaceScope: () => ({}), operations: { 'posts.create': () => { calls++; return { ok: true }; } } })({ method: 'POST', body: { op: 'posts.create' } }, res);
+    assert.equal(res.code, expected);
+    assert.equal(calls, expected === 200 ? 1 : 0);
+  }
+});
+
 test('session checks load changed role permissions for the same cookie', async () => {
   const previous = process.env.SESSION_SECRET;
   process.env.SESSION_SECRET = 'master-rbac-test-secret-123456';
@@ -142,7 +161,7 @@ test('actual SQL upgrade seeds types, preserves privacy and restricts browser wr
     await db.exec("insert into profile_tags values('custom-group','Group','public'),('custom-university','University','private'); insert into users(id,tags) values('11111111-1111-4111-8111-111111111111',array['custom-group']),('22222222-2222-4222-8222-222222222222',array['custom-university']);");
     const sql = await readFile(new URL('../../project/supabase/master-rbac.sql', import.meta.url), 'utf8');
     await db.exec(sql);
-    assert.equal((await db.query('select count(*)::int as count from profile_tags')).rows[0].count, Object.keys(PROFILE_TAGS).length + 2);
+    assert.equal((await db.query('select count(*)::int as count from profile_tags')).rows[0].count, Object.keys(PROFILE_TAGS).filter(key => key !== 'profile-creator').length + 2);
     assert.equal((await db.query("select label from profile_tags where key='custom-university'")).rows[0].label, 'University (custom)');
     assert.equal((await db.query("select profile_private from users where id='22222222-2222-4222-8222-222222222222'")).rows[0].profile_private, true);
     assert.equal((await db.query("select count(*)::int as count from profile_tags where key in ('organisation','individual-profile')")).rows[0].count, 0);
@@ -157,7 +176,8 @@ test('actual SQL upgrade seeds types, preserves privacy and restricts browser wr
     await db.exec(sql);
     assert.deepEqual((await db.query("select permissions from profile_tags where key='hero'")).rows[0].permissions, ['profile']);
     await assert.rejects(db.exec("update profile_tags set permissions=array['superadmin'] where key='hero'"), /check constraint/);
-    await assert.rejects(db.exec("update profile_tags set visibility='public' where key='private'"), /Protected/);
+    await db.exec("update profile_tags set visibility='public' where key='private'");
+    await assert.rejects(db.exec("update profile_tags set label='Renamed' where key='private'"), /Protected/);
     await db.exec("update users set tags=array['university','hospital','god','fraud','scammer']");
     await assert.rejects(db.exec("set role anon; update profile_tags set permissions='{}' where key='hero'"), /permission denied/);
   } finally { await db.close(); }

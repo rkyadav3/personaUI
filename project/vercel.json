@@ -4,6 +4,12 @@
   "devCommand": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "crons": [
+    {
+      "path": "/api/maintenance",
+      "schedule": "0 0 * * *"
+    }
+  ],
   "functions": {
     "api/site.js": {
       "maxDuration": 10
@@ -27,7 +33,7 @@
       "maxDuration": 30
     },
     "api/chat.js": {
-      "maxDuration": 30
+      "maxDuration": 60
     },
     "api/admin.js": {
       "maxDuration": 60
@@ -37,6 +43,14 @@
     }
   },
   "rewrites": [
+    {
+      "source": "/api/persona",
+      "destination": "/api/chat?channel=external"
+    },
+    {
+      "source": "/api/maintenance",
+      "destination": "/api/chat?channel=maintenance"
+    },
     {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
