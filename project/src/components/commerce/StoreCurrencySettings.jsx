@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { CHECKOUT_CURRENCIES } from '../../../shared/commerce.js';
 import { Field, Notice } from '../Ui.jsx';
 import { api } from '../../lib/api.js';
+import Popover from '../Popover.jsx';
 
 export default function StoreCurrencySettings({ data, onSaved, disabled }) {
   const [currency, setCurrency] = useState(data.currency || 'INR'), [applyToItems, setApply] = useState(false);
@@ -17,12 +18,13 @@ export default function StoreCurrencySettings({ data, onSaved, disabled }) {
     } catch (error) { setNotice({ kind: 'error', text: error.message }); }
     finally { setBusy(false); }
   }
-  return <details className="card store-currency-settings"><summary>Store currency · {data.currency || 'INR'}</summary>
-    <form onSubmit={save}><fieldset className="editor-fieldset" disabled={busy || disabled}>
-      <Field label="Default Store currency"><select aria-label="Default Store currency" value={currency} onChange={event => setCurrency(event.target.value)}>{CHECKOUT_CURRENCIES.map(code => <option key={code}>{code}</option>)}</select><span className="hint">New items and the assistant use this currency. Each existing item keeps its saved currency.</span></Field>
-      <label className="toggle"><input type="checkbox" checked={applyToItems} onChange={event => setApply(event.target.checked)} />Apply this currency to all existing items</label>
-      {applyToItems && <p role="status">{changed} {changed === 1 ? 'item will change' : 'items will change'} to {currency}. Numeric prices stay the same; this does not perform an exchange-rate conversion. Existing purchases keep their original currency.</p>}
-      <button className="btn primary">{busy ? 'Saving…' : applyToItems ? `Apply ${currency} to Store items` : 'Save default currency'}</button>
+  return <Popover className="store-currency-settings" label={<>Currency · <b>{data.currency || 'INR'}</b></>} ariaLabel="Store currency" disabled={disabled} align="end" width="min(340px, calc(100vw - 32px))">
+    <form onSubmit={save}><fieldset disabled={busy || disabled}>
+      <Field label="Default Store currency"><select aria-label="Default Store currency" value={currency} onChange={event => setCurrency(event.target.value)}>{CHECKOUT_CURRENCIES.map(code => <option key={code}>{code}</option>)}</select></Field>
+      <p>New items and the assistant use this currency. Existing items keep theirs.</p>
+      <label className="toggle"><input type="checkbox" checked={applyToItems} onChange={event => setApply(event.target.checked)} />Also apply to existing items</label>
+      {applyToItems && <p role="status">{changed} {changed === 1 ? 'item' : 'items'} will change to {currency}. Prices are not converted, and past purchases keep their currency.</p>}
+      <button className="btn primary">{busy ? 'Saving…' : applyToItems ? `Apply ${currency} to items` : 'Save currency'}</button>
     </fieldset></form><Notice kind={notice?.kind}>{notice?.text}</Notice>
-  </details>;
+  </Popover>;
 }

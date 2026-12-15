@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Icon from './portfolio/Icon.jsx';
-import { saleMoney } from '../pages/PlatformPayments.jsx';
+import { saleMoney } from '../lib/money.js';
 import '../styles/adminActivity.css';
 
 export function ActivityGlimpse({ summary, onClose }) {

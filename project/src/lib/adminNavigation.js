@@ -3,7 +3,6 @@ import { canOpenRoute, canOpenPlatformRoute } from '../../shared/rbac.js';
 import { isJobsProfile } from '../../shared/jobsProfile.js';
 
 export const ADMIN_SECTIONS = [
-  {id:'jobs',label:'Jobs',icon:'briefcase',description:'Manage job postings and applications.',pages:[{id:'jobs',label:'Jobs',to:'/admin/jobs',icon:'briefcase'}]},
   { id: 'overview', label: 'Overview', icon: 'home', description: 'Use your assistant and catch up on activity.', pages: [{ id: 'overview', label: 'Overview', to: '/admin', icon: 'home' }] },
   { id: 'store', label: 'Store', icon: 'box', description: 'Manage all products, offerings and categories.', pages: [{ id: 'catalogue', label: 'Store', to: '/admin/store', icon: 'box' }] },
   { id: 'activity', label: 'Activity', icon: 'calendar', description: 'Manage your public work and milestones.', pages: [{ id: 'records', label: 'Activity', to: '/admin/activity', icon: 'calendar' }] },
@@ -17,6 +16,7 @@ export const ADMIN_SECTIONS = [
     { id: 'enquiries', label: 'Enquiries', to: '/admin/enquiries', icon: 'email' },
     { id: 'questions', label: 'Visitor Q&A', to: '/admin/questions', icon: 'chat' },
   ] },
+  { id: 'jobs', label: 'Jobs', icon: 'briefcase', description: 'Manage job postings and applications.', pages: [{ id: 'jobs', label: 'Jobs', to: '/admin/jobs', icon: 'briefcase' }] },
   { id: 'community', label: 'Invite', icon: 'users', description: 'Invite people and track who joins the platform.', pages: [
     { id: 'invites', label: 'Invite links', to: '/admin/invites', icon: 'email' },
   ] },

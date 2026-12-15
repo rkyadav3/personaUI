@@ -6,10 +6,8 @@ import { fmtDate } from '../lib/format.js';
 import { Field, Loading, Notice, Stats } from '../components/Ui.jsx';
 import '../styles/governance.css';
 
-// The checkout ledger records amounts in minor currency units.
-export function saleMoney(amount, currency) {
-  return new Intl.NumberFormat('en-IN', { style: 'currency', currency }).format(Number(amount || 0) / 100);
-}
+import { saleMoney } from '../lib/money.js';
+export { saleMoney };
 export function RevenueTotals({ currencies = [] }) {
   return <div className="governance-revenue">{currencies.map(row => <article className="card" key={row.currency}><h3>{row.currency}</h3><dl><div><dt>Gross sales</dt><dd>{saleMoney(row.gross, row.currency)}</dd></div><div><dt>Refunds</dt><dd>{saleMoney(row.refunds, row.currency)}</dd></div><div><dt>Net earnings</dt><dd><strong>{saleMoney(row.net, row.currency)}</strong></dd></div></dl><small className="muted">{row.paidSales} paid sales</small></article>)}</div>;
 }

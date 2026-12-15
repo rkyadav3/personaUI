@@ -58,3 +58,19 @@
 .studio-main :is(input,textarea)::placeholder{color:#53635a;opacity:1}
 .studio-main .admin-section-context p{font-size:.9375rem}
 .studio-main :is(input,textarea,select){caret-color:#166534}
+
+/* Profile switcher inside the account menu */
+.workspace-switcher{display:grid;gap:2px;padding:6px 0;border-top:1px solid #edf2ee;border-bottom:1px solid #edf2ee;margin:4px 0;color:#23432e}
+.workspace-switcher-label{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#6b7c70;padding:4px 8px}
+.workspace-switcher>button{display:flex;align-items:center;gap:9px;width:100%;padding:7px 8px;border:0;border-radius:9px;background:none;color:inherit;font:inherit;font-size:14px;text-align:left;cursor:pointer}
+.workspace-switcher>button:hover:not(:disabled),.workspace-switcher>button:focus-visible{background:#eef7f1}.workspace-switcher>button.current{background:#f2f8f4}.workspace-switcher>button:disabled{cursor:default}
+.workspace-switcher-avatar{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:#dff2e6;color:#11673a;font-size:12px;font-weight:700}
+.workspace-switcher-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.workspace-switcher-name small{display:block;font-size:11px;color:#6b7c70}
+.workspace-switcher>button svg{color:#128044;flex:none}
+.workspace-switcher-spin{flex:none;width:14px;height:14px;border:2px solid #cfe5d7;border-top-color:#128044;border-radius:50%;animation:ws-spin .7s linear infinite}
+@keyframes ws-spin{to{transform:rotate(360deg)}}
+/* Compact header actions on Store, Team and Website connections */
+.store-manager .head>.row,.integration-page .head>.row{flex-wrap:wrap;gap:8px;align-items:center}
+.store-checkout-panel h3+p{margin-bottom:8px}.store-checkout-panel h3:not(:first-child){margin-top:14px;padding-top:12px;border-top:1px solid #edf2ee}
+.team-invitations summary{cursor:pointer;font-weight:600}.team-invitations[open] summary{margin-bottom:10px}
+.team-invite-link{margin-top:12px;padding-top:12px;border-top:1px solid #edf2ee}

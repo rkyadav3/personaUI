@@ -1,47 +1,52 @@
 import { lazy, Suspense } from 'react';
+import { pageLoaders, preloadRoute } from './lib/routes.js';
 import { Navigate, Route, Routes, useSearchParams } from 'react-router-dom';
 import { AuthProvider } from './lib/auth.jsx';
-const Layout = lazy(() => import('./components/Layout.jsx'));
+const Layout = lazy(pageLoaders.Layout);
 import Home from './pages/Home.jsx';
 import { Loading } from './components/Loading.jsx';
 import { LegacyLookRedirect, LegacyPersonaRedirect, LegacyPortfolioRedirect } from './pages/LegacyRedirects.jsx';
-const Overview = lazy(() => import('./pages/Overview.jsx'));
-const FileManager = lazy(() => import('./pages/FileManager.jsx'));
-const AddFiles = lazy(() => import('./pages/AddFiles.jsx'));
-const Topics = lazy(() => import('./pages/Topics.jsx'));
-const Writing = lazy(() => import('./pages/Writing.jsx'));
-const Templates = lazy(() => import('./pages/Templates.jsx'));
-const KnowledgeIndex = lazy(() => import('./pages/KnowledgeIndex.jsx'));
-const Profile = lazy(() => import('./pages/Profile.jsx'));
-const Settings = lazy(() => import('./pages/Settings.jsx'));
-const Integrations = lazy(() => import('./pages/Integrations.jsx'));
-const WorkspaceOperations = lazy(() => import('./pages/WorkspaceOperations.jsx'));
-const Team = lazy(() => import('./pages/Team.jsx'));
-const Webhooks = lazy(() => import('./pages/Webhooks.jsx'));
-const WorkspaceExport = lazy(() => import('./pages/WorkspaceExport.jsx'));
-const PublicProfile = lazy(() => import('./pages/PublicProfile.jsx'));
-const SuperAdmin = lazy(() => import('./pages/SuperAdmin.jsx'));
-const Jobs = lazy(() => import('./pages/Jobs.jsx'));
-const JobsProfileHome = lazy(() => import('./pages/JobsProfileHome.jsx'));
-const JobsProfileReviews = lazy(() => import('./pages/JobsProfileReviews.jsx'));
-const Master = lazy(() => import('./pages/Master.jsx'));
-const Invites = lazy(() => import('./pages/Invites.jsx'));
-const Suggestions = lazy(() => import('./pages/Suggestions.jsx'));
-const Support = lazy(() => import('./pages/Support.jsx'));
-const PlatformPayments = lazy(() => import('./pages/PlatformPayments.jsx'));
-const MainSiteSettings = lazy(() => import('./pages/MainSiteSettings.jsx'));
-const Register = lazy(() => import('./pages/Register.jsx'));
-const ContentManager = lazy(() => import('./pages/ContentManager.jsx'));
-const Store = lazy(() => import('./pages/Store.jsx'));
-const LegacyContentRedirect = lazy(() => import('./pages/LegacyContentRedirect.jsx'));
-const Enquiries = lazy(() => import('./pages/Enquiries.jsx'));
-const Purchases = lazy(() => import('./pages/Purchases.jsx'));
-const MyPurchases = lazy(() => import('./pages/MyPurchases.jsx'));
-const Questions = lazy(() => import('./pages/Questions.jsx'));
+const Overview = lazy(pageLoaders.Overview);
+const FileManager = lazy(pageLoaders.FileManager);
+const AddFiles = lazy(pageLoaders.AddFiles);
+const Topics = lazy(pageLoaders.Topics);
+const Writing = lazy(pageLoaders.Writing);
+const Templates = lazy(pageLoaders.Templates);
+const KnowledgeIndex = lazy(pageLoaders.KnowledgeIndex);
+const Profile = lazy(pageLoaders.Profile);
+const Settings = lazy(pageLoaders.Settings);
+const Integrations = lazy(pageLoaders.Integrations);
+const WorkspaceOperations = lazy(pageLoaders.WorkspaceOperations);
+const Team = lazy(pageLoaders.Team);
+const Webhooks = lazy(pageLoaders.Webhooks);
+const WorkspaceExport = lazy(pageLoaders.WorkspaceExport);
+const PublicProfile = lazy(pageLoaders.PublicProfile);
+const SuperAdmin = lazy(pageLoaders.SuperAdmin);
+const Jobs = lazy(pageLoaders.Jobs);
+const JobsProfileHome = lazy(pageLoaders.JobsProfileHome);
+const JobsProfileReviews = lazy(pageLoaders.JobsProfileReviews);
+const Master = lazy(pageLoaders.Master);
+const Invites = lazy(pageLoaders.Invites);
+const Suggestions = lazy(pageLoaders.Suggestions);
+const Support = lazy(pageLoaders.Support);
+const PlatformPayments = lazy(pageLoaders.PlatformPayments);
+const MainSiteSettings = lazy(pageLoaders.MainSiteSettings);
+const Register = lazy(pageLoaders.Register);
+const ContentManager = lazy(pageLoaders.ContentManager);
+const Store = lazy(pageLoaders.Store);
+const LegacyContentRedirect = lazy(pageLoaders.LegacyContentRedirect);
+const Enquiries = lazy(pageLoaders.Enquiries);
+const Purchases = lazy(pageLoaders.Purchases);
+const MyPurchases = lazy(pageLoaders.MyPurchases);
+const Questions = lazy(pageLoaders.Questions);
 function LegacySuperAdmin() {
   const [params] = useSearchParams();
   return <Navigate to={params.get('tab') === 'invites' ? '/superadmin/invites' : '/superadmin/customers'} replace />;
 }
+
+// Start the Studio shell and the opened page downloading now, in parallel with the sign-in check,
+// instead of one after the other.
+if (typeof window !== 'undefined') preloadRoute(window.location.pathname);
 
 export default function App() {
   return (

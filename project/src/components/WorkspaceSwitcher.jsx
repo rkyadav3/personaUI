@@ -1,9 +1,25 @@
 import { useState } from 'react';
 import { api } from '../lib/api.js';
-import { Busy,Field,Notice } from './Ui.jsx';
-export default function WorkspaceSwitcher({data}) {
- const [busy,setBusy]=useState(false),[failure,setFailure]=useState('');
- const label=data.workspace.type==='organization'?'Current organization':'Current profile';
- return <div className="workspace-switcher"><Field label={label}><select aria-label={label} value={data.workspace.id} disabled={busy} onChange={async e=>{setBusy(true);setFailure('');try{await api('workspace.switch',{workspaceId:e.target.value});window.location.assign('/admin');}catch(err){setFailure(err.message);setBusy(false);}}}>{data.workspaces.map(w=><option key={w.id} value={w.id}>{w.name||'Unnamed profile'}</option>)}</select></Field><small>{data.workspace.type==='organization'?'Organization':'Individual'} · {data.role}</small>{busy&&<Busy label="Opening selected profile…"/>}<Notice kind="error">{failure}</Notice></div>;
-}
+import { clearSessionCache } from '../lib/sessionCache.js';
+import { Notice } from './Loading.jsx';
+import Icon from './portfolio/Icon.jsx';
 
+/** Compact profile switcher for the account menu: one row per profile, the current one ticked. */
+export default function WorkspaceSwitcher({ data }) {
+  const [busy, setBusy] = useState(''), [failure, setFailure] = useState('');
+  async function choose(id) {
+    if (busy || id === data.workspace.id) return;
+    setBusy(id); setFailure('');
+    try { await api('workspace.switch', { workspaceId: id }); clearSessionCache(); window.location.assign('/admin'); }
+    catch (err) { setFailure(err.message); setBusy(''); }
+  }
+  return <div className="workspace-switcher" role="group" aria-label="Switch profile">
+    <span className="workspace-switcher-label">Switch profile</span>
+    {data.workspaces.map(workspace => { const current = workspace.id === data.workspace.id; return <button type="button" key={workspace.id} className={current ? 'current' : ''} aria-current={current || undefined} disabled={!!busy} onClick={() => choose(workspace.id)}>
+      <span className="workspace-switcher-avatar" aria-hidden="true">{String(workspace.name || 'P').slice(0, 1).toUpperCase()}</span>
+      <span className="workspace-switcher-name">{workspace.name || 'Unnamed profile'}{current && <small>{data.workspace.type === 'organization' ? 'Organization' : 'Individual'} · {data.role}</small>}</span>
+      {busy === workspace.id ? <span className="workspace-switcher-spin" aria-label="Opening" /> : current && <Icon n="check" size={15} />}
+    </button>; })}
+    <Notice kind="error">{failure}</Notice>
+  </div>;
+}
