@@ -1,0 +1,196 @@
+✖ returning during a pending heartbeat queues the activity refresh (2.2496ms)
+✖ activity requests cannot update or restart after the admin leaves (0.4202ms)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at p
+    at MasterManager (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\pages\Master.jsx:44:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at details
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router-dom\dist\umd\react-router-dom.development.js:807:9)
+    at div
+    at details
+    at aside
+    at StudioSidebar (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\src\components\Layout.jsx:56:26)
+    at Router (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1203:17)
+    at MemoryRouter (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\project\node_modules\react-router\dist\umd\react-router.development.js:1097:7)
+✔ Master lists the requested types and permissions while Customers keeps assignment only (253.7719ms)
+✔ restricted Studio navigation hides unavailable features and retains account and support recovery (61.7525ms)
+✔ all requested profile types are assignable without granting platform ownership (1.7314ms)
+✔ RBAC intersects assigned tags, denies unresolved roles and uses Standard for untagged accounts (0.4667ms)
+✔ Master reads and writes require Superadmin and validate permissions before database access (1.8151ms)
+✔ direct feature APIs and the assistant reject disabled permissions before tenant reads (0.8641ms)
+✔ session checks load changed role permissions for the same cookie (9.6201ms)
+✔ profile-only accounts can upload public media but cannot upload or open delivery files (1.2141ms)
+✔ appearance APIs cannot bypass commerce or content permissions through shared page records (5.3578ms)
+✔ actual SQL upgrade seeds types, preserves privacy and restricts browser writes; reruns retain RBAC edits (1627.3076ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 10
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3019.3542
+
+✖ failing tests:
+
+test at support\tests\admin-activity-hook.test.cjs:29:1
+✖ returning during a pending heartbeat queues the activity refresh (2.2496ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\Ravi\Desktop\persona-portfolio\personaUI\src\lib\useAdminActivity.js'
+      at Object.readFileSync (node:fs:441:20)
+      at harness (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-activity-hook.test.cjs:14:35)
+      at TestContext.<anonymous> (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-activity-hook.test.cjs:30:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.start (node:internal/test_runner/test:1177:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\src\\lib\\useAdminActivity.js'
+  }
+
+test at support\tests\admin-activity-hook.test.cjs:42:1
+✖ activity requests cannot update or restart after the admin leaves (0.4202ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\Ravi\Desktop\persona-portfolio\personaUI\src\lib\useAdminActivity.js'
+      at Object.readFileSync (node:fs:441:20)
+      at harness (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-activity-hook.test.cjs:14:35)
+      at TestContext.<anonymous> (C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-activity-hook.test.cjs:43:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\src\\lib\\useAdminActivity.js'
+  }

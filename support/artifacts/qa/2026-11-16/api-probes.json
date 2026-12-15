@@ -1,0 +1,787 @@
+{
+  "base": "https://persona-ui-three.vercel.app",
+  "date": "2026-11-16",
+  "results": [
+    {
+      "label": "home directory read",
+      "path": "/api/home",
+      "method": "GET",
+      "expect": 200,
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1865,
+      "pass": true,
+      "summary": {
+        "keys": [
+          "name",
+          "mode",
+          "members",
+          "offers",
+          "products",
+          "settings",
+          "tagDefinitions"
+        ],
+        "profiles": [
+          {
+            "slug": "codex-org-082a502d-1cd1",
+            "name": "Codex Verification School"
+          },
+          {
+            "slug": "sharma-vkm1988-9a13",
+            "name": "Vikram Sharma"
+          },
+          {
+            "slug": "vikramsharma",
+            "name": "vikram sharma"
+          }
+        ],
+        "productsCount": 9
+      }
+    },
+    {
+      "label": "auth mode read",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "auth.config"
+      },
+      "expect": 200,
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 516,
+      "pass": true,
+      "summary": "open"
+    },
+    {
+      "label": "anonymous identity",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "auth.me"
+      },
+      "expect": 200,
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 516,
+      "pass": true,
+      "summary": {
+        "user": null
+      }
+    },
+    {
+      "label": "unknown public profile",
+      "path": "/api/profile?slug=qa-no-such-profile-20261116",
+      "method": "GET",
+      "expect": 404,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1793,
+      "pass": true,
+      "summary": "No public profile here."
+    },
+    {
+      "label": "missing profile slug",
+      "path": "/api/profile",
+      "method": "GET",
+      "expect": 404,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 294,
+      "pass": true,
+      "summary": "No public profile here."
+    },
+    {
+      "label": "legacy settings unknown profile",
+      "path": "/api/site?slug=qa-no-such-profile-20261116",
+      "method": "GET",
+      "expect": 200,
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1592,
+      "pass": true,
+      "summary": "open"
+    },
+    {
+      "label": "invalid media slug",
+      "path": "/api/media?slug=../&id=invalid",
+      "method": "GET",
+      "expect": 404,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 267,
+      "pass": true,
+      "summary": "Media not found."
+    },
+    {
+      "label": "invalid media legacy path",
+      "path": "/api/media?path=../../file",
+      "method": "GET",
+      "expect": 404,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 288,
+      "pass": true,
+      "summary": "Media not found."
+    },
+    {
+      "label": "invalid event summary",
+      "path": "/api/rsvp",
+      "method": "GET",
+      "expect": 404,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1318,
+      "pass": true,
+      "summary": "Event not found."
+    },
+    {
+      "label": "missing enquiry profile",
+      "path": "/api/enquiry",
+      "method": "POST",
+      "body": {},
+      "expect": 400,
+      "status": 400,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1039,
+      "pass": true,
+      "summary": "Something went wrong. Please reload the page."
+    },
+    {
+      "label": "invalid event submission",
+      "path": "/api/rsvp",
+      "method": "POST",
+      "body": {},
+      "expect": 404,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1255,
+      "pass": true,
+      "summary": "Event not found."
+    },
+    {
+      "label": "invalid payment action",
+      "path": "/api/payments",
+      "method": "POST",
+      "body": {},
+      "expect": 400,
+      "status": 400,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1484,
+      "pass": true,
+      "summary": "Choose a valid payment action."
+    },
+    {
+      "label": "prototype payment action rejected",
+      "path": "/api/payments",
+      "method": "POST",
+      "body": {
+        "op": "toString"
+      },
+      "expect": 400,
+      "status": 400,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 271,
+      "pass": true,
+      "summary": "Choose a valid payment action."
+    },
+    {
+      "label": "missing payment status credentials",
+      "path": "/api/payments",
+      "method": "POST",
+      "body": {
+        "op": "status"
+      },
+      "expect": 400,
+      "status": 400,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 298,
+      "pass": true,
+      "summary": "Invalid purchase receipt. Please start a new checkout."
+    },
+    {
+      "label": "invalid buyer access action",
+      "path": "/api/my-purchases",
+      "method": "POST",
+      "body": {},
+      "expect": 400,
+      "status": 400,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1351,
+      "pass": true,
+      "summary": "Invalid purchase action."
+    },
+    {
+      "label": "missing buyer verification",
+      "path": "/api/my-purchases",
+      "method": "POST",
+      "body": {
+        "op": "list"
+      },
+      "expect": 403,
+      "status": 403,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1389,
+      "pass": true,
+      "summary": "Verify your contact details first."
+    },
+    {
+      "label": "invalid buyer contact prevents OTP send",
+      "path": "/api/my-purchases",
+      "method": "POST",
+      "body": {
+        "op": "request",
+        "slug": "qa-no-such-profile-20261116",
+        "contact": "invalid"
+      },
+      "expect": 400,
+      "status": 400,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 406,
+      "pass": true,
+      "summary": "Enter your purchase email or a phone number with country code."
+    },
+    {
+      "label": "invalid tracking request",
+      "path": "/api/track",
+      "method": "POST",
+      "body": {},
+      "expect": 400,
+      "status": 400,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 425,
+      "pass": true,
+      "summary": "Bad tracking request."
+    },
+    {
+      "label": "invalid tracking kind",
+      "path": "/api/track",
+      "method": "POST",
+      "body": {
+        "kind": "prototype"
+      },
+      "expect": 400,
+      "status": 400,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 464,
+      "pass": true,
+      "summary": "Bad tracking request."
+    },
+    {
+      "label": "unknown admin operation",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "qa.nonexistent"
+      },
+      "expect": 404,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 432,
+      "pass": true,
+      "summary": "Unknown operation: qa.nonexistent"
+    },
+    {
+      "label": "prototype admin operation rejected",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "toString"
+      },
+      "expect": 404,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 320,
+      "pass": true,
+      "summary": "Unknown operation: toString"
+    },
+    {
+      "label": "invalid invite",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "invites.validate",
+        "args": {
+          "code": "qa-invalid-code-20261116"
+        }
+      },
+      "expect": 400,
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 953,
+      "pass": false,
+      "summary": "Invalid invite code or link."
+    },
+    {
+      "label": "wrong GET method /api/admin",
+      "path": "/api/admin",
+      "method": "GET",
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 368,
+      "pass": true,
+      "summary": "POST only"
+    },
+    {
+      "label": "wrong GET method /api/chat",
+      "path": "/api/chat",
+      "method": "GET",
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 1293,
+      "pass": true,
+      "summary": "POST only"
+    },
+    {
+      "label": "wrong GET method /api/enquiry",
+      "path": "/api/enquiry",
+      "method": "GET",
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 262,
+      "pass": true,
+      "summary": "POST only"
+    },
+    {
+      "label": "wrong GET method /api/payments",
+      "path": "/api/payments",
+      "method": "GET",
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": "POST",
+      "ms": 291,
+      "pass": true,
+      "summary": "POST only"
+    },
+    {
+      "label": "wrong GET method /api/my-purchases",
+      "path": "/api/my-purchases",
+      "method": "GET",
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 284,
+      "pass": true,
+      "summary": "POST only"
+    },
+    {
+      "label": "wrong GET method /api/track",
+      "path": "/api/track",
+      "method": "GET",
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 278,
+      "pass": true,
+      "summary": "POST only"
+    },
+    {
+      "label": "wrong POST method /api/home",
+      "path": "/api/home",
+      "method": "POST",
+      "body": {},
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 294,
+      "pass": true,
+      "summary": {
+        "keys": [
+          "error"
+        ],
+        "profiles": [],
+        "productsCount": 0
+      }
+    },
+    {
+      "label": "wrong POST method /api/profile",
+      "path": "/api/profile",
+      "method": "POST",
+      "body": {},
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 284,
+      "pass": true,
+      "summary": "GET only"
+    },
+    {
+      "label": "wrong POST method /api/site",
+      "path": "/api/site",
+      "method": "POST",
+      "body": {},
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 304,
+      "pass": true,
+      "summary": "GET only"
+    },
+    {
+      "label": "wrong POST method /api/media",
+      "path": "/api/media",
+      "method": "POST",
+      "body": {},
+      "expect": 405,
+      "status": 405,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 284,
+      "pass": true,
+      "summary": "GET only"
+    },
+    {
+      "label": "anonymous protected overview",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "overview",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 313,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected items.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "items.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 314,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected site.get",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "site.get",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 299,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected profile.get",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "profile.get",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 305,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected profile.questions",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "profile.questions",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 409,
+      "pass": false,
+      "summary": "Unknown operation: profile.questions"
+    },
+    {
+      "label": "anonymous protected purchases.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "purchases.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 930,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected enquiries.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "enquiries.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 428,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected support.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "support.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 410,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected invites.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "invites.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 290,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected suggestions.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "suggestions.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 303,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected index.counts",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "index.counts",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 290,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected index.settings",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "index.settings",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 290,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected posts.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "posts.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 272,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected templates.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "templates.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 286,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected topics.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "topics.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 272,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected files.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "files.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 301,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected platform.home.get",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "platform.home.get",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 287,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected platform.sales",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "platform.sales",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 403,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected users.list",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "users.list",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 401,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 281,
+      "pass": true,
+      "summary": "Not signed in."
+    },
+    {
+      "label": "anonymous protected account.get",
+      "path": "/api/admin",
+      "method": "POST",
+      "body": {
+        "op": "account.get",
+        "args": {}
+      },
+      "expect": 401,
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "allow": null,
+      "ms": 285,
+      "pass": false,
+      "summary": "Unknown operation: account.get"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+[     688ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[     819ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5185/api/admin:1
+[   44043ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5185/@vite/client:865
+[   47036ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[   47106ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5185/api/admin:1
+[   83987ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  103639ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  119745ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  120177ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://127.0.0.1:5185/api/admin:1
+[  135643ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  136088ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "username"): (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:5185/superadmin/profiles:1
+[  159051ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  159900ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  160359ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  160496ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  216153ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  216551ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  216811ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  217036ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  217259ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  218466ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  218540ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  236487ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  236639ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  236651ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  254444ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  254559ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  254603ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  254936ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:21609
+[  255072ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521
+[  255125ms] [ERROR] Warning: Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.%s 22222222-2222-4222-8222-222222222222 
+    at select
+    at label
+    at Field (http://127.0.0.1:5185/src/components/Ui.jsx:164:25)
+    at div
+    at WorkspaceSwitcher (http://127.0.0.1:5185/src/components/WorkspaceSwitcher.jsx:6:45)
+    at div
+    at details
+    at aside
+    at StudioSidebar (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:42:33)
+    at div
+    at Inner (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:267:18)
+    at ToastProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:2287:3)
+    at div
+    at GlassThemeProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:1390:3)
+    at GlassSystemThemeBoundary (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3679:37)
+    at GlassProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:969:3)
+    at GlassSystemProvider (http://127.0.0.1:5185/node_modules/.vite/deps/open-glass-ui.js?v=2641d492:3685:3)
+    at GlassShell (http://127.0.0.1:5185/src/components/GlassShell.jsx:5:38)
+    at Layout (http://127.0.0.1:5185/src/components/Layout.jsx?t=1795413537750:255:34)
+    at RenderedRoute (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:6741:26)
+    at Routes (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7673:3)
+    at Suspense
+    at AuthProvider (http://127.0.0.1:5185/src/lib/auth.jsx:11:32)
+    at App
+    at Router (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:7612:13)
+    at BrowserRouter (http://127.0.0.1:5185/node_modules/.vite/deps/react-router-dom.js?v=2641d492:10940:3) @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=2641d492:521

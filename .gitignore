@@ -1,5 +1,9 @@
-node_modules/
-dist/
-.vercel/
-.env
-.env.local
+# Regenerable dependencies, build output and local Vercel state.
+**/node_modules/
+**/dist/
+**/.vercel/
+
+# Keep local credentials private at every depth; commit the setup template.
+**/.env
+**/.env.*
+!**/.env.example

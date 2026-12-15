@@ -1,0 +1,81 @@
+
+> persona-react@1.0.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 972 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                  0.85 kB │ gzip:  0.49 kB
+dist/assets/AccountSettings-CqSH3Btn.css         0.47 kB │ gzip:  0.26 kB
+dist/assets/Questions-DA4DO01-.css               0.48 kB │ gzip:  0.28 kB
+dist/assets/integrations-66jtmK2a.css            1.24 kB │ gzip:  0.52 kB
+dist/assets/CopyValue-Cyy9rsTU.css               1.27 kB │ gzip:  0.53 kB
+dist/assets/LiquidGlass-jE6RK-se.css             1.72 kB │ gzip:  0.62 kB
+dist/assets/Support-CUX-fdex.css                 3.05 kB │ gzip:  0.98 kB
+dist/assets/customization-EOdod1kx.css           4.11 kB │ gzip:  1.21 kB
+dist/assets/editorDrafts-DEzwSK_Q.css            4.13 kB │ gzip:  1.37 kB
+dist/assets/Overview-C5dc_0io.css                9.54 kB │ gzip:  2.62 kB
+dist/assets/studio-BacjI81D.css                 22.62 kB │ gzip:  5.58 kB
+dist/assets/Writing-Bf4bJ6eu.css                24.23 kB │ gzip:  3.61 kB
+dist/assets/PortfolioSite-Vx9dgXpi.css          31.50 kB │ gzip:  6.90 kB
+dist/assets/index-CHM_NYiL.css                  71.43 kB │ gzip: 15.17 kB
+dist/assets/Glass-HdZpUrQY.css                  82.04 kB │ gzip: 11.28 kB
+dist/assets/LegacyContentRedirect-Bzk3a9Pq.js    0.28 kB │ gzip:  0.24 kB
+dist/assets/Templates-DPo-vz6X.js                0.34 kB │ gzip:  0.24 kB
+dist/assets/AddFiles-Dfb-Ls15.js                 0.34 kB │ gzip:  0.24 kB
+dist/assets/adminTabs-BLGpWjMI.js                0.38 kB │ gzip:  0.28 kB
+dist/assets/Glass-ERVMPX6a.js                    0.45 kB │ gzip:  0.30 kB
+dist/assets/hooks-Dv6Bv1js.js                    0.55 kB │ gzip:  0.35 kB
+dist/assets/format-D0iiEDBE.js                   0.62 kB │ gzip:  0.41 kB
+dist/assets/AdminTabs-D8uT5OF8.js                0.64 kB │ gzip:  0.39 kB
+dist/assets/PlatformAccess-C5epxjAr.js           0.81 kB │ gzip:  0.42 kB
+dist/assets/Selects-D3nsFG8b.js                  0.83 kB │ gzip:  0.39 kB
+dist/assets/AdminDialog-DBpA7B73.js              0.88 kB │ gzip:  0.54 kB
+dist/assets/editorDrafts-ChyJyYel.js             0.97 kB │ gzip:  0.51 kB
+dist/assets/CopyValue-BjcT7piZ.js                1.04 kB │ gzip:  0.57 kB
+dist/assets/VisibilityEditor-oyz6QAQj.js         1.15 kB │ gzip:  0.56 kB
+dist/assets/rbac-BR41zmYG.js                     1.34 kB │ gzip:  0.69 kB
+dist/assets/when-BHQFi-ga.js                     1.35 kB │ gzip:  0.60 kB
+dist/assets/PublicProfile-DfBKtauQ.js            1.42 kB │ gzip:  0.86 kB
+dist/assets/profileSchema-Codu3WCf.js            1.90 kB │ gzip:  0.82 kB
+dist/assets/WorkspaceExport-DI9xJzPu.js          2.20 kB │ gzip:  1.09 kB
+dist/assets/EditorFields-D9JGZaBd.js             2.45 kB │ gzip:  1.10 kB
+dist/assets/Questions-DCIN-GKM.js                2.71 kB │ gzip:  1.13 kB
+dist/assets/customization-rO9Yk4u-.js            2.77 kB │ gzip:  1.34 kB
+dist/assets/MyPurchases-oUrEkHrM.js              3.11 kB │ gzip:  1.23 kB
+dist/assets/organization-p6wFqdl8.js             3.19 kB │ gzip:  1.44 kB
+dist/assets/LiquidGlass-BOaO2hEI.js              4.02 kB │ gzip:  2.01 kB
+dist/assets/Jobs-CYFQacaf.js                     4.29 kB │ gzip:  1.61 kB
+dist/assets/FormDialog-DSZSyhii.js               4.37 kB │ gzip:  2.23 kB
+dist/assets/Suggestions-DWikMGmv.js              4.52 kB │ gzip:  1.70 kB
+dist/assets/Webhooks-C6NvSAdl.js                 4.77 kB │ gzip:  1.81 kB
+dist/assets/Team-CVcIsPvY.js                     4.83 kB │ gzip:  1.84 kB
+dist/assets/Register-BsrFuhJF.js                 4.93 kB │ gzip:  2.10 kB
+dist/assets/AccountSettings-CeZf_UmE.js          5.48 kB │ gzip:  2.07 kB
+dist/assets/Master-KsZwDFeL.js                   5.76 kB │ gzip:  2.11 kB
+dist/assets/Enquiries-Cdsgf4-Q.js                5.88 kB │ gzip:  2.51 kB
+dist/assets/Invites-C_3IgDA9.js                  5.99 kB │ gzip:  2.00 kB
+dist/assets/Purchases-B4By1657.js                6.76 kB │ gzip:  2.57 kB
+dist/assets/MainSiteSettings-D9XKU3w3.js         6.79 kB │ gzip:  2.34 kB
+dist/assets/PlatformPayments-gqQ9nETR.js         7.33 kB │ gzip:  2.11 kB
+dist/assets/Support-Dv3P42ZG.js                  7.53 kB │ gzip:  2.50 kB
+dist/assets/studio-CRwgLvhP.js                   7.97 kB │ gzip:  2.58 kB
+dist/assets/WorkspaceOperations-BKDCmXPU.js      8.13 kB │ gzip:  2.65 kB
+dist/assets/Topics-C22FeChH.js                   8.65 kB │ gzip:  3.19 kB
+dist/assets/pageSettings-DknlEwXB.js            10.47 kB │ gzip:  4.05 kB
+dist/assets/KnowledgeIndex-DMMgVdhC.js          11.32 kB │ gzip:  4.08 kB
+dist/assets/SuperAdmin-BxeIAmEy.js              12.89 kB │ gzip:  3.92 kB
+dist/assets/Layout-CqZjJgot.js                  13.92 kB │ gzip:  5.05 kB
+dist/assets/Integrations-D_JN0xE7.js            13.96 kB │ gzip:  5.13 kB
+dist/assets/Store-M1ycm2UQ.js                   16.94 kB │ gzip:  5.31 kB
+dist/assets/Profile-WZ-hYKH6.js                 23.76 kB │ gzip:  7.13 kB
+dist/assets/ContentManager-ChXMCW1I.js          24.25 kB │ gzip:  7.44 kB
+dist/assets/Overview-cjCGUzYT.js                32.60 kB │ gzip: 10.91 kB
+dist/assets/Settings-cInoLnYR.js                36.08 kB │ gzip: 11.51 kB
+dist/assets/PortfolioSite-BF0PoaZi.js           71.85 kB │ gzip: 22.44 kB
+dist/assets/FileManager-DfNOE2BD.js            118.72 kB │ gzip: 37.50 kB
+dist/assets/Writing-DuElMW-4.js                221.42 kB │ gzip: 66.48 kB
+dist/assets/index-BV9LJV8X.js                  272.88 kB │ gzip: 89.69 kB
+✓ built in 9.52s

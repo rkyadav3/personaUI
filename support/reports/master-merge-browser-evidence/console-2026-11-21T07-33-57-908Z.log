@@ -1,0 +1,5 @@
+[    1996ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=687fcd00:21609
+[    2081ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5185/favicon.ico:1
+[  114715ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=687fcd00:21609
+[  149231ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-TL6SWKMI.js?v=687fcd00:21609
+[  213111ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5185/@vite/client:865

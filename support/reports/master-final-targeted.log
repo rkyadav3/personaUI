@@ -1,0 +1,24 @@
+✔ saved currency codes normalize consistently for selectors and public prices (1.6199ms)
+✔ assistant-created items inherit the account currency through a save and reload (8.3724ms)
+✔ actual currency migration updates all owned items, preserves prices and receipts, and rolls back stale saves (2927.626ms)
+✔ applying INR to saved USD items uses one atomic owner-scoped save (6.4256ms)
+✔ optional quantity accepts unlimited and zero, rejecting invalid inventory (2.38ms)
+✔ offering saves persist quantity, preserve omitted stock and clear explicit blanks (1.1786ms)
+✔ gateway distinguishes explicit order rejection from uncertain network and server failures (23.599ms)
+✔ actual purchase trigger reserves stock atomically, preserves tenant boundaries and restores setup failures (3009.2799ms)
+✔ all requested profile types are assignable without granting platform ownership (2.9314ms)
+✔ RBAC intersects assigned tags, denies unresolved roles and uses Standard for untagged accounts (0.5495ms)
+✔ Master reads and writes require Superadmin and validate permissions before database access (2.1463ms)
+✔ direct feature APIs and the assistant reject disabled permissions before tenant reads (0.7547ms)
+✔ session checks load changed role permissions for the same cookie (11.5023ms)
+✔ profile-only accounts can upload public media but cannot upload or open delivery files (1.3963ms)
+✔ appearance APIs cannot bypass commerce or content permissions through shared page records (6.8699ms)
+✔ actual SQL upgrade seeds types, preserves privacy and restricts browser writes; reruns retain RBAC edits (3077.6511ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3859.661

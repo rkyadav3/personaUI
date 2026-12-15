@@ -1,0 +1,13 @@
+npm warn deprecated lodash.isequal@4.5.0: This package is deprecated. Use require('node:util').isDeepStrictEqual instead.
+
+added 113 packages, and audited 114 packages in 9s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+6 vulnerabilities (2 low, 3 moderate, 1 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.

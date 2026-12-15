@@ -1,0 +1,25 @@
+- generic [ref=f29e3]:
+  - link "Skip to profiles" [ref=f29e4] [cursor=pointer]:
+    - /url: "#directory-content"
+  - banner [ref=f29e5]:
+    - link "Persona home" [ref=f29e6] [cursor=pointer]:
+      - /url: /
+      - text: Persona
+    - navigation "Account" [ref=f29e8]:
+      - generic "Checking account" [ref=f29e9] [cursor=pointer]
+  - region "Explore profiles" [ref=f29e14]:
+    - paragraph [ref=f29e15]:
+      - generic [aria-hidden] [ref=f29e16]: ❧
+      - generic [aria-hidden] [ref=f29e17]: ❧
+    - heading [level=1] [ref=f29e18]:
+      - text: Explore
+      - emphasis [ref=f29e19]: profiles
+    - paragraph [ref=f29e20]: Browse profiles and discover what they offer.
+    - search [ref=f29e21]:
+      - searchbox "Search profiles, expertise, or industries" [ref=f29e25]
+      - button "Search directory" [ref=f29e26] [cursor=pointer]
+  - main [ref=f29e29]:
+    - status [ref=f29e30]:
+      - generic [ref=f29e35]: Loading profiles and products…
+  - contentinfo [ref=f29e36]:
+    - generic [ref=f29e37]: Persona ·

@@ -1,0 +1,1193 @@
+✔ job input rejects invalid enums, short descriptions, dates and unsafe résumé links (10.8314ms)
+✔ scoped platform permissions never promote someone to full Superadmin (29.4365ms)
+✔ creator creation hashes passwords, binds actor and cannot grant requested ownership (281.1386ms)
+✔ creator listing is limited to the actor’s own created profiles (0.4374ms)
+✔ contributors cannot read profile settings, team details, private sources or delete records (0.4888ms)
+✔ private or closed jobs cannot accept applications or issue résumé uploads (0.5945ms)
+✔ résumé upload response uses the actual signed asset bucket (0.6326ms)
+✔ résumé submissions verify actual uploaded size and MIME before the atomic inbox write (2.838ms)
+✔ résumé download never signs another profile’s file (0.3079ms)
+✔ SQL creates pending profiles and applies approval and atomic job closure checks (2885.0638ms)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LiquidGlass (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\LiquidGlass.jsx:34:28)
+    at div
+    at section
+    at WorkPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:261:21)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LiquidGlass (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\LiquidGlass.jsx:34:28)
+    at div
+    at section
+    at TalksPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:321:22)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LiquidGlass (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\LiquidGlass.jsx:34:28)
+    at div
+    at section
+    at ActivityRecords (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:367:28)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LiquidGlass (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\LiquidGlass.jsx:34:28)
+    at div
+    at section
+    at ActivityRecords (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:367:28)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LiquidGlass (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\LiquidGlass.jsx:34:28)
+    at div
+    at section
+    at ActivityRecords (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:367:28)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LiquidGlass (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\LiquidGlass.jsx:34:28)
+    at div
+    at section
+    at ActivityRecords (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:367:28)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LiquidGlass (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\LiquidGlass.jsx:34:28)
+    at div
+    at section
+    at ActivityRecords (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:367:28)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LiquidGlass (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\LiquidGlass.jsx:34:28)
+    at div
+    at section
+    at WorkPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:261:21)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LiquidGlass (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\LiquidGlass.jsx:34:28)
+    at section
+    at ProjectsHome (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:196:25)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at ActivityPage (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:388:25)
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at main
+    at div
+    at PortfolioSite (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\portfolio\PortfolioSite.jsx:543:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at nav
+    at aside
+    at StudioSidebar (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\Layout.jsx:57:26)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at section
+    at AdminSectionTabs (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\AdminNavigation.jsx:39:29)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at AdminQuickActions
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at AdminQuickActions
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at AdminQuickActions
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at AdminQuickActions
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at AdminQuickActions
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at AdminQuickActions
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at nav
+    at AdminQuickActions
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at form
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at div
+    at details
+    at div
+    at StudioAssistant (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\components\StudioAssistant.jsx:198:28)
+    at section
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
+    at LinkWithRef (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:10629:5)
+    at p
+    at details
+    at div
+    at OverviewContent (C:\Users\Ravi\.codex\worktrees\master-tags-rbac\personaUI\src\pages\Overview.jsx:47:28)
+    at Router (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7139:13)
+    at MemoryRouter (file:///C:/Users/Ravi/.codex/worktrees/master-tags-rbac/personaUI/node_modules/react-router/dist/development/chunk-6KYCQHYJ.mjs:7049:3)
+✔ public navigation has Home, Activity, Store, Jobs, Chat and Contact in order (1340.5298ms)
+✔ each Activity section renders its published records without extra primary menu entries (20.8594ms)
+✔ old public links reach their corresponding content in the new page structure (6.8717ms)
+✔ empty sections explain their state and closed enquiries never expose a submission form (4.2581ms)
+✔ admin has clear primary groups including Invite and a separate Logout action (38.9284ms)
+✔ the sidebar has no current organization or individual profile selector (2.8208ms)
+✔ contributors can land after switching but only see content tools and their profile switcher (2.4386ms)
+✔ every secondary admin link selects its own group and privileged tabs stay hidden (3.9588ms)
+✔ legacy dashboard links show Overview with workspace counts and activity destinations (197.1279ms)
+✔ activity records survive normalization and discard unsafe links and incomplete testimonials (0.7339ms)
+✔ saving the page persists new Activity records in the existing owner settings (361.7737ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5027.9343

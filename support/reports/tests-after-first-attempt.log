@@ -1,0 +1,1093 @@
+
+> persona-project-support@1.0.0 test:coverage
+> node tools/run-tests.mjs --coverage
+
+✔ account changes authenticate the current password, ignoring supplied target IDs (10.6635ms)
+✔ wrong current passwords use the login throttle and never change account data (3.9836ms)
+✔ password service hashes the new password and requests sign-out without returning its hash (1128.3259ms)
+✔ password validation uses bcrypt byte limits and confirmation before database access (0.6747ms)
+✔ password changes invalidate existing cookies and new logins use the new session version (35.7104ms)
+
+
+#
+# Fatal process out of memory: Zone
+#
+----- Native stack trace -----
+
+ 1: 00007FF64042497D node::MultiIsolatePlatform::DisposeIsolate+5341
+ 2: 00007FF641892FA6 v8::base::FatalOOM+54
+ 3: 00007FF64111F7C5 v8::Function::NewInstance+245
+ 4: 00007FF640A99726 v8::SnapshotCreator::GetIsolate+56566
+ 5: 00007FF641D1506A v8::platform::DelayedTaskQueue::Terminate+1698970
+ 6: 00007FF641D1475B v8::platform::DelayedTaskQueue::Terminate+1696651
+ 7: 00007FF641D13C1D v8::platform::DelayedTaskQueue::Terminate+1693773
+ 8: 00007FF641D136F4 v8::platform::DelayedTaskQueue::Terminate+1692452
+ 9: 00007FF641D12C81 v8::platform::DelayedTaskQueue::Terminate+1689777
+10: 00007FF641D129DF v8::platform::DelayedTaskQueue::Terminate+1689103
+11: 00007FF641B20796 v8::base::DiyFp::Multiply+414934
+12: 00007FF641B1F4B0 v8::base::DiyFp::Multiply+410096
+13: 00007FF6418F328B v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord+192907
+14: 00007FF640793106 DH_get0_engine+658470
+15: 00007FF64078E843 DH_get0_engine+639843
+16: 00007FF64078E129 DH_get0_engine+638025
+17: 00007FF64190613F v8::platform::DefaultJobHandle::UpdatePriority+591
+18: 00007FF64042083E node::GetNodeReport+90430
+19: 00007FF6411748B6 uv_thread_detach+150
+20: 00007FF6423DB173 v8::base::UnsignedDivisionByConstant<unsigned __int64>+2907251
+21: 00007FFD6E1CDDA7 BaseThreadInitThunk+23
+22: 00007FFD6F489C5C RtlUserThreadStart+44
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\account-settings.test.js (7726.3848ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-activity-hook.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\admin-activity-hook.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-activity-hook.test.cjs (205.7717ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-experience-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\admin-experience-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-experience-ui.test.cjs (212.8856ms)
+✔ registered custom tags can be assigned and private custom tags fail closed (3.9046ms)
+✔ only the owner creates custom tags and their names and visibility are validated (4.0595ms)
+✔ return activity uses the last active snapshot and reports real increases by currency (1.458ms)
+✔ activity reports enforce tenant identity and report setup errors instead of fake data (2.0433ms)
+✔ assistant data panels are built from records and preserve separate currencies and safe labels (0.9939ms)
+✔ daily analytics keeps all 30 UTC calendar days including zero-sale days (12.7163ms)
+✔ public custom profiles return their registered display labels (9.0129ms)
+✔ public custom tags permit enquiries but private custom tags stop before content reads (5.5677ms)
+✔ public registration cannot claim an unprovisioned SuperAdmin email (2.7139ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-tab-links-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\admin-tab-links-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-tab-links-ui.test.cjs (213.309ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-workflow-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\admin-workflow-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-workflow-ui.test.cjs (225.8692ms)
+✔ payment endpoints dispatch create, verify and receipt lookup while preserving failures (2.2158ms)
+✔ attendance endpoints expose public summaries and submit forms with inline validation errors (0.4666ms)
+✔ the webhook endpoint passes the exact signed bytes to its payment service (6.0264ms)
+✔ raw invalid form bodies are rejected (0.7628ms)
+✔ unexpected server errors never leak attached details (0.5034ms)
+✔ sign-in only uses the current account returned by atomic finalization (5.4831ms)
+✔ a concurrent suspension, password reset or deletion prevents a stale sign-in (4.8981ms)
+✔ parallel failed guesses each request atomic finalization instead of resetting a shared counter (10.9414ms)
+✔ missing finalization setup refuses sign-in and explains how to recover (2.7792ms)
+✔ security migration validates credentials and locks rows before login or vote updates (23.3774ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\chat-layout-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\chat-layout-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\chat-layout-ui.test.cjs (214.0091ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\content-navigation.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\content-navigation.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\content-navigation.test.cjs (220.1152ms)
+✔ saved currency codes normalize consistently for selectors and public prices (2.3291ms)
+✔ assistant-created items inherit the account currency through a save and reload (13.2086ms)
+✔ actual currency migration updates all owned items, preserves prices and receipts, and rolls back stale saves (7218.6617ms)
+✔ applying INR to saved USD items uses one atomic owner-scoped save (2.7014ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\customization-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\customization-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\customization-ui.test.cjs (230.3001ms)
+✔ customization defaults are safe and every control is accepted by its shared validator (4.3464ms)
+✔ unsafe and unknown assistant customization values are rejected (0.3325ms)
+✔ every declarative editor option is readable, plannable and included in the approved save (157.3743ms)
+✔ assistant references only existing owned Store items and awards (8.2349ms)
+✔ Home selections and reordered navigation use saved identities without altering checkout records (6.5774ms)
+✔ display sorting and Activity limits preserve complete saved content and event timing (1.9672ms)
+✔ scoped content saves preserve unrelated settings and reject stale or racing writes (12.0212ms)
+✔ featured awards keep their identity after reordering and deletion (0.6847ms)
+✔ legacy product migration updates Home selections atomically (1.8917ms)
+✔ Activity preserves its featured badge and Events uses a total category limit (24.2185ms)
+✔ editor handoffs retain image state and only reapply edited fields to latest content (3.0554ms)
+✔ restored image drafts cannot overwrite a concurrent uploaded image replacement (0.7394ms)
+✔ page overrides inherit site settings and presets leave content selections intact (1.1992ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\editor-lifecycle.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\editor-lifecycle.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\editor-lifecycle.test.cjs (232.0066ms)
+✔ an Event remains an Event and retains its end time and response form (4.1861ms)
+✔ an Event requires a start date (0.6914ms)
+✔ the public page includes published Events and excludes drafts (2.3254ms)
+✔ event responses, purchases and payment credentials are tenant tables (0.2757ms)
+✔ download opens its window before the signed URL request finishes and removes its opener (15.859ms)
+✔ a blocked download window reports how to retry without requesting a signed URL (1.8959ms)
+✔ a failed download closes the blank window and preserves the API error (1.027ms)
+✔ invalid signed URLs are rejected and a manually closed window is left closed (0.8725ms)
+✔ planning requests pass their shared timeout signal to Gemini fetch (62.3599ms)
+✔ transient model errors retry within the same signal, while permanent failures stop (3.9437ms)
+✔ invalid JSON, aborted fetch and missing model setup do not return a plan (2.7196ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\home-directory-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\home-directory-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\home-directory-ui.test.cjs (213.645ms)
+✔ home feed uses real portraits and aggregates visible offering reviews and interactions (39.5645ms)
+✔ home products include portfolio products and typed offerings without private access links (1.1914ms)
+✔ home respects hidden categories, inactive offerings, private fields and unpublished profiles (0.7647ms)
+✔ a hidden shop keeps all products and engagement totals out of the directory (0.5133ms)
+✔ owner mismatches, disabled categories and invisible categories never enter the home feed (0.6275ms)
+✔ the directory searches expertise, industries and product titles and ranks reviewed members fairly (4.7684ms)
+✔ unreviewed profiles still appear without fabricated ratings and can be sorted by views (0.5572ms)
+✔ home checkout references retain the owner, correct item kind and real price (19.3123ms)
+✔ the public feed loads published owners and their portrait/product settings (2.5798ms)
+✔ feed load failures are propagated rather than pretending the community is empty (2.4777ms)
+✔ product searches keep unrelated products out of the results (0.5245ms)
+✔ rating updates preserve aggregate reviews beyond the capped home product feed (1.9421ms)
+✔ discussion labels distinguish one-to-one consultations from group meetings (1.1937ms)
+✔ sparse public profiles and long descriptions have safe, truthful fallbacks (0.6822ms)
+✔ directory tie breaks and alternate sorts work for old feeds and sparse data (0.4645ms)
+✔ rating updates handle revised votes, unrated offers and untouched owners without changing the source feed (0.3673ms)
+✔ a creator with contact disabled sends product enquiries to their available public chat (0.5946ms)
+✔ public offering ratings save one visitor hash and return the actual updated totals (10.2544ms)
+✔ unpublished profiles, hidden categories and hidden shops cannot receive engagement (1.3675ms)
+✔ owners cannot rate themselves and malformed votes do not mutate ratings (0.5224ms)
+✔ private, suspended and missing account records cannot receive public offering ratings (0.6391ms)
+✔ visitor product views and checkout interactions update their respective counters (0.7694ms)
+✔ public profile visits increment views while owner visits do not (0.5243ms)
+✔ public custom tags preserve profile and offering tracking with computed privacy (0.6884ms)
+✔ rating endpoint errors are retryable and do not report success (1.2935ms)
+✔ repeat views and clicks are counted once per visitor window (0.6457ms)
+✔ tracking validates IDs, inactive offerings and private contribution visibility (0.6693ms)
+✔ a visitor session lookup failure does not prevent an otherwise valid public view (0.8629ms)
+✔ own offering views do not increment counters and ratings with no votes show zero (0.8849ms)
+✔ tracking endpoint enforces request methods, rate limits and JSON parsing (2.3003ms)
+✔ failed best-effort view counters do not block public navigation (0.5875ms)
+✔ malformed JSON values and unknown tracking kinds return a controlled validation error (0.2376ms)
+✔ form endpoints reject null, arrays and malformed JSON (2.6798ms)
+✔ webhook processing preserves the original bytes across stream chunks (13.0036ms)
+✔ an inherited operation name is rejected rather than dispatched (1.575ms)
+✔ an interrupted large index retries the entire source and certifies only the completed build (21.0982ms)
+✔ full sync repairs legacy partial indexes even when their hash matches (16.8825ms)
+✔ matching hashes with duplicate ordinals are rebuilt instead of accepted (15.9567ms)
+✔ optional quantity accepts unlimited and zero, rejecting invalid inventory (5.3751ms)
+✔ offering saves persist quantity, preserve omitted stock and clear explicit blanks (1.7801ms)
+✔ gateway distinguishes explicit order rejection from uncertain network and server failures (67.4885ms)
+
+
+#
+# Fatal process out of memory: Zone
+#
+----- Native stack trace -----
+
+ 1: 00007FF64042497D node::MultiIsolatePlatform::DisposeIsolate+5341
+ 2: 00007FF641892FA6 v8::base::FatalOOM+54
+ 3: 00007FF64111F7C5 v8::Function::NewInstance+245
+ 4: 00007FF640A99726 v8::SnapshotCreator::GetIsolate+56566
+ 5: 00007FF641D1506A v8::platform::DelayedTaskQueue::Terminate+1698970
+ 6: 00007FF641D1475B v8::platform::DelayedTaskQueue::Terminate+1696651
+ 7: 00007FF641D13C1D v8::platform::DelayedTaskQueue::Terminate+1693773
+ 8: 00007FF641D136F4 v8::platform::DelayedTaskQueue::Terminate+1692452
+ 9: 00007FF641D12C81 v8::platform::DelayedTaskQueue::Terminate+1689777
+10: 00007FF641D129DF v8::platform::DelayedTaskQueue::Terminate+1689103
+11: 00007FF641B20796 v8::base::DiyFp::Multiply+414934
+12: 00007FF641B1F4B0 v8::base::DiyFp::Multiply+410096
+13: 00007FF6418F328B v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord+192907
+14: 00007FF640793106 DH_get0_engine+658470
+15: 00007FF64078E843 DH_get0_engine+639843
+16: 00007FF64078E129 DH_get0_engine+638025
+17: 00007FF64190613F v8::platform::DefaultJobHandle::UpdatePriority+591
+18: 00007FF64042083E node::GetNodeReport+90430
+19: 00007FF6411748B6 uv_thread_detach+150
+20: 00007FF6423DB173 v8::base::UnsignedDivisionByConstant<unsigned __int64>+2907251
+21: 00007FFD6E1CDDA7 BaseThreadInitThunk+23
+22: 00007FFD6F489C5C RtlUserThreadStart+44
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\item-quantity.test.js (7409.8225ms)
+✔ retrieval migration gates both search modes by current source publication and tenant (5.5426ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\main-site-save.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\main-site-save.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\main-site-save.test.cjs (204.3707ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\navigation-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\navigation-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\navigation-ui.test.cjs (196.9742ms)
+✔ credentials are encrypted, tamper-resistant and bound to their owner (9.1573ms)
+✔ webhook signatures are checked against the exact raw body (1.3853ms)
+✔ the Razorpay adapter sends server-held amounts and never exposes gateway secrets on failure (2.4201ms)
+✔ gateway payment lookup, capture and order lookup use validated paths and amounts (4.9883ms)
+✔ invalid encryption configuration and malformed ciphertext produce setup errors (16.4453ms)
+✔ the stored catalog price wins over a client-supplied amount (31.51ms)
+✔ a free claim is completed and recorded without Razorpay (2.2402ms)
+✔ repeating a checkout request creates only one purchase and one Razorpay order (1.0153ms)
+✔ a bad payment signature cannot mark an order paid (3.4222ms)
+✔ a captured payment with the wrong amount is rejected (1.5504ms)
+✔ payments from another order or currency are rejected (1.2828ms)
+✔ an authorized payment is captured before the private delivery link is returned (1.326ms)
+✔ a receipt from another profile or with a wrong token reveals no purchase (1.2441ms)
+✔ sold-out items reject new checkout while an existing checkout still recovers (1.0135ms)
+✔ limited stock stays reserved when gateway setup outcome is uncertain (1.2292ms)
+✔ gateway uncertainty uses the actual reservation when stock becomes limited during checkout (0.7177ms)
+✔ a failed order attachment retries the known order without releasing its unit (0.5598ms)
+✔ a signed webhook recovers a lost callback and stays idempotent (1.4904ms)
+✔ a forged webhook cannot complete a purchase (0.7317ms)
+✔ a disabled account or unpublished item cannot create a paid checkout (0.6339ms)
+✔ concurrent requests cannot reuse a receipt for a different product (0.7405ms)
+✔ a receipt recovers a captured payment when the browser callback and webhook were missed (0.8446ms)
+✔ the shared Razorpay webhook identifies the profile owner from the stored order (0.5104ms)
+✔ an item without a delivery file cannot take a payment or record a free claim (0.4486ms)
+✔ invalid receipts, contact details and item references are rejected before storage (0.8683ms)
+✔ failed gateway order creation records failure without permitting delivery (0.8007ms)
+✔ pending receipts reject invalid recovery responses and unmatched verification references (0.7655ms)
+✔ free receipts need no verification and repeated valid payment verification is idempotent (0.8051ms)
+✔ failed payment notifications do not undo a completed purchase (4.467ms)
+✔ refund webhooks use the gateway’s cumulative amount and revoke fully refunded access (1.3089ms)
+✔ unknown signed orders are ignored and malformed webhook bodies are rejected (0.6047ms)
+✔ Chat posts the profile owner and a bounded question to the existing endpoint (3.45ms)
+✔ empty and non-text questions never reach the API (1.0529ms)
+✔ rate limits and server failures have useful errors without disclosing server details (0.6823ms)
+✔ non-JSON and empty replies produce a retry message (0.8129ms)
+✔ answer sources are optional and bounded text (0.775ms)
+✔ cancelling a Chat request propagates its abort instead of making a new request (0.3559ms)
+✔ network failures give visitors a retry message without internal details (0.3649ms)
+✔ cancelling while the response is being read preserves the abort (3.7769ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\platform-governance-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\platform-governance-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\platform-governance-ui.test.cjs (198.053ms)
+✔ configured admins cannot inherit the platform owner role (2.3458ms)
+✔ private tags exclude profiles, offerings and products from the directory (6.708ms)
+✔ private and suspended owners cannot be used for public checkout or event submissions (5.4994ms)
+✔ normal profiles keep Hero and Special tags public without exposing account fields (3.6823ms)
+✔ tag validation rejects unknown values and private access only permits owner or SuperAdmin (1.8017ms)
+✔ account holders can create invites but only SuperAdmins can manage customers (1.1844ms)
+✔ suggestions belong to their sender and ordinary admins only see their own (2.0149ms)
+✔ invite history and revocation are scoped to the creator, with global owner access (1.6868ms)
+✔ invite creation records creator identity and never accepts spoofed audit fields (3.0355ms)
+✔ direct private-profile requests stop before reading any knowledge or settings (0.7467ms)
+✔ suggestion review validates status, persists the owner response and reports missing records (2.2351ms)
+✔ AI Studio cannot bypass SuperAdmin permissions or read another creator’s invitations (49.8361ms)
+✔ featured card settings persist safe text, shapes and visibility with compatible defaults (5.5027ms)
+✔ legacy platform owner profiles do not appear publicly or expose their knowledge (3.6013ms)
+✔ checkout support validates the admin and saves settings inside that admin’s tenant (4.5207ms)
+✔ sales pagination reads beyond the first 1000 records and retains deleted seller earnings (21.426ms)
+✔ invalid financial records fail explicitly and totals never overflow safe integers (1.948ms)
+✔ homepage settings reject unsafe colors and unknown values while preserving explicit toggles (1.7353ms)
+✔ the platform owner has no personal admin role and ordinary accounts are profile admins (0.5022ms)
+✔ SuperAdmins cannot call personal Studio operations or send suggestions (0.9195ms)
+✔ sales summaries separate currencies and include refunds without counting failed or pending earnings (1.2276ms)
+✔ financial support reads every ledger page without returning credentials or delivery links (1.4166ms)
+✔ main site settings use normalized text and only the SuperAdmin can save them (2.7291ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\platform-support-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\platform-support-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\platform-support-ui.test.cjs (211.9406ms)
+✔ support requests use authenticated sender identity and validate input before writes (4.7409ms)
+✔ admins read only their tickets and foreign ticket messages are never loaded (1.0645ms)
+✔ SuperAdmin reads the inbox and the complete ordered conversation (0.7173ms)
+✔ replies and status changes use the service-only transaction with trusted actor and role (0.8265ms)
+✔ reply errors stay visible and inaccessible tickets return 404 (0.8482ms)
+✔ support routes require sign-in and permit the exclusive SuperAdmin account without personal tenant access (0.9783ms)
+✔ support migration isolates records and serializes replies with current status (2.8787ms)
+✔ saved Classic settings resolve to the single portfolio while retaining customization (2.4909ms)
+✔ every portfolio has an internal Chat page and its AI buttons use that page (3.0188ms)
+✔ portfolio visibility switches carry over from Look and Store (1.2175ms)
+✔ legacy profile copy and shop headings are carried into the portfolio (0.6016ms)
+✔ one portfolio save persists persona background, page and portfolio together (11.0435ms)
+✔ a cross-owner background path is rejected before saving any portfolio edits (2.8296ms)
+✔ ordinary page edits preserve background and image settings not sent by the editor (2.8413ms)
+✔ overview commands open the requested studio tool without performing changes (3.9413ms)
+✔ both uploaded images are checked exactly and their replacements save in one update (5.0687ms)
+✔ an image used by another retained setting is never removed (3.1618ms)
+✔ missing uploads and failed writes preserve the existing images (0.9209ms)
+✔ legacy background saves also preserve images on failed writes or while retained as the portrait (1.2358ms)
+✔ failed cleanup reports a saved-setting warning rather than silently hiding the failure (2.3382ms)
+✔ hiding experience removes its automatically derived statistics too (1.984ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\profile-management-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\profile-management-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\profile-management-ui.test.cjs (205.9198ms)
+✔ offerings persist the selected category and reload under that category (3.8196ms)
+✔ an unavailable category cannot create an offering (1.1643ms)
+✔ Profile Q&A requires authentication and reads pages in the signed-in owner scope (3.0556ms)
+✔ Profile Q&A rejects invalid pages and propagates database failures (1.5355ms)
+✔ a new owner has an empty first page and page arguments cannot exceed the history bound (0.7969ms)
+✔ history identifies missing migrations without exposing database details (1.0366ms)
+✔ history rejects malformed request arguments before querying the database (0.4951ms)
+✔ private profiles refuse anonymous chat before searching or writing history (62.3473ms)
+✔ unpublished profiles refuse anonymous knowledge requests (2.1839ms)
+✔ public chat records the exact answer, cited sources, question and owner (21.4482ms)
+✔ questions without matching notes retain the actual no-answer response (1.4374ms)
+✔ a model no-answer response is stored with no cited sources (2.5094ms)
+✔ a retrieval failure records the question and failure response for the owner (1.9871ms)
+✔ a generation failure records the passage fallback that the visitor receives (5.8936ms)
+✔ failed history writes do not silently report a successful chat (1.0048ms)
+✔ network failures during history writes return a retryable error (3.1374ms)
+✔ invalid questions and unknown profiles do not create history entries (0.7291ms)
+✔ owner lookup failures return an error without writing unowned history (1.6815ms)
+✔ search failures still record the question and retry response (0.9159ms)
+✔ an empty generation quotes the matching passage and supports legacy service keys (6.6709ms)
+✔ public questions are bounded and search context is limited across sources (3.6102ms)
+✔ non-POST requests and missing message bodies are rejected before looking up a profile (0.4984ms)
+✔ the warm-instance chat rate limit rejects excess requests without extra history (12.0944ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\profile-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\profile-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\profile-ui.test.cjs (187.2354ms)
+✔ checkout capabilities are random, valid and reusable across browser reloads (16.0934ms)
+✔ unavailable storage and invalid saved receipts do not prevent a new checkout (0.6827ms)
+✔ public form failures preserve field errors and HTTP status for inline feedback (1.3099ms)
+✔ checkout sends only the requested action and its data and handles non-JSON errors (0.6983ms)
+✔ money conversion rejects invalid prices and accepts supported decimal currencies (45.5153ms)
+✔ gateway script loading can retry after a network error and reuses a loaded gateway (1.1699ms)
+✔ public page editing has one Settings destination, with no copies in other admin groups (8.1845ms)
+✔ legacy editor links retain their tab and unrelated parameters when moving into Settings (0.9283ms)
+✔ public page settings retains every editor area and safely resolves invalid tabs (0.5052ms)
+✔ assistant links reach Settings, Store items and categories (14.5079ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\purchase-recovery-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\purchase-recovery-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\purchase-recovery-ui.test.cjs (205.4353ms)
+✔ an old paid purchase is recovered with normalized email and its original payment ID (3.3973ms)
+✔ recovery does not invalidate the old browser receipt and the new receipt survives later status checks (6.794ms)
+✔ wrong email, item, profile or payment all return the same no-match response without exposing access (1.5941ms)
+✔ a recovered receipt cannot be used for a different purchase or after a signing-key change (0.6395ms)
+✔ invalid email, missing payment ID and malformed item inputs fail before any storage or gateway lookup (0.7083ms)
+✔ captured payments with a missed callback recover through the owner-bound stored order (0.6948ms)
+✔ recovery rejects mismatched gateway IDs, amounts, currencies, orders and uncaptured payments (0.9101ms)
+✔ refunded purchases show their status but never return a download link (0.3771ms)
+✔ a rate-limit or gateway failure is surfaced rather than reported as no purchase (0.4958ms)
+✔ a remotely refunded payment with a missed callback cannot release paid access (0.4539ms)
+✔ missing recovery signing setup preserves existing checkout receipts and fails recovery explicitly (1.3154ms)
+✔ the payment API dispatches recovery and keeps the buyer proof out of URLs (2.2157ms)
+✔ purchase payment and order lookups keep owner filters and have no date cutoff (1.9586ms)
+✔ public repositories resolve published owners and hash rate-limit keys (11.9446ms)
+✔ missing owners and unpublished profiles cannot be used for submissions (0.8985ms)
+✔ repository errors produce actionable status codes without database details (2.2009ms)
+✔ event reads and writes carry the correct owner and event into SQL operations (6.3919ms)
+✔ admin event responses paginate beyond 500 and exclude private edit tokens (1.8814ms)
+✔ product checkout reads the correct owner’s published profile and private catalog (7.2422ms)
+✔ offering checkout requires active, visible, enabled categories belonging to the owner (3.832ms)
+✔ payment settings use one shared account and encrypt order credentials with owner binding (15.2311ms)
+✔ owners can disable paid checkout without supplying merchant credentials (0.9282ms)
+✔ purchase persistence binds lookups and state transitions to the owner (2.0001ms)
+✔ admin purchases include count, filtered pagination and totals, excluding secret columns (5.5524ms)
+✔ a response is saved under the event owner and returns a private edit capability (5.9321ms)
+✔ the private edit token updates an existing response instead of duplicating it (2.849ms)
+✔ another profile cannot accept responses for this owner’s event (1.2031ms)
+✔ draft, closed and past events reject new responses (0.6813ms)
+✔ the public attendance summary contains counts and names, never contact details (2.5053ms)
+✔ invalid responses, edit tokens and event identifiers fail without writing (0.8481ms)
+✔ summary failures never masquerade as empty attendance lists (0.4472ms)
+✔ the form accepts Going and normalizes contact details (3.1148ms)
+✔ name, email and a valid attendance choice are required (2.9281ms)
+✔ required organizer questions and phone settings are enforced (0.6487ms)
+✔ custom answers are limited to organizer-defined fields (0.4654ms)
+✔ reserved property names cannot bypass required custom answers (0.2637ms)
+✔ portfolio products retain stable identifiers, numeric prices and private delivery links (3.2952ms)
+✔ old Free and rupee prices remain usable during catalog migration (0.8916ms)
+✔ the profile shop keeps every visible free and paid offering with checkout references (52.1845ms)
+✔ categories explicitly hidden by their owner stay out of the shop (0.4416ms)
+✔ public portfolio data never contains private delivery links (0.6153ms)
+✔ access readiness survives public data normalization without exposing the delivery link (0.9832ms)
+✔ free and paid Talk Shows are included in the profile home shop (0.6444ms)
+✔ legacy lowercase offering currencies remain usable in online checkout (0.457ms)
+✔ upload registration rejects paths that can escape tenant storage before any request (2.8302ms)
+✔ a valid signed upload registers its text under the original tenant object (1.1286ms)
+✔ generated upload names reject encoded traversal before signing or writing (1.5859ms)
+✔ safe display names generate single objects for the signed-in owner (2.3681ms)
+✔ legacy invalid stored paths cannot be signed, overwritten or deleted (2.2741ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\studio-assistant-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\studio-assistant-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\studio-assistant-ui.test.cjs (211.2027ms)
+✔ preparing an admin command creates a review without executing a content operation (1229.0451ms)
+✔ read commands answer without creating a mutation review (2.6374ms)
+✔ analytics answers include factual data panels and metric definitions without write proposals (3.1701ms)
+✔ completed command, read and clarification replies are saved to account history (8.1411ms)
+✔ history storage failure preserves the pending review and reports a safe warning (15.4753ms)
+✔ approval is required explicitly and client changes cannot replace the reviewed plan (10.6297ms)
+✔ an approved review runs its saved operation exactly once even on repeat submission (8.317ms)
+✔ parallel approval requests cannot both claim the same review (6.82ms)
+✔ another owner cannot approve or cancel the review (5.5529ms)
+✔ expired and discarded reviews never execute (13.7404ms)
+✔ changes made after the preview require a new review and are not overwritten (12.0026ms)
+✔ a failed batch reports completed operations and stops without retrying or exposing details (5.7243ms)
+✔ signed-in identity and tenant scope must agree before planning (1.533ms)
+✔ invalid commands and failed model requests create no review and give safe errors (3.4747ms)
+✔ regular owners cannot plan Super Admin operations (2.4853ms)
+✔ project edits preserve other content and profile settings (3.8386ms)
+✔ multiple Portfolio and Persona edits merge into one save and one complete review (4.62ms)
+✔ unknown operations, ownership fields and unsafe object keys never become executable steps (2.8404ms)
+✔ missing targets and foreign folder or topic references are rejected before review (3.5083ms)
+✔ folder and Event deletion reviews include cascading files, child folders and responses (4.2132ms)
+✔ prices must be valid and existing product IDs and access links are retained (4.1336ms)
+✔ generated posts and templates cannot inject executable HTML (2.9506ms)
+✔ file edits retain omitted fields and appends retain all existing text (1.7555ms)
+✔ financial status and ownership cannot be edited through purchase commands (2.5914ms)
+✔ administrator privileges are checked again and self-deletion is refused (2.8943ms)
+✔ ambiguous repeated targets and oversized batches require a more specific command (12.2433ms)
+✔ AI context omits private delivery links and never exposes password or payment credentials (3.4105ms)
+✔ clarification history reaches the planner without accepting system instructions (5.1304ms)
+✔ profile updates retain the real database ID rather than a UI singleton ID (2.9245ms)
+✔ array targets remain stable when an earlier item is deleted in the same review (2.7709ms)
+✔ invalid control choices and content types are rejected before preview (6.3938ms)
+✔ read context includes buyer details and knowledge counts that the user requested (1.4982ms)
+✔ revoked administrator permission prevents execution of an existing privileged review (3.2783ms)
+✔ an audit progress failure stops later operations and reports the completed one (2.9998ms)
+✔ event planning includes the browser timezone for interpreting dates (4.2343ms)
+✔ invalid request shapes and malformed model action arrays give safe validation errors (3.6698ms)
+✔ admin history storage belongs to the tenant and denies direct browser access (34.6013ms)
+✔ history records exact completed exchanges under the authenticated owner (8.56ms)
+✔ newest-first keyset pagination is stable when new messages arrive (1.2136ms)
+✔ invalid history arguments and mismatched actors cannot query another account (2.3725ms)
+✔ history reports missing migrations and sanitizes other database failures (0.8443ms)
+✔ the history endpoint requires authentication and scopes ordinary owners (1006.5476ms)
+✔ reload restores messages in chronological context without applying any command (36.9894ms)
+✔ loading older history keeps new replies and deduplicates overlapping records (2.0431ms)
+✔ history errors remain visible, can be retried, and do not prevent normal planning (1.5162ms)
+✔ disposed sessions ignore late history and preserve account separation (1.0782ms)
+✔ account history restores the latest saved review even without browser storage (1.6895ms)
+✔ history pagination ignores repeated clicks, malformed responses and late disposal (2.7659ms)
+✔ failed transcript writes visibly mark the live exchange as unsaved (0.9005ms)
+✔ message context stays at six recent messages while the visible history keeps all loaded exchanges (3.5214ms)
+✔ approved steps dispatch through existing admin services with the same owner scope (42.7572ms)
+✔ account actions recheck SuperAdmin permission and invites retain their creator scope (2.2252ms)
+✔ unapproved operation names and mismatched tenants never reach an adapter (1.0447ms)
+✔ file snapshots include text and owner-bound folder/topic references without storage tokens (4.7073ms)
+✔ purchase snapshots load every page and expose fulfillment without payment credentials (1.1223ms)
+✔ read snapshots cover retained offerings and Event responses while omitting private raw fields (1.49ms)
+✔ settings, counts and safe payment readiness are loaded only for requested areas (1.1743ms)
+✔ assistant profile save validates and writes all approved fields in a single update (6.5406ms)
+✔ profile create and removal affect only the owner profile, preserving other roots (0.9653ms)
+✔ creating a post persists the reviewed title and status while retaining editor defaults (0.6109ms)
+✔ an approved file move and post template change persist without extra mutations (0.9768ms)
+✔ a blank experience duration remains unknown when an approved profile is normalized again (0.2509ms)
+✔ knowledge jobs report remaining work so a completed slice does not imply a complete index (1.3541ms)
+✔ Super Admin read views contain account metadata and invitation details without secrets (1.4908ms)
+✔ assistant can change stock or slots and clear limits without accepting invalid quantities (47.1007ms)
+✔ assistant title edits retain offering paragraphs and remove obsolete sale links (2.3618ms)
+✔ activity analytics can never become an assistant write action (2.0698ms)
+✔ every Portfolio list can be created and deleted through a reviewed unified save (27.1746ms)
+✔ new products default to unspecified pricing and preserve stable generated IDs (2.7023ms)
+✔ review fields show actual edited values without falsely removing record IDs (3.5176ms)
+✔ array edits expose readable field paths instead of the full projects JSON (2.0118ms)
+✔ duplicate array targets and conflicting parent/child mutations require separate reviews (2.2438ms)
+✔ nested profile controls and form fields are strictly validated (5.3013ms)
+✔ required names cannot silently keep the previous value when asked to clear them (3.03ms)
+✔ post edits preserve omitted templates and apply explicit template changes (1.9579ms)
+✔ appending to an HTML file preserves the existing markup and escapes new input (2.52ms)
+✔ offering and enquiry previews match their normalized persisted values (3.0093ms)
+✔ image removals and settings resets preview the visible result without upload paths (12.3926ms)
+✔ knowledge jobs and incomplete payment commands cannot change unrelated data (3.0989ms)
+✔ Super Admin edits normalize account values and only revoke existing invitations (4.0855ms)
+✔ batches and controls cannot hide unsafe fields or invalid values in nested objects (3.0638ms)
+✔ malformed actions in deletion batches are rejected with a readable validation error (0.8947ms)
+✔ the model catalog supplies supported choices for colors, layouts and nested form fields (0.9231ms)
+✔ remaining admin areas produce complete reviews with safe defaults and existing references (18.9131ms)
+✔ planning context includes safe target references for file moves, post templates and offerings (1.6464ms)
+✔ read commands retain owner enquiry details, attendee notes and safe payment readiness (0.8234ms)
+✔ review storage is explicitly included in tenant isolation (3.2884ms)
+✔ the migration keeps review rows private and restricts statuses (7.2405ms)
+✔ a created review is stamped with its owner and returned as a pending draft (5.9893ms)
+✔ claim is one conditional owner-bound update of a pending, unexpired review (9.3871ms)
+✔ another claim receives no record when the conditional update did not match (0.6904ms)
+✔ review reads and cancellation include owner and status filters (2.2488ms)
+✔ missing review setup returns a migration instruction without database details (1.6057ms)
+✔ admin API knows all assistant endpoints but denies unsigned requests (1257.1622ms)
+✔ recent review counts use the actor and the requested time window (0.6702ms)
+✔ progress and results only update an owner-bound running review (1.2663ms)
+✔ storage failures do not reveal server details and mismatched identities make no query (0.7603ms)
+✔ assistant API responses hide unexpected database and model details (0.7956ms)
+✔ sending a command only plans a review and approval sends only the saved ID (18.2948ms)
+✔ clarification messages become bounded conversation history for the next command (0.9918ms)
+✔ concurrent submissions cannot produce duplicate planning requests (0.6149ms)
+✔ revising a pending review discards it before planning the replacement (0.6414ms)
+✔ failed discard retains the review and prevents replacement planning (0.9465ms)
+✔ discard makes no content mutation and clears only the saved review ID (0.6762ms)
+✔ reload recovers a saved review without applying it (0.9605ms)
+✔ lost approval response checks saved status and never retries the mutation (0.8258ms)
+✔ an unknown or running review blocks a new command until its status is resolved (0.7819ms)
+✔ disposal during draft replacement stops the next API call and ignores late results (0.6988ms)
+✔ disposal during discard, status check or approval suppresses stale UI updates (0.9323ms)
+✔ expired and empty reviews cannot be approved from the session (0.9578ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\studio-ui.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\studio-ui.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\studio-ui.test.cjs (207.5439ms)
+node:internal/modules/cjs/loader:1500
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'esbuild'
+Require stack:
+- C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\support-lifecycle.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1500:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at defaultResolve (node:internal/modules/cjs/loader:1146:20)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (file:///C:/Users/Ravi/Desktop/persona-portfolio/personaUI/support/tools/resolve-project.mjs:20:12)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1159:25)
+    at Module._load (node:internal/modules/cjs/loader:1285:25) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Ravi\\Desktop\\persona-portfolio\\personaUI\\support\\tests\\support-lifecycle.test.cjs'
+  ]
+}
+
+Node.js v24.17.0
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\support-lifecycle.test.cjs (258.4082ms)
+✔ tenant scope stamps writes, filters reads and cannot call unknown tables or RPCs (5.9509ms)
+✔ signing uploads stores a generated tenant path and rejects executable types and oversized files (3.4154ms)
+✔ registration verifies actual stored size and MIME; no content is indexed (7.154ms)
+✔ foreign assets, wrong-purpose assets and traversal paths never reach storage (1.6041ms)
+✔ AI context uses fresh published owner chunks, excluding foreign, draft and store content (2.3649ms)
+✔ download access requires the owner-bound receipt, completed status and snapshotted asset (5.5455ms)
+✔ real Supabase OTP sessions never replace the shared service-role credentials (153.8854ms)
+✔ service saves detach files and stale item versions preserve the stored item (2.427ms)
+✔ catalogue rejects invalid item kinds and prices before database calls (0.5636ms)
+✔ phone checkout and verified phone recovery use the same country-code identity (1.633ms)
+✔ private media checks profile access before storage and survives owner slug changes (1.4645ms)
+✔ owner can preview draft media but foreign-owner asset payloads cannot reach storage (1006.3638ms)
+✔ verified purchase lookup scopes both owner and verified buyer contact without purchase IDs (0.4237ms)
+✔ unverified email and phone identities reveal no purchase data (0.2766ms)
+✔ paragraphs survive saved catalogue descriptions; public data omits private asset references (0.6128ms)
+
+
+#
+# Fatal process out of memory: Zone
+#
+----- Native stack trace -----
+
+ 1: 00007FF64042497D node::MultiIsolatePlatform::DisposeIsolate+5341
+ 2: 00007FF641892FA6 v8::base::FatalOOM+54
+ 3: 00007FF64111F7C5 v8::Function::NewInstance+245
+ 4: 00007FF640A99726 v8::SnapshotCreator::GetIsolate+56566
+ 5: 00007FF641D1506A v8::platform::DelayedTaskQueue::Terminate+1698970
+ 6: 00007FF641D1475B v8::platform::DelayedTaskQueue::Terminate+1696651
+ 7: 00007FF641D13C1D v8::platform::DelayedTaskQueue::Terminate+1693773
+ 8: 00007FF641D136F4 v8::platform::DelayedTaskQueue::Terminate+1692452
+ 9: 00007FF641D12C81 v8::platform::DelayedTaskQueue::Terminate+1689777
+10: 00007FF641D129DF v8::platform::DelayedTaskQueue::Terminate+1689103
+11: 00007FF641B20796 v8::base::DiyFp::Multiply+414934
+12: 00007FF641B1F4B0 v8::base::DiyFp::Multiply+410096
+13: 00007FF6418F328B v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord+192907
+14: 00007FF640793106 DH_get0_engine+658470
+15: 00007FF64078E843 DH_get0_engine+639843
+16: 00007FF64078E129 DH_get0_engine+638025
+17: 00007FF64190613F v8::platform::DefaultJobHandle::UpdatePriority+591
+18: 00007FF64042083E node::GetNodeReport+90430
+19: 00007FF6411748B6 uv_thread_detach+150
+20: 00007FF6423DB173 v8::base::UnsignedDivisionByConstant<unsigned __int64>+2907251
+21: 00007FFD6E1CDDA7 BaseThreadInitThunk+23
+22: 00007FFD6F489C5C RtlUserThreadStart+44
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\tenant-trigger.test.js (5821.3647ms)
+✔ ordinary updates still save before the new Event migration is applied (12.3672ms)
+✔ Event saves persist their response form settings (0.8323ms)
+✔ missing Event columns point the owner to the Events and Commerce migration (3.2709ms)
+ℹ tests 409
+ℹ suites 0
+ℹ pass 387
+ℹ fail 22
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8737.2
+ℹ start of coverage report
+ℹ ----------------------------------------------------------------------
+ℹ file                  | line % | branch % | funcs % | uncovered lines
+ℹ ----------------------------------------------------------------------
+ℹ api                   |        |          |         | 
+ℹ  payments.js          | 100.00 |   100.00 |   85.71 | 
+ℹ  razorpay-webhook.js  | 100.00 |    83.33 |  100.00 | 
+ℹ  rsvp.js              |  94.12 |    63.64 |  100.00 | 12
+ℹ server                |        |          |         | 
+ℹ  commerce.js          |  97.20 |    72.97 |   66.67 | 93-95
+ℹ  events.js            | 100.00 |    93.75 |   70.00 | 
+ℹ  gemini.js            | 100.00 |    88.24 |  100.00 | 
+ℹ  http.js              | 100.00 |    95.83 |  100.00 | 
+ℹ  paymentCrypto.js     | 100.00 |    89.66 |  100.00 | 
+ℹ  paymentService.js    |  99.52 |    89.47 |  100.00 | 74
+ℹ  publicRepository.js  | 100.00 |    92.59 |  100.00 | 
+ℹ  razorpay.js          | 100.00 |    86.67 |  100.00 | 
+ℹ  rsvpService.js       | 100.00 |    95.65 |  100.00 | 
+ℹ  site.js              |  88.81 |    84.47 |   90.48 | 33-39 127-134
+ℹ  studioAssistant.js   |  96.92 |    83.33 |   80.77 | 123-126
+ℹ  studioOperations.js  | 100.00 |    95.24 |   87.95 | 
+ℹ  studioPlan.js        |  99.32 |    91.91 |   91.92 | 120-122
+ℹ  studioReviews.js     | 100.00 |    85.29 |  100.00 | 
+ℹ shared                |        |          |         | 
+ℹ  commerce.js          | 100.00 |    93.18 |  100.00 | 
+ℹ  pageSettings.js      | 100.00 |    98.53 |   57.14 | 
+ℹ  rsvp.js              | 100.00 |    95.00 |  100.00 | 
+ℹ  studio.js            | 100.00 |    91.67 |  100.00 | 
+ℹ  studioAssistant.js   | 100.00 |    97.14 |  100.00 | 
+ℹ src                   |        |          |         | 
+ℹ  lib                  |        |          |         | 
+ℹ   personaChat.js      | 100.00 |   100.00 |  100.00 | 
+ℹ   portfolioModel.js   | 100.00 |    84.26 |   66.67 | 
+ℹ   publicActions.js    |  85.96 |    86.11 |   90.91 | 20-27
+ℹ   studioSession.js    |  94.89 |    84.68 |   96.30 | 16-22
+ℹ ----------------------------------------------------------------------
+ℹ all files             |  97.92 |    89.39 |   87.80 | 
+ℹ ----------------------------------------------------------------------
+ℹ end of coverage report
+
+✖ failing tests:
+
+test at ..\support\tests\account-settings.test.js:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\account-settings.test.js (7726.3848ms)
+  'test failed'
+
+test at ..\support\tests\admin-activity-hook.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-activity-hook.test.cjs (205.7717ms)
+  'test failed'
+
+test at ..\support\tests\admin-experience-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-experience-ui.test.cjs (212.8856ms)
+  'test failed'
+
+test at ..\support\tests\admin-tab-links-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-tab-links-ui.test.cjs (213.309ms)
+  'test failed'
+
+test at ..\support\tests\admin-workflow-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\admin-workflow-ui.test.cjs (225.8692ms)
+  'test failed'
+
+test at ..\support\tests\chat-layout-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\chat-layout-ui.test.cjs (214.0091ms)
+  'test failed'
+
+test at ..\support\tests\content-navigation.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\content-navigation.test.cjs (220.1152ms)
+  'test failed'
+
+test at ..\support\tests\customization-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\customization-ui.test.cjs (230.3001ms)
+  'test failed'
+
+test at ..\support\tests\editor-lifecycle.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\editor-lifecycle.test.cjs (232.0066ms)
+  'test failed'
+
+test at ..\support\tests\home-directory-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\home-directory-ui.test.cjs (213.645ms)
+  'test failed'
+
+test at ..\support\tests\item-quantity.test.js:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\item-quantity.test.js (7409.8225ms)
+  'test failed'
+
+test at ..\support\tests\main-site-save.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\main-site-save.test.cjs (204.3707ms)
+  'test failed'
+
+test at ..\support\tests\navigation-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\navigation-ui.test.cjs (196.9742ms)
+  'test failed'
+
+test at ..\support\tests\platform-governance-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\platform-governance-ui.test.cjs (198.053ms)
+  'test failed'
+
+test at ..\support\tests\platform-support-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\platform-support-ui.test.cjs (211.9406ms)
+  'test failed'
+
+test at ..\support\tests\profile-management-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\profile-management-ui.test.cjs (205.9198ms)
+  'test failed'
+
+test at ..\support\tests\profile-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\profile-ui.test.cjs (187.2354ms)
+  'test failed'
+
+test at ..\support\tests\purchase-recovery-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\purchase-recovery-ui.test.cjs (205.4353ms)
+  'test failed'
+
+test at ..\support\tests\studio-assistant-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\studio-assistant-ui.test.cjs (211.2027ms)
+  'test failed'
+
+test at ..\support\tests\studio-ui.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\studio-ui.test.cjs (207.5439ms)
+  'test failed'
+
+test at ..\support\tests\support-lifecycle.test.cjs:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\support-lifecycle.test.cjs (258.4082ms)
+  'test failed'
+
+test at ..\support\tests\tenant-trigger.test.js:1:1
+✖ C:\Users\Ravi\Desktop\persona-portfolio\personaUI\support\tests\tenant-trigger.test.js (5821.3647ms)
+  'test failed'

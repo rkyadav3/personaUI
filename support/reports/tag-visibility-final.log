@@ -1,0 +1,31 @@
+✔ all requested profile types are assignable without granting platform ownership (1.8381ms)
+✔ RBAC intersects assigned tags, denies unresolved roles and uses Standard for untagged accounts (0.728ms)
+✔ Master reads and writes require Superadmin and validate permissions before database access (1.412ms)
+✔ direct feature APIs and the assistant reject disabled permissions before tenant reads (1.2739ms)
+✔ workspace features enforce tag permissions before loading workspace access (0.4597ms)
+✔ workspace membership and tag grants must both allow a feature (0.5397ms)
+✔ session checks load changed role permissions for the same cookie (12.4205ms)
+✔ profile-only accounts can upload public media but cannot upload or open delivery files (1.2569ms)
+✔ appearance APIs cannot bypass commerce or content permissions through shared page records (6.9878ms)
+✔ actual SQL upgrade seeds types, preserves privacy and restricts browser writes; reruns retain RBAC edits (2367.731ms)
+✔ first-time profile selection is limited to two kinds and always uses the signed-in account (1.151ms)
+✔ internal staff grants accept independent editing and Master capabilities (1.5344ms)
+✔ staff edit and Master operations follow their saved capabilities (1.0773ms)
+✔ Master service permits staff granted tag management (0.7708ms)
+✔ staff grants are reloaded from the internal tag and revocation removes access (0.7558ms)
+✔ each staff capability denies unrelated platform actions and all delegation/approval (1.3226ms)
+✔ staff cannot edit a platform staff account, change direct grants or assign a privileged tag (0.6903ms)
+✔ staff profile directory excludes platform identities and omits invitation metadata (0.5977ms)
+✔ staff migration preserves grants and SQL edits enforce current permissions and protected tags (2355.4676ms)
+✔ Superadmin can update visibility on built-in tags without renaming them (2.1674ms)
+✔ public tag labels respect saved visibility even for built-in profile roles (0.3404ms)
+✔ public profile loads built-in definitions and removes internal labels from both fields (4.2177ms)
+✔ visibility migration unlocks every built-in tag and refreshes privacy without changing grants (2309.5135ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3120.4543

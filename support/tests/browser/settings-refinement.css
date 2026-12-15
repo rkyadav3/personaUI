@@ -1,0 +1,40 @@
+/* Applies only to this preview entry; deployed styles and components are retained. */
+.settings-refinement .studio-shell { font-size:16px; }
+.settings-refinement .studio-main { padding-top:24px; }
+.settings-demo-note { display:flex; align-items:center; gap:14px; min-height:42px; padding:8px 24px; background:#edf9f1; border-bottom:1px solid #d4e8db; color:#245336; font:500 14px/1.5 'Figtree',system-ui,sans-serif; }
+.settings-demo-note small { font-size:14px; color:#50675a; font-weight:400; }
+.settings-refinement .admin-section-context,.settings-refinement .admin-section-tabs { display:none; }
+.settings-demo-header h2 { font-size:24px!important; margin:0 0 6px; font-weight:600; }
+.settings-demo-header>p { font-size:16px; line-height:1.6; color:#506459; margin:0 0 21px; }
+.settings-demo-groups { display:grid; grid-template-columns:1fr 1.08fr .88fr; gap:24px; }
+.settings-demo-groups section { min-width:0; }
+.settings-demo-groups h3 { font-size:16px!important; font-weight:600; margin:0 0 6px; letter-spacing:0!important; }
+.settings-demo-groups section>p { color:#53685a; font-size:14px; line-height:1.55; margin:0 0 11px; }
+.settings-demo-groups section>div { display:flex; flex-wrap:wrap; gap:6px; }
+.settings-demo-groups a { display:inline-flex; gap:8px; align-items:center; min-height:44px; border-radius:10px; padding:10px 12px; font-size:15px; line-height:1.35; color:#3e5848; font-weight:500; }
+.settings-demo-groups a:hover { background:#f0f8f2; }
+.settings-demo-groups a[aria-current=page] { background:#e0f6e9; color:#057b34; font-weight:600; }
+.settings-refinement .admin-section-header { padding-bottom:24px; margin-bottom:28px; }
+.settings-refinement .portfolio-editor>.head { margin-bottom:22px!important; gap:22px; }
+.settings-refinement .portfolio-editor>.head h1 { font-size:32px!important; }
+.settings-refinement .portfolio-editor>.head .muted { font-size:16px; line-height:1.7; max-width:66ch; margin-top:10px!important; color:#506459; }
+.settings-refinement .portfolio-editor .card h3 { font-size:20px; margin-bottom:16px; }
+.settings-refinement .portfolio-editor .card h4 { font-size:17px; margin-top:25px; margin-bottom:12px; }
+.settings-refinement .portfolio-editor :is(label,.field>span,.toggle):not(.pf *) { font-size:16px; line-height:1.55; }
+.settings-refinement .portfolio-editor :is(.hint,.muted,small):not(.pf *) { font-size:14px; line-height:1.65; color:#516559; }
+.settings-refinement .portfolio-editor :is(input,select,textarea):not(.pf *) { font-size:16px; line-height:1.5; }
+.settings-refinement .portfolio-editor :is(input,select):not([type=checkbox]):not([type=range]):not([type=color]):not(.pf *) { min-height:44px; }
+.settings-refinement .portfolio-editor textarea:not(.pf *) { padding:12px; }
+.settings-refinement .portfolio-editor .btn { font-size:15px; min-height:44px; }
+.settings-refinement .pp-tabs button { font-size:16px; min-height:44px; padding:10px 17px; }
+.settings-refinement .pp-prev-label { font-size:16px; color:#425d4c; text-transform:none; letter-spacing:0; font-weight:500; }
+.settings-refinement .portfolio-areas { display:flex; flex-direction:column; margin-top:26px; }
+.settings-page-guide { order:-1; display:flex; flex-wrap:wrap; gap:9px 18px; align-items:baseline; margin-bottom:13px; }
+.settings-page-guide strong { font-size:16px; font-weight:600; }
+.settings-page-guide span { font-size:14px; line-height:1.6; color:#53685a; }
+.settings-refinement .pp-form>.pp-tabs { padding-bottom:12px; margin-bottom:16px; }
+.settings-refinement :is(button,a,input,select,textarea):focus-visible { outline:3px solid #16964a; outline-offset:3px; }
+.settings-demo-message { position:fixed; bottom:18px; right:18px; display:flex; align-items:center; gap:14px; max-width:min(510px,calc(100vw - 36px)); background:#eff9f1; color:#245336; border:1px solid #bed8c6; padding:14px; border-radius:12px; z-index:80; font-size:15px; }
+.settings-demo-message button { display:grid; place-items:center; width:44px; height:44px; flex:none; background:transparent; border:0; color:inherit; cursor:pointer; }
+@media(max-width:1050px) { .settings-demo-groups { grid-template-columns:1fr 1fr; } .settings-demo-groups section:last-child { grid-column:1/-1; } }
+@media(max-width:600px) { .settings-demo-note { padding:8px 16px; flex-wrap:wrap; gap:2px 12px; } .settings-demo-note small { font-size:13px; } .settings-demo-groups { grid-template-columns:1fr; gap:20px; } .settings-demo-groups section:last-child { grid-column:auto; } .settings-refinement .portfolio-editor>.head h1 { font-size:28px!important; } .settings-refinement .portfolio-areas .pp-tabs button { font-size:15px; padding:10px 14px; } }

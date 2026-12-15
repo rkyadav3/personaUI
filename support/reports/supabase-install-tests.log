@@ -1,0 +1,17 @@
+
+> persona-project-support@1.0.0 test:database
+> node --test tests/supabase-install.test.js
+
+✔ one fresh installer creates the full protected schema, vector index and usable tenant triggers (1550.8015ms)
+✔ a failure near the end rolls back schema creation and storage changes together (1109.2616ms)
+✔ the fresh installer refuses an existing application database and preserves its data (1797.4643ms)
+✔ optional owner provisioning creates only the configured account and stores its bcrypt hash (2237.7642ms)
+✔ incomplete owner configuration aborts the entire fresh installation (2124.0291ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9005.388
