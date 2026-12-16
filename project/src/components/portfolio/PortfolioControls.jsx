@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
-import { ACCENTS, BG_MODES, FONTS, SECTION_LABELS } from '../../../shared/pageSettings.js';
+import { ACCENTS, BG_MODES, FONTS, HEAD_VOICES, SECTION_LABELS } from '../../../shared/pageSettings.js';
 import { CATEGORIES } from '../../../shared/profileSchema.js';
 import { Field } from '../Ui.jsx';
+import PersonaHeadUpload, { HeadVoiceTest } from './PersonaHeadUpload.jsx';
 
 const Range = ({ label, value, onChange, min, max, step = 1, unit = '' }) => <Field label={`${label}: ${value}${unit}`}><input type="range" value={value} min={min} max={max} step={step} onChange={event => onChange(Number(event.target.value))} /></Field>;
 const Text = ({ label, value, onChange, max = 120, rows, placeholder }) => <Field label={label}>{rows ? <textarea rows={rows} value={value} maxLength={max} placeholder={placeholder} onChange={event => onChange(event.target.value)} /> : <input value={value} maxLength={max} placeholder={placeholder} onChange={event => onChange(event.target.value)} />}</Field>;
@@ -70,7 +71,20 @@ export function PersonaControls({ page, bg, setPage, setBg, imageUrl, onChooseBa
       <Field label="Chat sidebar position"><select value={page.layout.sidebar} onChange={event => setIn('layout', { sidebar: event.target.value })}><option value="right">Right</option><option value="left">Left</option></select></Field>
       <Field label="Chat portrait position"><select value={page.layout.photo} onChange={event => setIn('layout', { photo: event.target.value })}><option value="left">Left</option><option value="right">Right</option><option value="none">Hidden</option></select></Field>
     </section>
+    <section className="card"><h3>Photoreal 3D head</h3>
+      <p className="hint">Upload a talking 3D head made from your photo (the .zip from the LAM head maker). It replaces the sphere in Chat and speaks each answer with lip-sync, in the visitor&rsquo;s browser.</p>
+      <PersonaHeadUpload value={page.head.url} onChange={url => setIn('head', { url, show: Boolean(url) })} />
+      {page.head.url && <>
+        <label className="toggle"><input type="checkbox" checked={page.head.show} onChange={event => setIn('head', { show: event.target.checked })} /> Show 3D head in Chat</label>
+        <Field label="Voice"><select value={page.head.voice} onChange={event => setIn('head', { voice: event.target.value })}>{Object.entries(HEAD_VOICES).map(([key, label]) => <option key={key} value={key}>{key} ({label})</option>)}</select></Field>
+        <Text label="Speaking style" value={page.head.style} max={80} placeholder="warm, friendly and natural" onChange={value => setIn('head', { style: value })} />
+        <HeadVoiceTest voice={page.head.voice} style={page.head.style} />
+        <Range label="Head size" min={180} max={520} step={10} value={page.head.size} unit="px" onChange={value => setIn('head', { size: value })} />
+      </>}
+      <p className="hint">Answers are spoken by Gemini on the server with the voice and style you save here; visitors only receive each answer&rsquo;s audio. Replies in Hindi and other languages are spoken in that language. Visitors can switch the voice off.</p>
+    </section>
     <section className="card"><h3>Persona sphere</h3>
+      {page.head.show && page.head.url && <p className="hint">The 3D head is shown instead of the sphere while it is switched on.</p>}
       <label className="toggle"><input type="checkbox" checked={page.ball.show && bg.ball} onChange={event => { setIn('ball', { show: event.target.checked }); setBg({ ball: event.target.checked }); }} /> Show glowing sphere in Chat</label>
       {page.ball.show && bg.ball && <><Range label="Sphere size" min={140} max={320} value={page.ball.size} unit="px" onChange={value => setIn('ball', { size: value })} /><Range label="Sphere glow intensity" min={20} max={100} value={bg.ballOpacity} unit="%" onChange={value => setBg({ ballOpacity: value })} /></>}
     </section>

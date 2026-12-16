@@ -7,6 +7,7 @@ import { chatOrbSize, chatPanelHeight, shouldSubmitChat } from '../../lib/chatLa
 import { popularChatProducts } from '../../lib/chatProducts.js';
 import Shop from '../commerce/Shop.jsx';
 import PersonaBall from '../PersonaBall.jsx';
+import PersonaHead, { primeAudio, stopSpeaking } from '../PersonaHead.jsx';
 import LiquidGlass from '../LiquidGlass.jsx';
 import Icon from './Icon.jsx';
 
@@ -14,7 +15,10 @@ export default function Chat({ m, ctx, data }) {
   const page = normalizePage(data.page), bg = normalizeBg(data.bg);
   const [input, setInput] = useState(''), [messages, setMessages] = useState([]), [busy, setBusy] = useState(false), [error, setError] = useState(''), [listening, setListening] = useState(false);
   const inputRef = useRef(null), controller = useRef(null), recognition = useRef(null), pending = useRef(false), conversationRef = useRef(null), panelRef = useRef(null), dockRef = useRef(null);
-  const retryRequest = useRef(null);
+  const retryRequest = useRef(null), headRef = useRef(null);
+  const headOn = page.head.show && Boolean(page.head.url);
+  const [voiceOn, setVoiceOn] = useState(() => { try { return localStorage.getItem('persona-voice') !== 'off'; } catch { return true; } });
+  const orbSize = headOn ? page.head.size : page.ball.size;
   const SR = typeof window !== 'undefined' ? window.SpeechRecognition || window.webkitSpeechRecognition : null;
   const name = m.first || m.name || 'this creator';
   const popularProducts = page.customization.chatStore ? popularChatProducts(m.products) : [];
@@ -47,7 +51,7 @@ export default function Chat({ m, ctx, data }) {
         panel.parentElement.classList.toggle('is-compact', height < 500);
         panel.style.setProperty('--pf-chat-height', `${chatPanelHeight(panel.getBoundingClientRect().top, { height, offsetTop: viewport?.offsetTop || 0 })}px`);
       }
-      panel.style.setProperty('--pf-chat-orb-size', `${chatOrbSize(page.ball.size, panel.clientHeight, dockRef.current?.offsetHeight || 0)}px`);
+      panel.style.setProperty('--pf-chat-orb-size', `${chatOrbSize(orbSize, panel.clientHeight, dockRef.current?.offsetHeight || 0)}px`);
     };
     fit();
     const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(fit);
@@ -59,17 +63,20 @@ export default function Chat({ m, ctx, data }) {
     window.addEventListener('resize', fit);
     viewport?.addEventListener('resize', fit); viewport?.addEventListener('scroll', fit);
     return () => { observer?.disconnect(); window.removeEventListener('resize', fit); viewport?.removeEventListener('resize', fit); viewport?.removeEventListener('scroll', fit); };
-  }, [ctx.preview, page.ball.size]);
+  }, [ctx.preview, orbSize]);
 
   async function send(event, text) {
     event?.preventDefault();
     const question = (text ?? input).trim().slice(0, 500);
     if (!question || pending.current) return;
     setError(''); setInput('');
+    if (headOn) { headRef.current?.stop(); if (voiceOn) primeAudio(); }
     const earlier = messages;
     setMessages(previous => [...previous.slice(-18), { role: 'user', text: question }]);
     if (ctx.preview) {
-      setMessages(previous => [...previous, { role: 'assistant', text: 'This is a preview. On your published portfolio, your persona answers from your published knowledge.', sources: [] }]);
+      const previewReply = 'This is a preview. On your published portfolio, your persona answers from your published knowledge.';
+      setMessages(previous => [...previous, { role: 'assistant', text: previewReply, sources: [] }]);
+      if (headOn && voiceOn) headRef.current?.speak(previewReply);   // editor preview: the signed-in owner hears unsaved voice settings
       return;
     }
     recognition.current?.stop();
@@ -80,10 +87,18 @@ export default function Chat({ m, ctx, data }) {
       const reply = await askPersona(ctx.slug, question, { signal: request.signal, history: earlier, requestId: retryRequest.current.id });
       retryRequest.current = null;
       setMessages(previous => [...previous, { role: 'assistant', text: reply.reply, sources: reply.sources }]);
+      if (headOn && voiceOn) headRef.current?.speak(reply.reply, reply.speech);
     } catch (failure) {
       if (failure.retryWithNewId) retryRequest.current = null;
       if (failure.name !== 'AbortError') { setError(failure.message); setInput(question); }
     } finally { pending.current = false; setBusy(false); }
+  }
+
+  function toggleVoice() {
+    const next = !voiceOn;
+    setVoiceOn(next);
+    try { localStorage.setItem('persona-voice', next ? 'on' : 'off'); } catch { /* private mode */ }
+    if (next) primeAudio(); else stopSpeaking();
   }
 
   function toggleMicrophone() {
@@ -106,8 +121,12 @@ export default function Chat({ m, ctx, data }) {
           <h1>{page.headline || `Chat with ${name}`}{page.headlineAccent && <> <em>{page.headlineAccent}</em></>}</h1>
           <p>{page.subtitle || `Ask about ${name}’s work, expertise, and offerings. Answers come from published knowledge.`}</p>
         </header>
-        <div className="pf-chat-workspace" ref={panelRef} style={{ '--pf-chat-orb-size': `${page.ball.size}px` }}>
-          {page.ball.show && bg.ball && <div className="pf-chat-orb" style={{ opacity: bg.ballOpacity / 100 }} aria-hidden="true"><div className="pf-chat-orb-visual"><PersonaBall width={page.ball.size} height={page.ball.size} mode={busy ? 'thinking' : listening ? 'listening' : 'idle'} /></div></div>}
+        <div className="pf-chat-workspace" ref={panelRef} style={{ '--pf-chat-orb-size': `${orbSize}px` }}>
+          {headOn && <div className="pf-chat-orb pf-chat-head">
+            <div className="pf-chat-orb-visual"><PersonaHead ref={headRef} url={page.head.url} slug={ctx.slug} voice={ctx.preview ? page.head.voice : undefined} style={ctx.preview ? page.head.style : undefined} mode={busy ? 'thinking' : listening ? 'listening' : 'idle'} /></div>
+            <button type="button" className="pf-chat-voice" aria-pressed={voiceOn} onClick={toggleVoice}><Icon n="speaker" size={14} /> {voiceOn ? 'Voice on' : 'Voice off'}</button>
+          </div>}
+          {!headOn && page.ball.show && bg.ball && <div className="pf-chat-orb" style={{ opacity: bg.ballOpacity / 100 }} aria-hidden="true"><div className="pf-chat-orb-visual"><PersonaBall width={page.ball.size} height={page.ball.size} mode={busy ? 'thinking' : listening ? 'listening' : 'idle'} /></div></div>}
           <div ref={conversationRef} className={`pf-conversation${messages.length ? ' has-messages' : ''}`} role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions" aria-busy={busy} tabIndex={0}>
             {!messages.length && <p className="pf-chat-welcome">{page.customization.chatWelcome || 'Start a conversation, or choose a question below.'}</p>}
             {messages.map((message, index) => <article className={`pf-message ${message.role}`} key={index}>

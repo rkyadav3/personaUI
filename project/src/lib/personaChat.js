@@ -28,5 +28,5 @@ export async function askPersona(slug, input, { signal, fetcher = fetch, history
   }
   if (typeof data?.reply !== 'string' || !data.reply.trim()) throw new Error('The persona returned an empty answer. Please try again.');
   const sources = Array.isArray(data.sources) ? [...new Set(data.sources.filter(source => typeof source === 'string').map(source => source.slice(0, 200)))].slice(0, 5) : [];
-  return { reply: data.reply.trim().slice(0, 10000), sources };
+  return { reply: data.reply.trim().slice(0, 10000), sources, speech: typeof data.speech === 'string' ? data.speech.slice(0, 200) : null };
 }

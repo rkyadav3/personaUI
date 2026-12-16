@@ -3,6 +3,8 @@
 import { CATEGORIES } from './profileSchema.js';
 import { CUSTOMIZATION_DEFAULTS, normalizeCustomization } from './customization.js';
 import { cleanImg } from './portfolio.js';
+import { DEFAULT_HEAD_VOICE, HEAD_VOICES, cleanSpeechStyle } from './speech.js';
+export { HEAD_VOICES } from './speech.js';
 
 export const ACCENTS = {
   violet: ['#6d4aff', '#a855f7'], blue: ['#2563eb', '#38bdf8'], emerald: ['#059669', '#34d399'],
@@ -31,8 +33,10 @@ export const PAGE_DEFAULTS = {
   glass: { on: true, refraction: 55, blur: 14, tint: 55, dispersion: 25, rim: 70, shadow: 50 },
   layout: { sidebar: 'right', photo: 'left' },
   ball: { show: true, size: 220 },
+  head: { show: false, url: '', voice: DEFAULT_HEAD_VOICE, style: 'warm, friendly and natural', size: 320 },  // photoreal talking 3D head (LAM avatar .zip); voice = Gemini TTS
   chat: { mic: true, sources: true },
 };
+
 export const BG_MODES = { orbs: 'White with soft colour', plain: 'Plain', color: 'Solid colour', image: 'My background image' };
 export const FONTS = { sans: 'Modern (Figtree)', serif: 'Editorial (Newsreader)', system: 'System', mono: 'Monospace' };
 export const FONT_STACK = { sans: "'Figtree', system-ui, sans-serif", serif: "'Newsreader', Georgia, serif", system: "system-ui, -apple-system, 'Segoe UI', sans-serif", mono: "ui-monospace, 'SFMono-Regular', Menlo, monospace" };
@@ -74,6 +78,11 @@ export function normalizePage(input) {
     },
     layout: { sidebar: i.layout?.sidebar === 'left' ? 'left' : 'right', photo: ['left', 'right', 'none'].includes(i.layout?.photo) ? i.layout.photo : 'left' },
     ball: { show: typeof i.ball?.show === 'boolean' ? i.ball.show : d.ball.show, size: Math.round(num(i.ball?.size, 140, 320, d.ball.size)) },
+    head: (() => {
+      const url = cleanImg(i.head?.url);
+      const style = typeof i.head?.style === 'string' ? cleanSpeechStyle(i.head.style) : d.head.style;
+      return { show: Boolean(url) && i.head?.show === true, url, voice: HEAD_VOICES[i.head?.voice] ? i.head.voice : d.head.voice, style, size: Math.round(num(i.head?.size, 180, 520, d.head.size)) };
+    })(),
     chat: { mic: typeof i.chat?.mic === 'boolean' ? i.chat.mic : true, sources: typeof i.chat?.sources === 'boolean' ? i.chat.sources : true },
   };
 }
