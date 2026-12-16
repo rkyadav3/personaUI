@@ -72,17 +72,33 @@ export function audioFromResponse(json) {
   return bytes.subarray(0, 4).toString('ascii') === 'RIFF' ? bytes : wavFromPcm(bytes, Number(last.sample_rate || last.sampleRate) || 24000);
 }
 
-export async function geminiSpeech({ text, voice, style }, { fetcher = fetch, key = process.env.GEMINI_API_KEY, model = process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-lite-tts' } = {}) {
+// Google's current speech models: https://ai.google.dev/gemini-api/docs/speech-generation (set GEMINI_TTS_MODEL to change).
+export const DEFAULT_TTS_MODEL = 'gemini-3.1-flash-tts-preview';
+
+/** A message that says what actually went wrong; Vercel's function log keeps Google's full answer. */
+export function speechFailure(status, model, detail = '') {
+  let reason = '';
+  try { reason = String(JSON.parse(detail)?.error?.message || '').slice(0, 160); } catch { /* not JSON */ }
+  const why = reason ? ` (Google: ${reason})` : '';
+  if (status === 429) return `The voice has used up its Google quota for now. Try again in a minute; if it keeps happening, the site owner needs a higher Gemini API limit or billing.${why} The answer is in the chat.`;
+  if (status === 401 || status === 403) return `Google refused the site's Gemini API key for speech${why}. The site owner should check GEMINI_API_KEY in Vercel. The answer is in the chat.`;
+  if (status === 400 || status === 404) return `Google did not accept the voice request for model "${model}"${why}. The site owner should check GEMINI_TTS_MODEL and the chosen voice. The answer is in the chat.`;
+  return `Google's voice service is having trouble right now (error ${status}). Try again in a minute. The answer is in the chat.`;
+}
+
+export async function geminiSpeech({ text, voice, style }, { fetcher = fetch, key = process.env.GEMINI_API_KEY, model = process.env.GEMINI_TTS_MODEL || DEFAULT_TTS_MODEL } = {}) {
   if (!key) throw new HttpError(503, 'The voice is not set up on this site yet.');
   const part = { type: 'text', text };
   if (style) part.annotations = [{ type: 'speech_metadata', style }];
-  const response = await fetcher(INTERACTIONS, {
-    method: 'POST', headers: { 'x-goog-api-key': key, 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(45000),
-    body: JSON.stringify({ model, input: [{ type: 'user_input', content: [part] }], response_format: { type: 'audio' }, generation_config: { speech_config: [{ voice }] } }),
-  });
+  const body = JSON.stringify({ model, input: [{ type: 'user_input', content: [part] }], response_format: { type: 'audio' }, generation_config: { speech_config: [{ voice }] } });
+  const send = () => fetcher(INTERACTIONS, { method: 'POST', headers: { 'x-goog-api-key': key, 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(45000), body });
+  let response = await send();
+  // Google documents occasional 500s from its speech models (text came back instead of audio): one retry.
+  if (response.status >= 500) response = await send();
   if (!response.ok) {
-    console.error('persona-speech', response.status, (await response.text()).slice(0, 300));
-    throw new HttpError(response.status === 429 ? 429 : 502, 'The voice is busy right now. The answer is in the chat.');
+    const detail = (await response.text()).slice(0, 300);
+    console.error('persona-speech', response.status, model, detail);
+    throw new HttpError(response.status === 429 ? 429 : 502, speechFailure(response.status, model, detail));
   }
   const audio = audioFromResponse(await response.json());
   if (!audio) throw new HttpError(502, 'The voice returned no audio. The answer is in the chat.');
