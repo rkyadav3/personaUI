@@ -19,6 +19,9 @@ export default function Chat({ m, ctx, data }) {
   const headOn = page.head.show && Boolean(page.head.url);
   const [voiceOn, setVoiceOn] = useState(() => { try { return localStorage.getItem('persona-voice') !== 'off'; } catch { return true; } });
   const orbSize = headOn ? page.head.size : page.ball.size;
+  const [showLog, setShowLog] = useState(page.chat.transcript);   // the owner can hide the conversation text; visitors can show it
+  useEffect(() => { setShowLog(page.chat.transcript); }, [page.chat.transcript]);
+  const lastReply = [...messages].reverse().find(message => message.role === 'assistant')?.text || '';
   const SR = typeof window !== 'undefined' ? window.SpeechRecognition || window.webkitSpeechRecognition : null;
   const name = m.first || m.name || 'this creator';
   const popularProducts = page.customization.chatStore ? popularChatProducts(m.products) : [];
@@ -127,7 +130,7 @@ export default function Chat({ m, ctx, data }) {
             <button type="button" className="pf-chat-voice" aria-pressed={voiceOn} onClick={toggleVoice}><Icon n="speaker" size={14} /> {voiceOn ? 'Voice on' : 'Voice off'}</button>
           </div>}
           {!headOn && page.ball.show && bg.ball && <div className="pf-chat-orb" style={{ opacity: bg.ballOpacity / 100 }} aria-hidden="true"><div className="pf-chat-orb-visual"><PersonaBall width={page.ball.size} height={page.ball.size} mode={busy ? 'thinking' : listening ? 'listening' : 'idle'} /></div></div>}
-          <div ref={conversationRef} className={`pf-conversation${messages.length ? ' has-messages' : ''}`} role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions" aria-busy={busy} tabIndex={0}>
+          {showLog ? <div ref={conversationRef} className={`pf-conversation${messages.length ? ' has-messages' : ''}`} role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions" aria-busy={busy} tabIndex={0}>
             {!messages.length && <p className="pf-chat-welcome">{page.customization.chatWelcome || 'Start a conversation, or choose a question below.'}</p>}
             {messages.map((message, index) => <article className={`pf-message ${message.role}`} key={index}>
               <span className="pf-message-name">{message.role === 'user' ? 'You' : name}</span>
@@ -136,8 +139,11 @@ export default function Chat({ m, ctx, data }) {
             </article>)}
             {busy && <p className="pf-chat-working" role="status">Finding an answer…</p>}
           </div>
+            : <p className="studio-sr-only" role="status" aria-live="polite">{busy ? 'Finding an answer…' : lastReply}</p>}
           <div className="pf-chat-dock" ref={dockRef}>
             {error && <p className="pf-chat-error" role="alert">{error}</p>}
+            {!showLog && busy && <p className="pf-chat-working" aria-hidden="true">Finding an answer…</p>}
+            {!page.chat.transcript && <button type="button" className="pf-chat-log-toggle" aria-expanded={showLog} onClick={() => setShowLog(value => !value)}>{showLog ? 'Hide chat history' : 'Show chat history'}</button>}
             {listening && <p className="pf-chat-working" role="status">Listening… Speak your question, then stop the microphone to edit it.</p>}
             {page.customization.chatSuggestions && <div className="pf-chat-prompts" aria-label="Suggested questions">{prompts.map(prompt => <button key={prompt.label} type="button" disabled={busy} onClick={event => send(event, prompt.prompt)}>{prompt.label}</button>)}</div>}
             <form className="pf-chat-composer" onSubmit={send}>

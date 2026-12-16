@@ -34,7 +34,7 @@ export const PAGE_DEFAULTS = {
   layout: { sidebar: 'right', photo: 'left' },
   ball: { show: true, size: 220 },
   head: { show: false, url: '', voice: DEFAULT_HEAD_VOICE, style: 'warm, friendly and natural', speed: 1, mouth: 1, size: 320 },  // photoreal talking 3D head (LAM avatar .zip); voice = Gemini TTS
-  chat: { mic: true, sources: true },
+  chat: { mic: true, sources: true, transcript: true },   // transcript: show the chat history under the persona (the message box always stays)
 };
 
 export const BG_MODES = { orbs: 'White with soft colour', plain: 'Plain', color: 'Solid colour', image: 'My background image' };
@@ -87,6 +87,6 @@ export function normalizePage(input) {
         mouth: +round(num(i.head?.mouth, 0.3, 1.6, d.head.mouth), 0.05).toFixed(2),
         size: Math.round(num(i.head?.size, 180, 520, d.head.size)) };
     })(),
-    chat: { mic: typeof i.chat?.mic === 'boolean' ? i.chat.mic : true, sources: typeof i.chat?.sources === 'boolean' ? i.chat.sources : true },
+    chat: { mic: typeof i.chat?.mic === 'boolean' ? i.chat.mic : true, sources: typeof i.chat?.sources === 'boolean' ? i.chat.sources : true, transcript: typeof i.chat?.transcript === 'boolean' ? i.chat.transcript : true },
   };
 }

@@ -57,7 +57,9 @@ export function PersonaControls({ page, bg, setPage, setBg, imageUrl, onChooseBa
       <Text label="Chat introduction" value={page.subtitle} max={220} rows={2} onChange={value => setPage({ subtitle: value })} />
       <Text label="Message box hint" value={page.placeholder} max={120} onChange={value => setPage({ placeholder: value })} />
       <div className="portfolio-checks"><label className="toggle"><input type="checkbox" checked={page.chat.mic} onChange={event => setIn('chat', { mic: event.target.checked })} /> Microphone (where supported)</label>
-        <label className="toggle"><input type="checkbox" checked={page.chat.sources} onChange={event => setIn('chat', { sources: event.target.checked })} /> Show answer sources</label></div>
+        <label className="toggle"><input type="checkbox" checked={page.chat.sources} onChange={event => setIn('chat', { sources: event.target.checked })} /> Show answer sources</label>
+        <label className="toggle"><input type="checkbox" checked={page.chat.transcript} onChange={event => setIn('chat', { transcript: event.target.checked })} /> Show chat history under the persona</label></div>
+      {!page.chat.transcript && <p className="hint">Visitors see your persona and the message box, without the chat history. They can still open it with a small &ldquo;Show chat history&rdquo; link.</p>}
       <p className="hint">Your persona answers from published knowledge. Add and sync it in <Link to="/admin/knowledge">Knowledge Base</Link>.</p>
     </section>
     <section className="card"><h3>Suggested questions</h3><p className="hint">Leave this empty to use questions based on your published profile.</p>
