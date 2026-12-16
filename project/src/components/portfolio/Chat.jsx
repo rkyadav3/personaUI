@@ -123,7 +123,7 @@ export default function Chat({ m, ctx, data }) {
         </header>
         <div className="pf-chat-workspace" ref={panelRef} style={{ '--pf-chat-orb-size': `${orbSize}px` }}>
           {headOn && <div className="pf-chat-orb pf-chat-head">
-            <div className="pf-chat-orb-visual"><PersonaHead ref={headRef} url={page.head.url} slug={ctx.slug} voice={ctx.preview ? page.head.voice : undefined} style={ctx.preview ? page.head.style : undefined} mode={busy ? 'thinking' : listening ? 'listening' : 'idle'} /></div>
+            <div className="pf-chat-orb-visual"><PersonaHead ref={headRef} url={page.head.url} slug={ctx.slug} voice={ctx.preview ? page.head.voice : undefined} style={ctx.preview ? page.head.style : undefined} speed={ctx.preview ? page.head.speed : undefined} mouth={page.head.mouth} mode={busy ? 'thinking' : listening ? 'listening' : 'idle'} /></div>
             <button type="button" className="pf-chat-voice" aria-pressed={voiceOn} onClick={toggleVoice}><Icon n="speaker" size={14} /> {voiceOn ? 'Voice on' : 'Voice off'}</button>
           </div>}
           {!headOn && page.ball.show && bg.ball && <div className="pf-chat-orb" style={{ opacity: bg.ballOpacity / 100 }} aria-hidden="true"><div className="pf-chat-orb-visual"><PersonaBall width={page.ball.size} height={page.ball.size} mode={busy ? 'thinking' : listening ? 'listening' : 'idle'} /></div></div>}

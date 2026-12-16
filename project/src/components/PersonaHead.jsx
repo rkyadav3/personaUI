@@ -71,7 +71,7 @@ export function shapeTimeline(text) {
 }
 
 // ---- page-wide state: one renderer, one audio player -------------------------------------------------
-const face = { cur: Object.fromEntries(ARKIT.map(name => [name, 0])), speaking: false, thinking: false, last: 0, blinkT: -1, nextBlink: 1.5, browT: 0, timeline: [], start: 0, duration: 0, level: 0 };
+const face = { mouth: 1, cur: Object.fromEntries(ARKIT.map(name => [name, 0])), speaking: false, thinking: false, last: 0, blinkT: -1, nextBlink: 1.5, browT: 0, timeline: [], start: 0, duration: 0, level: 0 };
 let live = null;                       // { url, holder, ready: Promise<renderer|null>, renderer, loaded }
 let audioCtx = null, analyser = null, levels = null, source = null, request = null;
 const listeners = new Set();
@@ -110,8 +110,9 @@ function getExpressionData() {
     const progress = (audioCtx.currentTime - face.start) / face.duration;
     const item = face.timeline.find(entry => progress >= entry.start && progress < entry.end);
     const open = face.level;
-    target.jawOpen = item?.shape === 'PP' ? 0.04 : item?.shape === 'REST' ? 0 : clamp(0.08 + open * 0.6, 0, 0.7);
-    if (item && SHAPES[item.shape] && open > 0.04) for (const [name, weight] of Object.entries(SHAPES[item.shape])) target[name] = weight * clamp(0.5 + open, 0.5, 1);
+    const strength = face.mouth;
+    target.jawOpen = item?.shape === 'PP' ? 0.04 : item?.shape === 'REST' ? 0 : clamp((0.08 + open * 0.6) * strength, 0, 0.9);
+    if (item && SHAPES[item.shape] && open > 0.04) for (const [name, weight] of Object.entries(SHAPES[item.shape])) target[name] = weight * clamp(0.5 + open, 0.5, 1) * (name === 'mouthClose' || name.startsWith('mouthPress') ? 1 : strength);
   }
   for (const name of ARKIT) {
     if (name.startsWith('eyeBlink') || name.startsWith('brow')) continue;
@@ -162,7 +163,7 @@ export function stopSpeaking() {
  * Speaks one persona answer. `token` is the speech token /api/chat returned with that answer.
  * The signed-in owner may pass `voice`/`style` to hear unsaved settings (preview / Test voice).
  */
-export async function playSpeech({ slug, text, token, voice, style }) {
+export async function playSpeech({ slug, text, token, voice, style, speed }) {
   const spoken = speakableText(text);
   if (!spoken || !slug) return;
   stopSpeaking();
@@ -171,7 +172,7 @@ export async function playSpeech({ slug, text, token, voice, style }) {
   try {
     const response = await fetch('/api/chat?channel=speech', {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: controller.signal,
-      body: JSON.stringify({ slug, text, ...(token ? { token } : {}), ...(voice ? { voice } : {}), ...(typeof style === 'string' ? { style } : {}) }),
+      body: JSON.stringify({ slug, text, ...(token ? { token } : {}), ...(voice ? { voice } : {}), ...(typeof style === 'string' ? { style } : {}), ...(Number.isFinite(speed) ? { speed } : {}) }),
     });
     if (!response.ok) {
       let message = 'The voice is unavailable right now.';
@@ -202,7 +203,7 @@ function Loader({ lines }) {
   return <p className="persona-head-loader" role="status"><span key={index} className="persona-head-loader-text">{lines[index]}</span><span className="persona-head-dots" aria-hidden="true"><i /><i /><i /></span></p>;
 }
 
-const PersonaHead = forwardRef(function PersonaHead({ url, slug, mode = 'idle', voice, style }, ref) {
+const PersonaHead = forwardRef(function PersonaHead({ url, slug, mode = 'idle', voice, style, speed, mouth = 1 }, ref) {
   const mount = useRef(null);
   const [loading, setLoading] = useState(() => !(live?.url === url && live.loaded));
   const [failed, setFailed] = useState(false), [voicing, setVoicing] = useState(false), [notice, setNotice] = useState('');
@@ -232,14 +233,15 @@ const PersonaHead = forwardRef(function PersonaHead({ url, slug, mode = 'idle', 
   }, [url]);
 
   useEffect(() => { face.thinking = mode === 'thinking'; }, [mode]);
+  useEffect(() => { face.mouth = clamp(Number(mouth) || 1, 0.3, 1.6); }, [mouth]);
 
   useImperativeHandle(ref, () => ({
     speak: (text, token) => {
       setNotice('');
-      return playSpeech({ slug, text, token, voice, style }).catch(error => setNotice(error.message));
+      return playSpeech({ slug, text, token, voice, style, speed }).catch(error => setNotice(error.message));
     },
     stop: stopSpeaking,
-  }), [slug, voice, style]);
+  }), [slug, voice, style, speed]);
 
   return <div className="persona-head">
     <div ref={mount} className="persona-head-stage" aria-hidden="true" />

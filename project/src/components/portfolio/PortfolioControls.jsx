@@ -78,7 +78,10 @@ export function PersonaControls({ page, bg, setPage, setBg, imageUrl, onChooseBa
         <label className="toggle"><input type="checkbox" checked={page.head.show} onChange={event => setIn('head', { show: event.target.checked })} /> Show 3D head in Chat</label>
         <Field label="Voice"><select value={page.head.voice} onChange={event => setIn('head', { voice: event.target.value })}>{Object.entries(HEAD_VOICES).map(([key, label]) => <option key={key} value={key}>{key} ({label})</option>)}</select></Field>
         <Text label="Speaking style" value={page.head.style} max={80} placeholder="warm, friendly and natural" onChange={value => setIn('head', { style: value })} />
-        <HeadVoiceTest voice={page.head.voice} style={page.head.style} />
+        <Range label="Speaking speed" min={0.75} max={1.25} step={0.05} value={page.head.speed} unit="×" onChange={value => setIn('head', { speed: value })} />
+        <p className="hint">Speed is asked of the voice in words (slower, a little faster…), so it is approximate.</p>
+        <Range label="Mouth strength" min={0.3} max={1.6} step={0.05} value={page.head.mouth} unit="×" onChange={value => setIn('head', { mouth: value })} />
+        <HeadVoiceTest voice={page.head.voice} style={page.head.style} speed={page.head.speed} />
         <Range label="Head size" min={180} max={520} step={10} value={page.head.size} unit="px" onChange={value => setIn('head', { size: value })} />
       </>}
       <p className="hint">Answers are spoken by Gemini on the server with the voice and style you save here; visitors only receive each answer&rsquo;s audio. Replies in Hindi and other languages are spoken in that language. Visitors can switch the voice off.</p>

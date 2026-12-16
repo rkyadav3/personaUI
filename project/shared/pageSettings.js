@@ -3,7 +3,7 @@
 import { CATEGORIES } from './profileSchema.js';
 import { CUSTOMIZATION_DEFAULTS, normalizeCustomization } from './customization.js';
 import { cleanImg } from './portfolio.js';
-import { DEFAULT_HEAD_VOICE, HEAD_VOICES, cleanSpeechStyle } from './speech.js';
+import { DEFAULT_HEAD_VOICE, HEAD_SPEED, HEAD_VOICES, cleanSpeechStyle } from './speech.js';
 export { HEAD_VOICES } from './speech.js';
 
 export const ACCENTS = {
@@ -33,7 +33,7 @@ export const PAGE_DEFAULTS = {
   glass: { on: true, refraction: 55, blur: 14, tint: 55, dispersion: 25, rim: 70, shadow: 50 },
   layout: { sidebar: 'right', photo: 'left' },
   ball: { show: true, size: 220 },
-  head: { show: false, url: '', voice: DEFAULT_HEAD_VOICE, style: 'warm, friendly and natural', size: 320 },  // photoreal talking 3D head (LAM avatar .zip); voice = Gemini TTS
+  head: { show: false, url: '', voice: DEFAULT_HEAD_VOICE, style: 'warm, friendly and natural', speed: 1, mouth: 1, size: 320 },  // photoreal talking 3D head (LAM avatar .zip); voice = Gemini TTS
   chat: { mic: true, sources: true },
 };
 
@@ -81,7 +81,11 @@ export function normalizePage(input) {
     head: (() => {
       const url = cleanImg(i.head?.url);
       const style = typeof i.head?.style === 'string' ? cleanSpeechStyle(i.head.style) : d.head.style;
-      return { show: Boolean(url) && i.head?.show === true, url, voice: HEAD_VOICES[i.head?.voice] ? i.head.voice : d.head.voice, style, size: Math.round(num(i.head?.size, 180, 520, d.head.size)) };
+      const round = (value, step) => Math.round(value / step) * step;
+      return { show: Boolean(url) && i.head?.show === true, url, voice: HEAD_VOICES[i.head?.voice] ? i.head.voice : d.head.voice, style,
+        speed: +round(num(i.head?.speed, HEAD_SPEED.min, HEAD_SPEED.max, d.head.speed), HEAD_SPEED.step).toFixed(2),
+        mouth: +round(num(i.head?.mouth, 0.3, 1.6, d.head.mouth), 0.05).toFixed(2),
+        size: Math.round(num(i.head?.size, 180, 520, d.head.size)) };
     })(),
     chat: { mic: typeof i.chat?.mic === 'boolean' ? i.chat.mic : true, sources: typeof i.chat?.sources === 'boolean' ? i.chat.sources : true },
   };

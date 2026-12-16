@@ -9,7 +9,7 @@
 //  - A per-instance rate limit on top (add Vercel firewall rate limiting for real protection).
 import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { normalizePage } from '../shared/pageSettings.js';
-import { DEFAULT_HEAD_VOICE, HEAD_VOICES, cleanSpeechStyle, speakableText } from '../shared/speech.js';
+import { DEFAULT_HEAD_VOICE, HEAD_SPEED, HEAD_VOICES, cleanSpeechStyle, speakableText, speechStyle } from '../shared/speech.js';
 import { HttpError } from './http.js';
 
 const VERSION = 'persona-speech-v1';
@@ -98,7 +98,7 @@ const limited = (ip, perMinute = 10) => {
 
 /**
  * POST { slug, text, token }               -> audio/wav of that persona reply (visitors)
- * POST { slug, text, voice, style }         -> audio/wav preview with unsaved settings (signed-in owner only)
+ * POST { slug, text, voice, style, speed }  -> audio/wav preview with unsaved settings (signed-in owner only)
  */
 export function createSpeechHandler({ viewerFor, findOwner, readPage, synthesize = geminiSpeech, secret = () => process.env.SESSION_SECRET, isLimited = limited }) {
   return async function speechHandler(req, res) {
@@ -116,15 +116,17 @@ export function createSpeechHandler({ viewerFor, findOwner, readPage, synthesize
       if (!identity?.id) throw new HttpError(404, 'This persona was not found.');
       const head = normalizePage(await readPage(identity.id)).head;
       const owner = Boolean(viewer?.id && viewer.id === identity.id);
-      let voice = head.voice, style = head.style;
+      let voice = head.voice, style = head.style, speed = head.speed;
       if (owner) {
         if (HEAD_VOICES[req.body?.voice]) voice = req.body.voice;
         if (typeof req.body?.style === 'string') style = cleanSpeechStyle(req.body.style);
+        const asked = Number(req.body?.speed);
+        if (Number.isFinite(asked)) speed = Math.min(HEAD_SPEED.max, Math.max(HEAD_SPEED.min, asked));
       } else {
         if (!head.show || !head.url) throw new HttpError(403, 'The voice is switched off for this persona.');
         if (!verifySpeechToken(req.body?.token, slug, raw, { secret: secret() })) throw new HttpError(403, 'This answer can no longer be spoken. Ask again to hear it.');
       }
-      const audio = await synthesize({ text, voice: HEAD_VOICES[voice] ? voice : DEFAULT_HEAD_VOICE, style });
+      const audio = await synthesize({ text, voice: HEAD_VOICES[voice] ? voice : DEFAULT_HEAD_VOICE, style: speechStyle(style, speed) });
       res.setHeader('Content-Type', 'audio/wav');
       res.setHeader('Content-Length', String(audio.length));
       return res.status(200).send(audio);

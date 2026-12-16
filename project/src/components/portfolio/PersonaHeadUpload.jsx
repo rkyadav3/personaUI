@@ -56,12 +56,12 @@ export default function PersonaHeadUpload({ value, onChange }) {
 }
 
 /** Plays a sample line with the chosen (unsaved) voice. Only the signed-in owner may preview settings. */
-export function HeadVoiceTest({ voice, style }) {
+export function HeadVoiceTest({ voice, style, speed }) {
   const { user } = useAuth() || {};
   const [busy, setBusy] = useState(false), [error, setError] = useState('');
   async function test() {
     primeAudio(); setBusy(true); setError('');
-    try { await playSpeech({ slug: user?.slug, text: 'Hi! This is how I will sound when I answer your visitors.', voice, style }); }
+    try { await playSpeech({ slug: user?.slug, text: 'Hi! This is how I will sound when I answer your visitors.', voice, style, speed }); }
     catch (failure) { setError(failure.message); }
     finally { setBusy(false); }
   }
