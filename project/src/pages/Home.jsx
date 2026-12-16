@@ -10,6 +10,7 @@ import { useSeen } from '../lib/useSeen.js';
 import Icon from '../components/portfolio/Icon.jsx';
 import ProductDialog from '../components/home/ProductDialog.jsx';
 import AccountMenu from '../components/AccountMenu.jsx';
+import SiteLogo, { rememberSiteBrand } from '../components/SiteLogo.jsx';
 import { normalizeHomeSettings } from '../../shared/homeSettings.js';
 import { tagLabel } from '../../shared/governance.js';
 import '../styles/home.css';
@@ -142,7 +143,7 @@ export function HomeDirectory({
       phase: 'checkout'
     });
   }
-  return <div className="directory" onClickCapture={event => { if (preview && event.target.closest('a,button')) { event.preventDefault(); event.stopPropagation(); } }} style={{ '--dir-green': settings.accent, '--dir-background': settings.background }}><a className="directory-skip" href="#directory-content">Skip to profiles</a><header className="directory-header"><Link to="/" className="directory-brand" aria-label={`${brand} home`}>{brand}<span /></Link><nav aria-label="Account"><AccountMenu user={user} onLogout={onLogout} /></nav></header>
+  return <div className="directory" onClickCapture={event => { if (preview && event.target.closest('a,button')) { event.preventDefault(); event.stopPropagation(); } }} style={{ '--dir-green': settings.accent, '--dir-background': settings.background }}><a className="directory-skip" href="#directory-content">Skip to profiles</a><header className="directory-header"><SiteLogo name={brand} accent={settings.accent} className="directory-logo" /><nav aria-label="Account"><AccountMenu user={user} onLogout={onLogout} /></nav></header>
     <section className="directory-intro" aria-labelledby="directory-heading"><p className="directory-eyebrow"><span aria-hidden="true">❧</span> {settings.eyebrow} <span aria-hidden="true">❧</span></p><h1 id="directory-heading">{settings.headline} <em>{settings.highlight}</em> {settings.headlineEnd}</h1><p className="directory-intro-sub">{settings.subtitle}</p><form className="directory-search" role="search" onSubmit={event => {
         event.preventDefault();
         document.getElementById('directory-content')?.focus();
@@ -182,6 +183,7 @@ export default function Home() {
     }).then(data => {
       if (!controller.signal.aborted) {
         setFeed(data);
+        rememberSiteBrand({ name: data.name, accent: normalizeHomeSettings(data.settings).accent });
         document.title = `${data.name || 'Persona'} · Discover professionals`;
       }
     }, failure => {

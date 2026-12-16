@@ -21,6 +21,7 @@ import { tagLabel } from '../../../shared/governance.js';
 import '../../styles/portfolio.css';
 import '../../styles/customization.css';
 import '../../styles/governance.css';
+import SiteLogo from '../SiteLogo.jsx';
 
 const luminance = h => { const [r, g, b] = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255; };
 const paras = s => String(s || '').split(/\n{2,}/).map(x => x.trim()).filter(Boolean);
@@ -477,6 +478,7 @@ export default function PortfolioSite({ data, slug, sub, user, preview = false, 
       {T.bg === 'image' && (data.bg?.imageUrl || data.bgImage) && <div className="pf-backdrop" aria-hidden="true"><BackgroundLayer imageUrl={data.bg?.imageUrl || data.bgImage} bg={preview ? { ...data.bg, parallax: false } : data.bg} /><div className="pf-background-wash" style={{ opacity: T.wash / 100 }} /></div>}
       <header className="pf-head">
         <div className="pf-wrap pf-head-in">
+          <span className="pf-platform"><SiteLogo inert={preview} /></span>
           <GoTo to="chat" ctx={ctx} className="pf-brand">{m.brand}</GoTo>
           <nav className="pf-nav" aria-label="Pages">{m.pages.map(p => <GoTo key={p.key} to={p.key} ctx={ctx} className={p.key === current ? 'on' : ''} aria-current={p.key === current ? 'page' : undefined}>{p.label}</GoTo>)}</nav>
           <div className="pf-head-act">

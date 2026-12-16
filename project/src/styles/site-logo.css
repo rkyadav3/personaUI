@@ -1,0 +1,28 @@
+/* Platform logo (src/components/SiteLogo.jsx): a round initial badge plus the site name, linking to the home page. */
+.site-logo { --site-logo-accent: #168032; display: inline-flex; align-items: center; gap: 9px; min-width: 0; color: #0f172a; text-decoration: none; font: 600 15px/1.2 Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; letter-spacing: -.01em; border-radius: 999px; }
+a.site-logo:hover .site-logo-mark { transform: rotate(-8deg) scale(1.06); }
+a.site-logo:focus-visible { outline: 2px solid var(--site-logo-accent); outline-offset: 4px; }
+.site-logo-mark { flex: 0 0 auto; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; color: #fff; font: italic 500 18px/1 Georgia, 'Times New Roman', serif; background: radial-gradient(circle at 32% 28%, color-mix(in srgb, var(--site-logo-accent), white 32%), var(--site-logo-accent) 62%, color-mix(in srgb, var(--site-logo-accent), black 18%)); box-shadow: 0 2px 6px color-mix(in srgb, var(--site-logo-accent), transparent 62%), inset 0 1px 0 rgba(255, 255, 255, .35); transition: transform .2s ease; }
+.site-logo-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 22ch; }
+.site-logo .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (prefers-reduced-motion: reduce) { .site-logo-mark { transition: none; } a.site-logo:hover .site-logo-mark { transform: none; } }
+
+/* Corner placement for pages without a header of their own. */
+.site-logo-bar { position: absolute; top: 16px; left: 20px; z-index: 40; }
+@media (max-width: 600px) { .site-logo-bar { top: 12px; left: 14px; } }
+@media print { .site-logo-bar { display: none; } }
+
+/* Home page header. */
+.directory-logo.site-logo { color: #0f172a; }
+@media (max-width: 600px) { .directory-logo.site-logo { font-size: 14px; } .directory-logo .site-logo-mark { width: 26px; height: 26px; font-size: 16px; } }
+
+/* Person pages: the platform badge sits before the person's own name, separated by a hairline. */
+.pf-platform { display: inline-flex; align-items: center; gap: 14px; margin-right: 2px; }
+.pf-platform::after { content: ''; width: 1px; height: 22px; background: color-mix(in srgb, currentColor 22%, transparent); }
+.pf-platform .site-logo { color: inherit; }
+.pf-dark .pf-platform .site-logo-name { color: inherit; }
+@media (max-width: 700px) { .pf-platform { gap: 10px; } .pf-platform .site-logo-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+
+/* Jobs profiles: the corner logo needs room above the document. */
+@media (max-width: 1000px) { .site-logo-bar.is-jobs + .jobs-profile-view { padding-top: 68px; } }
+@media (max-width: 700px) { .site-logo-bar + .buyer-purchases { padding-top: 60px; } }

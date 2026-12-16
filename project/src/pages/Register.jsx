@@ -6,6 +6,7 @@ import { Button } from 'open-glass-ui';
 import { Glass } from '../components/Glass.jsx';
 import GlassShell from '../components/GlassShell.jsx';
 import { Field, Notice, Pill } from '../components/Ui.jsx';
+import { SiteLogoBar } from '../components/SiteLogo.jsx';
 
 const fmt = code => code ? (code.length === 8 ? `${code.slice(0, 4)}-${code.slice(4)}` : code) : '';
 
@@ -94,6 +95,7 @@ function RegisterInner() {
 
   return (
     <div className="login">
+      <SiteLogoBar />
       <div className="box">
         <div className="login-orb" aria-hidden="true" />
         <h1>Studio</h1>

@@ -5,6 +5,7 @@ import { useAuth } from '../lib/auth.jsx';
 import { Button } from 'open-glass-ui';
 import { Glass } from '../components/Glass.jsx';
 import { Field, Notice } from '../components/Ui.jsx';
+import { SiteLogoBar } from '../components/SiteLogo.jsx';
 
 export default function Login() {
   const { setUser } = useAuth();
@@ -43,6 +44,7 @@ export default function Login() {
 
   return (
     <div className="login">
+      <SiteLogoBar />
       <div className="box">
         <div className="login-orb" aria-hidden="true" />
         <h1>Studio</h1>
