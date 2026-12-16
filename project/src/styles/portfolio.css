@@ -213,3 +213,22 @@
 @media(max-width:720px){.pf-chat-page,.pf-chat-page.sidebar-left{grid-template-columns:1fr;padding-top:16px;gap:22px}.pf-chat-page.sidebar-left .pf-chat-sidebar,.pf-chat-page.sidebar-left .pf-chat-main{grid-column:auto;grid-row:auto}.pf-chat-sidebar{position:static;max-height:none;overflow:visible;order:2}.pf-chat-workspace{gap:10px}.pf-chat-heading h1{font-size:32px}.pf-chat-heading>p{font-size:.85rem;line-height:1.5;margin-top:8px}.pf-chat-main{gap:16px}.pf-chat-prompts{gap:7px}.pf .pf-chat-prompts button{min-height:40px;font-size:.76rem}.pf-chat-composer{padding-left:13px;gap:5px}.pf-chat-composer textarea{font-size:16px}.pf .pf-chat-send,.pf .pf-chat-mic{width:42px;height:42px}}
 .pf-chat-main.is-compact .pf-chat-heading{display:none}.pf-chat-main.is-compact .pf-chat-prompts{flex-wrap:nowrap;max-height:40px;overflow-x:auto}.pf-chat-main.is-compact .pf-chat-prompts button{flex:none;white-space:nowrap}.pf-chat-main.is-compact .pf-chat-composer textarea{max-height:72px}.pf-chat-main.is-compact .pf-chat-footnote{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(prefers-reduced-transparency:reduce){.pf .lg{background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none}}
+
+/* Photoreal talking 3D head (PersonaHead.jsx) in the Chat page orb slot */
+.pf-chat-head{flex-direction:column;gap:6px}
+.pf-chat-head .pf-chat-orb-visual{position:relative}
+.persona-head,.persona-head-stage,.persona-head-canvas{position:absolute;inset:0}
+.persona-head-canvas canvas{width:100%!important;height:100%!important;display:block}
+.persona-head-status{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);margin:0;padding:4px 10px;border-radius:999px;background:rgba(15,15,25,.62);color:#fff;font-size:12px;white-space:nowrap;pointer-events:none}
+.pf-chat-voice{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(120,120,140,.28);background:rgba(255,255,255,.55);color:inherit;border-radius:999px;padding:4px 12px;font:inherit;font-size:12px;cursor:pointer}
+.pf-chat-voice[aria-pressed="false"]{opacity:.65}
+.persona-head-loader{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);margin:0;display:flex;align-items:center;gap:8px;max-width:calc(100% - 16px);padding:6px 12px;border-radius:999px;background:rgba(15,15,25,.68);color:#fff;font-size:12.5px;font-weight:600;white-space:nowrap;pointer-events:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.persona-head-loader-text{display:inline-block;overflow:hidden;text-overflow:ellipsis;animation:persona-head-pop .35s ease-out,persona-head-wobble 1.9s ease-in-out .35s infinite}
+.persona-head-dots{display:inline-flex;gap:3px}.persona-head-dots i{width:5px;height:5px;border-radius:50%;background:currentColor;animation:persona-head-bounce 1s ease-in-out infinite}
+.persona-head-dots i:nth-child(2){animation-delay:.15s}.persona-head-dots i:nth-child(3){animation-delay:.3s}
+@keyframes persona-head-pop{from{opacity:0;transform:translateY(6px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes persona-head-wobble{0%,100%{transform:rotate(0)}25%{transform:rotate(-2deg)}75%{transform:rotate(2deg)}}
+@keyframes persona-head-bounce{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(-4px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.persona-head-loader-text,.persona-head-dots i{animation:none}}
+.pf-chat-log-toggle{align-self:center;border:0;background:none;color:var(--mut,#6b7280);font:inherit;font-size:12.5px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:2px 6px}
+.pf-chat-log-toggle:hover{color:var(--a1,#6d4aff)}

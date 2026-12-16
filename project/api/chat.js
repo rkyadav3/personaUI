@@ -13,6 +13,8 @@ import { randomUUID } from 'node:crypto';
 import { HttpError } from '../server/http.js';
 import externalPersonaHandler from '../server/personaApi.js';
 import maintenanceHandler from '../server/maintenanceApi.js';
+import { createSpeechHandler, withSpeech } from '../server/personaSpeech.js';
+import { run } from '../server/supabase.js';
 import { buildPassages, citedSources, cleanCitations, cleanHistory, historyContext, isGreeting, keywordQuery, passageContext, retrievalQuery } from '../server/retrieval.js';
 const NOT_FOUND = "I don't have anything about that in my research yet.";
 const GREETING_REPLY = 'Hello! Ask me about my work, research, projects or anything I offer, and I will answer from my published notes.';
@@ -143,8 +145,16 @@ export async function answerPersona({ owner, profile, message: q, workspaceId, h
   return recordedResult(owner, q, reply, answered ? citedSources(reply, passages) : [], answered, topSim, 200, usage);
 }
 
+// Spoken answers for the talking head (Gemini TTS). Voice settings come from the owner's saved page settings.
+const speechHandler = createSpeechHandler({
+  viewerFor: sessionUser,
+  findOwner: ownerId,
+  readPage: async owner => (await run(scoped(owner).from('site_settings').select('page').limit(1)))[0]?.page,
+});
+
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
+  if (req.query?.channel === 'speech') return speechHandler(req, res);
   if (req.query?.channel === 'external') return externalPersonaHandler(req, res);
   if (req.query?.channel === 'maintenance') return maintenanceHandler(req, res);
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
@@ -160,10 +170,10 @@ export default async function handler(req, res) {
       const { createIntegrationService } = await import('../server/integrations.js');
       const body = await createIntegrationService().platformChat({ workspaceId: identity.id, ownerId: identity.id,
         slug: req.body.slug || process.env.DEFAULT_SLUG, viewer }, { message: q, history, requestId: req.body.requestId || randomUUID() });
-      return res.status(200).json(body);
+      return res.status(200).json(withSpeech(body, req.body.slug));
     }
     const result = await answerPersona({ owner: identity.id, profile: identity.profile, message: q, history });
-    return res.status(result.status).json(result.body);
+    return res.status(result.status).json(result.status === 200 ? withSpeech(result.body, req.body.slug) : result.body);
   } catch (error) {
     if (!(error instanceof HttpError)) console.error('persona-chat', error?.name);
     if (error.status === 429) res.setHeader('Retry-After', '60');
